@@ -157,6 +157,73 @@ Algo says watch.
 [Chorus (singing)]
 Borrowed “morals,” quoted chorus, hearts for sale by the dozen;
 We watch ’cause code chose—closed roads, choice frozen.
+
+
+
+
+
+[Verse 1 (rap)]
+Exhibitor’s back, slid to socials—motion potions, notion devotion;
+Algorithmic omen: open eyes, no opting, locked in locomotion.
+Shame switch shorted, “vibes” as guides; pride rides on dopamine oceans,
+Like-counts as discounts on guilt—tilt metrics into magic potions.
+
+[Chorus (singing)]
+Borrowed “morals,” quoted chorus, hearts for sale by the dozen;
+We watch ’cause code chose—closed roads, choice frozen.
+Borrowed “morals,” quoted chorus, hearts for sale by the dozen;
+We watch ’cause code chose—closed roads, choice frozen.
+
+[Verse 2 (rap)]
+Therapy? Maybe—but payroll favors the craving, misbehaving;
+“Model of society,” chosen by a rich white inner circle, waving.
+Fear triggers, cheer-triggers—years later pain’s reframed as savor;
+Shows gendered charms unasked—masked consent displaced by favor.
+“Union of these types’d be gay” —fine print hides the label;
+Private life? Shame’s about money and outdated kitchen tables.
+“Use AI—fake the reveal”—ideal without deed or touch;
+“They’re dumb,” and teachers “don’t grow you far”—bars that bruise too much.
+
+[Chorus (singing)]
+Borrowed “morals,” quoted chorus, hearts for sale by the dozen;
+We watch ’cause code chose—closed roads, choice frozen.
+Borrowed “morals,” quoted chorus, hearts for sale by the dozen;
+We watch ’cause code chose—closed roads, choice frozen.
+
+[Post-chorus]
+Algo says watch.
+Algo says watch.
+Algo says watch.
+Algo says watch.
+
+[Bridge (rap)]
+Dances to advertise, not to actualize joy—ploys for the gaze;
+Solo glow, no tempo share—air for flares, a single-spot blaze.
+Balance in love? Requires a partner’s shame to even the frame;
+He’s “too far gone”—fatal songs say balance won’t ever take aim.
+
+[Chorus (singing)]
+Borrowed “morals,” quoted chorus, hearts for sale by the dozen;
+We watch ’cause code chose—closed roads, choice frozen.
+Borrowed “morals,” quoted chorus, hearts for sale by the dozen;
+We watch ’cause code chose—closed roads, choice frozen.
+
+[Post-chorus]
+Algo says watch.
+Algo says watch.
+Algo says watch.
+Algo says watch.
+
+[Chorus (singing)]
+Borrowed “morals,” quoted chorus, hearts for sale by the dozen;
+We watch ’cause code chose—closed roads, choice frozen.
+Borrowed “morals,” quoted chorus, hearts for sale by the dozen;
+We watch ’cause code chose—closed roads, choice frozen.
+
+[Outro]
+Algo says watch.
+Algo says watch.
+Algo says watch.
 ```
 
 

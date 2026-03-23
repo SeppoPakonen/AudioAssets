@@ -26,7 +26,8 @@ uses
 	"25 Bricklayer",
 	"26 Songwriter Student",
 	"27 Mr Music Producer",
-	"28 Entrepreneur Student";
+	"28 Entrepreneur Student",
+	"29 Pokerstar";
 
 file
 	AGENTS.md,

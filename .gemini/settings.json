@@ -6,6 +6,10 @@
         "/common/active/sblo/Dev/AudioAssets/src/rhyme_calculator_mcp.py"
       ],
       "trust": true
+    },
+    "rhyme-calculaltor": {
+      "command": "python3 /common/active/sblo/Dev/AudioAssets/tmp/rhyme_calculator_mcp.py",
+      "args": []
     }
   }
 }

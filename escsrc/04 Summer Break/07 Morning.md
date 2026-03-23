@@ -97,6 +97,61 @@ Mä kyllä kuuntelen
 Title: I’m normal
 ```
 [Verse 1]
+I need someone
+Who will fight and speak for me
+I need someone who says it straight
+A friend, I see, when I don’t get it
+
+[Chorus (very long vowels)]
+I don’t know,
+No I dont know
+Who will tell me now
+I will listen quietly
+
+[Verse 2]
+Friends come by to see me
+And guests take turns to talk
+Online we fall to second place
+But face to face we really hear
+
+[Pre-Chorus 1]
+I’m the last one
+To get the new things fast
+I like to think about the past
+We go back to our younger days
+
+[Chorus (very long vowels)]
+I don’t know,
+No I dont really know
+Who will tell me now
+I will listen quietly
+
+[Bridge]
+Others stab me in the back
+They spread a lie
+Faith brings nothing better
+Behind this thing
+We call just because
+We listen to the talk
+Things happen in this world
+And I can’t always keep up
+
+[Chorus (very long vowels)]
+I don’t know,
+No I dont really know
+Who will tell me now
+I will listen quietly
+
+I don’t know
+I don’t know
+Who will tell me now
+I will listen
+I will listen
+I will listen
+(yeah-ah)
+
+
+[Verse 1]
 I need a lawyer.
 It’s mostly their fault.
 But everyone defends them.

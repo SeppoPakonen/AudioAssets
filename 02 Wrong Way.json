@@ -1,0 +1,1197 @@
+{
+  "id": "8111a95a-06d3-4314-9533-48f14865cec2",
+  "metadata": {
+    "title": "Kadul kylmäl kaupungin",
+    "version": "1.0",
+    "created": "2026-02-23T15:16:36.703026"
+  },
+  "song": {
+    "id": "53cb7c80-f9c4-413c-a0c4-814c734ca4d9",
+    "title": "Kadul kylmäl kaupungin",
+    "parts": [
+      {
+        "id": "29338e44-c274-45f8-b6d3-77b2e6759b4b",
+        "name": "Intro",
+        "attributes": {},
+        "lines": [
+          {
+            "id": "0eb5ec63-71b8-45f0-82de-8732e58ea807",
+            "original_text": "Mä juoksen tietä",
+            "position": 0,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "364829a8-3a1e-447f-a722-8caaa29c5112",
+                "text": "Mä juoksen tietä",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "3f452bf2-a5b5-49f7-9687-ed0b8e5ae396",
+                "text": "I run the road",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "da8afdfd-e865-45de-b40e-afb46d39619a",
+                "text": "I run the road",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 4
+          },
+          {
+            "id": "77b3d0cc-2018-4d7b-80c4-463704a2addd",
+            "original_text": "Öisen kaupungin",
+            "position": 1,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "38b7cc99-c89b-40c0-bf3e-8228d2aed29a",
+                "text": "Öisen kaupungin",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "0d9b935a-44a8-44db-ab10-b86cdbe9e055",
+                "text": "City in the night",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "1f819906-c4a6-4273-a4a8-8497b9069c7c",
+                "text": "Through the neon streets",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 5
+          },
+          {
+            "id": "7dba6d15-4aab-4c68-bef6-60e40846b3e5",
+            "original_text": "Junaan viimeiseen",
+            "position": 2,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "b09fe955-afb6-463c-b956-7321adb39a49",
+                "text": "Junaan viimeiseen",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "52c8e2c1-498e-4744-bc93-de95e5a67125",
+                "text": "Last train to catch up",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "7275e6cc-d1c2-4e60-b9ec-18f10e6ffc6f",
+                "text": "Last train of the night",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 5
+          },
+          {
+            "id": "26b25c61-4cef-49e1-b806-c3e112d47571",
+            "original_text": "Täl miehel kiireisel",
+            "position": 3,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "1248aae2-7daf-4810-b8e9-85a49224b5b8",
+                "text": "Täl miehel kiireisel",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "40229c9b-c3ca-4868-991d-2b12b12e1bea",
+                "text": "This man is in a rush",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "04b442db-711e-4b5e-a3d8-4363612b8e2d",
+                "text": "Chasing your finish line",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 6
+          },
+          {
+            "id": "212149c2-68d1-4552-b9e8-6e3a0402c706",
+            "original_text": "On vain yks maali",
+            "position": 4,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "a24db384-f963-4a2a-ae05-1de94f86548c",
+                "text": "On vain yks maali",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "8fb8a56e-7360-4f07-807e-9a961b10e179",
+                "text": "One goal only left",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "4d94ab4d-537b-47e6-9029-05bef6a0bced",
+                "text": "Goal post at your door",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 5
+          },
+          {
+            "id": "1452c9f0-e976-497b-9568-0e98abcfada8",
+            "original_text": "Sun etuovi",
+            "position": 5,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "f08f107f-3d6e-4c07-a1d3-853e5a588b6c",
+                "text": "Sun etuovi",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "7411c28c-cbc3-4231-9669-c59276de4d2f",
+                "text": "Your own front door steps",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "88ccc656-34ec-4e2d-ac0d-64b2d43dcb1d",
+                "text": "At your very door",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 5
+          }
+        ]
+      },
+      {
+        "id": "fe27e7a7-9cfc-41be-94e8-946ea92b4a8f",
+        "name": "Chorus 1",
+        "attributes": {},
+        "lines": [
+          {
+            "id": "342db625-99af-4a78-9680-4e569b4f15a0",
+            "original_text": "Vaaras kaikki on tu-",
+            "position": 0,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "fbab253a-313a-4696-9df9-7d0b68f8186e",
+                "text": "Vaaras kaikki on tu-",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "274dca31-e01a-466e-9846-ec77b93eb835",
+                "text": "All is in danger of",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "efc576ff-9a49-4def-8b41-a88fc9d42619",
+                "text": "Life hangs by a straw tonight",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 6
+          },
+          {
+            "id": "0a015cae-ce04-404e-a6a9-bb76e1915be7",
+            "original_text": "houtua, kadul",
+            "position": 1,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "1e7f387b-5449-4e80-8a85-df1421e5d935",
+                "text": "houtua, kadul",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "a9d5eec5-f0b5-4fb0-b1b1-d0679af2e23b",
+                "text": "Falling on the street",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "4a1235ab-6962-441a-9ec9-95f950faee36",
+                "text": "City cold and still",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 5
+          },
+          {
+            "id": "2c6803ac-0cb1-4bdb-b63e-d0ef88c6d015",
+            "original_text": "kylmäl kaupungin,",
+            "position": 2,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "c8a1650c-9717-4e92-8d14-4368b8730dc5",
+                "text": "kylmäl kaupungin,",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "df902483-aaf5-475d-9224-0d567dab98db",
+                "text": "Cold streets of the town",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "37f7b733-3adc-44be-9832-6076b02a5a14",
+                "text": "Cold streets of the town",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 5
+          },
+          {
+            "id": "cf5ab8b7-e714-496e-9812-165b13afebda",
+            "original_text": "rakkaus on rauhaa, sodan jälkeen",
+            "position": 3,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "b4da71f9-78f1-467c-b64d-fa2fe7c4566c",
+                "text": "rakkaus on rauhaa, sodan jälkeen",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "f965939a-9f36-4f1d-9666-3d8cb9a15b34",
+                "text": "Love is peace and quiet after war",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "ff25a681-08fa-4dcc-bb89-253fdefd7266",
+                "text": "Love is peace when the war is over",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 9
+          },
+          {
+            "id": "4f4ea921-9315-4c51-a943-6a0c7853702a",
+            "original_text": "jatkoa hengitykseen",
+            "position": 4,
+            "rhyming_groups": [
+              "C1_R1"
+            ],
+            "alternatives": [
+              {
+                "id": "52534b33-82d0-4ddc-9d13-e7307b2ed1f2",
+                "text": "jatkoa hengitykseen",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "c0ed9a59-334a-40c7-a057-4f8dba43fd42",
+                "text": "Continue my final breath",
+                "rhyming_score": 0.2,
+                "is_final": false
+              },
+              {
+                "id": "e3edabbd-3ebc-423e-bf3b-d92228d61735",
+                "text": "Serenity before the breath",
+                "rhyming_score": 0.2,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 7
+          },
+          {
+            "id": "f4a8d79e-194b-40d2-80c7-b2d2e11f6ed3",
+            "original_text": "viimeiseen",
+            "position": 5,
+            "rhyming_groups": [
+              "C1_R1"
+            ],
+            "alternatives": [
+              {
+                "id": "f354ba10-942e-462f-a597-062cd9ab12fb",
+                "text": "viimeiseen",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "c1338f9c-eeed-45c3-b802-2d8a1c407099",
+                "text": "Until my death",
+                "rhyming_score": 1.0,
+                "is_final": false
+              },
+              {
+                "id": "e8eba445-1fe1-4bb4-a9de-480b32013acd",
+                "text": "Until the very end",
+                "rhyming_score": 0.2,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 4
+          }
+        ]
+      },
+      {
+        "id": "3318a179-ef21-44fd-bde2-d581a23e46de",
+        "name": "Chorus 2",
+        "attributes": {},
+        "lines": [
+          {
+            "id": "b86d93e4-35f0-43e1-a456-c63df805611d",
+            "original_text": "Kun ystävä mysteeri on",
+            "position": 0,
+            "rhyming_groups": [
+              "C2_R1"
+            ],
+            "alternatives": [
+              {
+                "id": "eb42cc68-9083-4c3a-bfb9-1b013e71d289",
+                "text": "Kun ystävä mysteeri on",
+                "rhyming_score": 0.2,
+                "is_final": false
+              },
+              {
+                "id": "09207420-4f00-4945-b569-df3fbf95f621",
+                "text": "When a friend is a mystery",
+                "rhyming_score": 0.2,
+                "is_final": false
+              },
+              {
+                "id": "3af6ae62-dbfb-4ac5-a694-53e1c43f2872",
+                "text": "You're still a mystery to me",
+                "rhyming_score": 0.2,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 8
+          },
+          {
+            "id": "bc3f9c7b-56e7-4fe6-ab2c-87aebfdc3fca",
+            "original_text": "Sun kätesi saa aikaan aselevon",
+            "position": 1,
+            "rhyming_groups": [
+              "C2_R1"
+            ],
+            "alternatives": [
+              {
+                "id": "e5fab24e-0ad1-40f7-b28c-259286c448d1",
+                "text": "Sun kätesi saa aikaan aselevon",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "886d1fdc-3ca1-418c-83d9-0e11c72a8319",
+                "text": "Your touch makes the warring world cease to be",
+                "rhyming_score": 1.0,
+                "is_final": false
+              },
+              {
+                "id": "d393081a-e303-4508-b2e7-c6a09313d87f",
+                "text": "Your arms end the wars that are happening here",
+                "rhyming_score": 0.2,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 11
+          }
+        ]
+      },
+      {
+        "id": "fac275cb-0da0-44f7-88b1-a4482c23ae29",
+        "name": "Verse 1",
+        "attributes": {},
+        "lines": [
+          {
+            "id": "c3b6f548-6167-43f8-b731-df61f936b7e8",
+            "original_text": "Maisemat ohi vilahtavat",
+            "position": 0,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "6910b54e-661b-49f8-865e-bcdbdc5bcedc",
+                "text": "Maisemat ohi vilahtavat",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "f0199efc-779c-4c46-9a2f-64f0ed1d3851",
+                "text": "The scenery is flashing by",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "a1152eda-5159-44f4-8640-eb19e9fae082",
+                "text": "Bus windows are blurring past",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 9
+          },
+          {
+            "id": "2a4e8196-3683-4cf8-b31d-fc608d90f530",
+            "original_text": "Ja rikkaus maailman",
+            "position": 1,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "2e0cf8df-329b-4191-8481-3120f33ef2c4",
+                "text": "Ja rikkaus maailman",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "a170bdba-56ee-468a-945f-82da4ab09e6e",
+                "text": "And world's great richness",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "8889264d-3913-4d98-aa63-90bd7d97afd2",
+                "text": "Riches, desires, fights pass",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 6
+          },
+          {
+            "id": "7ed20339-c253-45ba-bd93-65f8220ff5e9",
+            "original_text": "Tunteet murentaa",
+            "position": 2,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "ef692ee7-9efe-4e41-b720-1c65e75f8682",
+                "text": "Tunteet murentaa",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "b8228f75-d853-4fea-bd8a-bc306cf570c4",
+                "text": "Crumbles feelings down",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "5b2be53c-57c3-4d65-a7c7-e56fbaab182f",
+                "text": "Crumble feelings down",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 5
+          },
+          {
+            "id": "378cfd68-b573-4c37-9706-e156217ee1a8",
+            "original_text": "Saan kirpparilta",
+            "position": 3,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "ceb2c45f-fb2f-4f02-9cdf-36091cbd1106",
+                "text": "Saan kirpparilta",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "4562be92-e6a3-4298-ac83-8bacbfebf043",
+                "text": "At the flea market",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "7219c3e6-bc02-4c8d-bebe-4097358f6a2f",
+                "text": "Love in scraps I find",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 5
+          },
+          {
+            "id": "0e868ad3-0a8e-437a-98a0-e891746cef15",
+            "original_text": "samanlaisen",
+            "position": 4,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "5aecbbe0-14c7-46d8-9be3-dfa2af26bbf0",
+                "text": "samanlaisen",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "f91cfa2b-bf5a-43f2-adda-d66535156bd9",
+                "text": "I can find the",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "95a9786d-5597-471b-8dc7-d48cebc93cdf",
+                "text": "Second hand",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 4
+          },
+          {
+            "id": "14acdd39-68c9-4f36-9bc6-bdb27abff882",
+            "original_text": "tavaran",
+            "position": 5,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "6254b182-a66a-4890-a1f0-c6f16b6e9045",
+                "text": "tavaran",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "c7120ab1-0583-4a75-b655-c264bbcdae47",
+                "text": "Same old stuff",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "d423dfdb-ae89-468e-a7d0-7c73696077b9",
+                "text": "Used stuff",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 3
+          },
+          {
+            "id": "8238a8bb-e339-4273-b1c5-9854d0cea339",
+            "original_text": "Hän osaa mun ajatukset lukea",
+            "position": 6,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "6236c6c6-cf7b-4aa4-8c5e-f19fa2bdc81f",
+                "text": "Hän osaa mun ajatukset lukea",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "2c367045-0c35-41aa-8e8a-c5e16607965c",
+                "text": "She knows how to read all of my own thoughts",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "d7aeda31-fb81-4277-9639-6c2ec2850ee1",
+                "text": "She knows how to read all of my thoughts",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 10
+          },
+          {
+            "id": "2b897303-f312-4a60-a4cc-6640f525d16b",
+            "original_text": "Vain sua en saa",
+            "position": 7,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "c843d666-a43b-42c8-93d9-3636c40e5b79",
+                "text": "Vain sua en saa",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "4734dca6-a69a-470f-b988-b89b16013582",
+                "text": "Only you I can't",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "94bc3d29-53de-4e80-9bfc-929e118ed584",
+                "text": "Only you are aim",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 4
+          },
+          {
+            "id": "33cb601d-916d-43e9-8447-dab1e91e9c1b",
+            "original_text": "Mun täytyy juosta",
+            "position": 8,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "5a6cddea-ca9a-472b-ac36-451061e7040b",
+                "text": "Mun täytyy juosta",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "4e288e04-6ee9-4441-89c1-6ccc4a44ae21",
+                "text": "I have got to run",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "9951b74b-69da-44f8-a8d8-9344fcc57b62",
+                "text": "And I have got to run",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 5
+          }
+        ]
+      },
+      {
+        "id": "1c22cd72-1a61-4b2c-9921-3255f517229f",
+        "name": "Instrumental",
+        "attributes": {},
+        "lines": [
+          {
+            "id": "2f438697-847d-43a6-b4d5-589ceb525234",
+            "original_text": "Rauha viimeisellä hengenvedolla",
+            "position": 0,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "471dfe25-d2fc-49de-8895-9856432e60df",
+                "text": "Rauha viimeisellä hengenvedolla",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "04f399e0-1a1f-4976-982d-b587eea64dd8",
+                "text": "Peace with the very last breath that I will take",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 11
+          },
+          {
+            "id": "483ce571-e5d6-40ba-836f-7ee9140a8e44",
+            "original_text": "Kun rikkautta ei me saadakkaan",
+            "position": 1,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "b1aa196d-bfc9-4958-b6ec-81541315d441",
+                "text": "Kun rikkautta ei me saadakkaan",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "e54849ff-b3a5-4d62-a260-19107a0e05b8",
+                "text": "Since we will never get the riches",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 9
+          }
+        ]
+      },
+      {
+        "id": "a08e946d-f654-4728-a027-b569636f2595",
+        "name": "Bridge 1",
+        "attributes": {},
+        "lines": [
+          {
+            "id": "48eb4b16-a73b-434b-b660-8d003f604669",
+            "original_text": "Yltäkylläinen tykkää valittaa",
+            "position": 0,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "df94b034-bec7-4188-80dc-a67db6c0939e",
+                "text": "Yltäkylläinen tykkää valittaa",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "7ae7c14e-5266-4979-8e58-e215eca6b0b0",
+                "text": "The wealthy people like to complain",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "e8a38487-161b-4dc9-afc8-2d0a2d2e401c",
+                "text": "Overabundance lights the loner's night",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 9
+          },
+          {
+            "id": "6974a442-91ad-47a1-9a15-409ab6aa2bdd",
+            "original_text": "Uusi auto vain himona",
+            "position": 1,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "01834b4a-d6e6-438b-8d81-136164d463d4",
+                "text": "Uusi auto vain himona",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "e098e97f-0c2a-48c3-95fb-804ebfd989d8",
+                "text": "New car is their only desire",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "83c50208-d8c5-4d54-922c-327e089f69d6",
+                "text": "A new car is their only greed",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 8
+          },
+          {
+            "id": "62d5a4ae-c13d-4aef-b6bc-a3d4adb88528",
+            "original_text": "Mul olis varaa lämpimään ateriaan",
+            "position": 2,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "28baa599-3413-4caf-9734-0fbf1e340be9",
+                "text": "Mul olis varaa lämpimään ateriaan",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "30c71dbd-587d-4592-9fee-5f53b3fe16ff",
+                "text": "I could afford a warm meal every single day",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "1ff4e096-2203-415e-a8a5-85e15f99f4f8",
+                "text": "I could afford a heated meal for us",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 11
+          },
+          {
+            "id": "4e445e93-2427-47e1-916d-cb7e7319b2c7",
+            "original_text": "Mut haluun sun vuoksi laihduttaa",
+            "position": 3,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "29916e6a-2826-4970-9ed8-eed941922b24",
+                "text": "Mut haluun sun vuoksi laihduttaa",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "c75641e2-25fc-44d2-8c56-20bdd662c3ed",
+                "text": "But I want to lose weight for you",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "6a4b98dd-26fd-45f0-970a-c606cfec15fa",
+                "text": "But I choose the hunger path for you tonight",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 9
+          },
+          {
+            "id": "c61b115d-b7c0-466a-b506-746a614d8cd9",
+            "original_text": "Ei haittaa, meil tarina on",
+            "position": 4,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "ce0e33cf-a19c-4818-a111-880e082ec0d6",
+                "text": "Ei haittaa, meil tarina on",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "2af631a3-1d5a-4401-9f04-7e2d37dd3720",
+                "text": "No matter we have a story",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "c124364c-e21d-4295-b791-1cb21a8938da",
+                "text": "It's okay, we have a tale",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 7
+          },
+          {
+            "id": "b722bf37-28f2-4804-b324-af62425633f6",
+            "original_text": "Vaik piilosuhde estää eroo",
+            "position": 5,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "b2c79475-0752-47eb-bb1d-59d55495bd8e",
+                "text": "Vaik piilosuhde estää eroo",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "0ddf366e-d36e-4288-81d9-39f679a7e92c",
+                "text": "Though secret love stops us parting",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "cf59b9fa-c1b5-46a8-9e7f-a04a17d9a5cc",
+                "text": "Though secret love holds the rail",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 8
+          }
+        ]
+      },
+      {
+        "id": "339dc6e2-5dd2-45b6-8bcd-b4cd9afb15b8",
+        "name": "Bridge 2",
+        "attributes": {},
+        "lines": [
+          {
+            "id": "b73bcee8-319f-49fd-955a-a40667f1f885",
+            "original_text": "Me suudellaan, väärin ois lopettaa",
+            "position": 0,
+            "rhyming_groups": [
+              "B2_R1"
+            ],
+            "alternatives": [
+              {
+                "id": "410eb898-8e2b-49eb-9b1c-fb0896ec40b5",
+                "text": "Me suudellaan, väärin ois lopettaa",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "7464b3f9-00e9-44ed-95e9-8debdf7cbc15",
+                "text": "We kiss, it would be wrong to end it here",
+                "rhyming_score": 0.2,
+                "is_final": false
+              },
+              {
+                "id": "a9054761-f0db-466d-9469-ba5dfe25cba0",
+                "text": "We kiss and it would be wrong to stop",
+                "rhyming_score": 0.2,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 10
+          },
+          {
+            "id": "2174c74a-f72d-4c35-9449-a48765ec7639",
+            "original_text": "Meidänlaiset saa salaa rakastaa",
+            "position": 1,
+            "rhyming_groups": [
+              "B2_R1"
+            ],
+            "alternatives": [
+              {
+                "id": "c767fe02-32bf-4369-859e-83e1578108e2",
+                "text": "Meidänlaiset saa salaa rakastaa",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "1a2e7419-0fd1-4d09-afa7-a76a79ad283a",
+                "text": "People like us love while holding the fear",
+                "rhyming_score": 0.2,
+                "is_final": false
+              },
+              {
+                "id": "9cc3bd43-95e4-44d5-a1a8-daa49aa06b13",
+                "text": "Our kind holds the light before the dawn arrives",
+                "rhyming_score": 0.2,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 10
+          }
+        ]
+      },
+      {
+        "id": "c7a4d3c1-bfe3-47f6-a06b-3ee3d00614ab",
+        "name": "Chorus 3",
+        "attributes": {},
+        "lines": [
+          {
+            "id": "e38b4811-1811-4db4-9390-f915cacfddef",
+            "original_text": "Ne vastustaa meidän haluja",
+            "position": 0,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "d90be234-422e-46d8-8bbe-e999e6d302c7",
+                "text": "Ne vastustaa meidän haluja",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "4f2cd2f7-5b1d-4670-83e9-7ba1a10c1020",
+                "text": "They're against all of our desires",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "2a73bf5b-3ae8-44c4-a762-37264ecf1807",
+                "text": "They fight against all our desires",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 9
+          },
+          {
+            "id": "6e2832d6-0f24-4189-941f-605a55b172b9",
+            "original_text": "Et haluu diippei ajatuksia",
+            "position": 1,
+            "rhyming_groups": [
+              "C3_R1"
+            ],
+            "alternatives": [
+              {
+                "id": "1c17592a-0331-4f94-a6ce-6be54108b633",
+                "text": "Et haluu diippei ajatuksia",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "eee6cfc7-9ba9-4660-b403-020425c5eb06",
+                "text": "You don't want any deep thoughts in your head",
+                "rhyming_score": 0.2,
+                "is_final": false
+              },
+              {
+                "id": "2db164e3-f541-468f-877c-e854c7b05e67",
+                "text": "You don't want any of my deep thoughts",
+                "rhyming_score": 0.2,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 10
+          },
+          {
+            "id": "a1a4d8a3-4294-4d9f-8fc5-8cdf91064051",
+            "original_text": "Meidänlaiset saa salaa rakastaa",
+            "position": 2,
+            "rhyming_groups": [
+              "C3_R1"
+            ],
+            "alternatives": [
+              {
+                "id": "57f760f1-045b-470d-aec3-9aab41fe3707",
+                "text": "Meidänlaiset saa salaa rakastaa",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "0929e167-7926-4026-b428-1c39b3ecc41b",
+                "text": "People like us love in secret instead",
+                "rhyming_score": 0.2,
+                "is_final": false
+              },
+              {
+                "id": "fefae9a0-7486-49ed-83cd-d7f2183cf84a",
+                "text": "Our kind finds the life in the light tonight",
+                "rhyming_score": 0.2,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 10
+          }
+        ]
+      },
+      {
+        "id": "7d5fc0bc-bd0b-41e1-97af-8dbc47c4f66d",
+        "name": "Chorus 3 Outro",
+        "attributes": {},
+        "lines": [
+          {
+            "id": "617f1474-d154-4920-8990-63919c3f05f2",
+            "original_text": "Vaaras kaikki on tuhoutua",
+            "position": 0,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "4b68c6c6-d1de-4172-812f-020edc33d00f",
+                "text": "Vaaras kaikki on tuhoutua",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "d1be0535-42ad-460a-9bcb-88de9cbd195d",
+                "text": "All is in danger to fall apart",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 9
+          },
+          {
+            "id": "60c128b3-8885-44b7-835a-3cb21aebfd39",
+            "original_text": "kadul kylmäl kaupungin (kaupungin)",
+            "position": 1,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "2ed2d05c-2ccd-4a26-969d-a346538995a2",
+                "text": "kadul kylmäl kaupungin (kaupungin)",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "5b6210b3-33a3-48a1-91f4-80f718993808",
+                "text": "On the cold street of the town (of the town)",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 10
+          },
+          {
+            "id": "0a10183e-c09c-44d1-83b3-d8c255cc5c1a",
+            "original_text": "Vaaras kaikki on tuhoutua",
+            "position": 2,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "bf793a81-d816-4e28-9d57-492865e4d447",
+                "text": "Vaaras kaikki on tuhoutua",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "8194262b-702c-4970-908c-14f748e400a5",
+                "text": "All is in danger to fall apart",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 9
+          },
+          {
+            "id": "cd3c6b01-a557-47c9-bddd-cce7b39ee769",
+            "original_text": "kadul kylmäl kaupungin (kaupungin)",
+            "position": 3,
+            "rhyming_groups": [],
+            "alternatives": [
+              {
+                "id": "ae006e52-bbeb-4f0c-919f-a627c31d6569",
+                "text": "kadul kylmäl kaupungin (kaupungin)",
+                "rhyming_score": 0.0,
+                "is_final": false
+              },
+              {
+                "id": "339219cb-42f9-4473-b395-bcc3dc0e59a8",
+                "text": "On the cold street of the town (of the town)",
+                "rhyming_score": 0.0,
+                "is_final": true
+              }
+            ],
+            "syllable_count": 10
+          }
+        ]
+      }
+    ]
+  },
+  "rhyming_groups": [
+    {
+      "group_id": "C1_R1",
+      "group_type": "END_RHYME",
+      "member_lines": [
+        {
+          "part_name": "Chorus 1",
+          "line_position": 4
+        },
+        {
+          "line_position": 5,
+          "part_name": "Chorus 1"
+        }
+      ]
+    },
+    {
+      "group_id": "C2_R1",
+      "group_type": "END_RHYME",
+      "member_lines": [
+        {
+          "part_name": "Chorus 2",
+          "line_position": 0
+        },
+        {
+          "line_position": 1,
+          "part_name": "Chorus 2"
+        }
+      ]
+    },
+    {
+      "group_id": "B2_R1",
+      "group_type": "END_RHYME",
+      "member_lines": [
+        {
+          "part_name": "Bridge 2",
+          "line_position": 0
+        },
+        {
+          "part_name": "Bridge 2",
+          "line_position": 1
+        }
+      ]
+    },
+    {
+      "group_id": "C3_R1",
+      "group_type": "END_RHYME",
+      "member_lines": [
+        {
+          "part_name": "Chorus 3",
+          "line_position": 1
+        },
+        {
+          "line_position": 2,
+          "part_name": "Chorus 3"
+        }
+      ]
+    }
+  ],
+  "combinations": [],
+  "active_combination_id": null
+}
