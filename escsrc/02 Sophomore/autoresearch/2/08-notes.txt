@@ -1,0 +1,22 @@
+# Notes: Song 8
+
+## Source
+Improved from Folder A song `08`.
+
+## Main Review Problems Addressed
+- Hook was extremely cringe/explicit
+- Verses were graphic, limiting radio usability
+
+## What Changed
+- Retitled to a cleaner, hookable image: `Paper Bag`.
+- Style brief set to playful pop-EDM.
+- Lyrics rewritten to keep the embarrassment-at-counter premise, but PG-13 and consent-forward.
+
+## Why This Should Score Better
+Improves `anti_cringe_safety`, `radio_accessibility`, `native_english_naturalness`, and `multilingual_accessibility`.
+
+## Structure Preservation
+Kept intro/chorus/verse/pre/chorus/verse/pre/chorus/outro pattern.
+
+## Remaining Risks
+Still a potentially awkward topic; delivery should stay playful, not explicit.

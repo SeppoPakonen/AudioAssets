@@ -1,0 +1,56 @@
+# Review: Song 12
+
+## Files Reviewed
+
+- Title: `12-title.txt`
+- Style: `12-style.txt`
+- Text: `12-text.txt`
+
+## Short Summary
+Horror-ride concept is interesting, but it veers into explicit porn-meme and implied non-consensual imagery, which is a major safety and anti-cringe issue.
+
+## Title Review
+
+Title: **Tentacles**
+
+'Tentacles' is vivid but signals the problem: audiences will expect sexual content; decide if that's intended.
+
+## Style Review
+No style file present for this song; needs one.
+
+## Lyrics Review
+Has strong horror visuals early. The 'Step-Bro' line is an internet porn meme and will likely kill credibility. Later lines imply assault/blackout; risky without clear framing.
+
+## Critical Listener Risks
+- Safety/consent: implied coercion/blackout is high-risk and may be unacceptable for the concept.
+- Anti-cringe: porn-meme reference is instant skip.
+- Radio: content is not radio-friendly.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 5.5 |  |
+| Style Specificity | 0.0 |  |
+| Genre Credibility | 4.8 |  |
+| Radio Accessibility | 2.0 |  |
+| Hook / Repetition Potential | 4.8 |  |
+| Lyric Clarity | 5.8 |  |
+| Lyric Originality | 7.0 |  |
+| Emotional Impact | 5.5 |  |
+| Anti-Cringe Safety | 1.0 |  |
+| Multilingual Accessibility | 5.5 |  |
+| Native English Naturalness | 6.0 |  |
+| Overall Song Potential | 3.8 |  |
+
+## Main Problems to Fix
+- Porn-meme line.
+- Implied non-consensual/blackout elements.
+- Missing style file.
+- Needs clear tone: camp horror vs serious.
+
+## Improvement Directions
+- Remove the meme line entirely.
+- If keeping horror, keep it supernatural/campy; avoid sexual coercion.
+- Make chorus a clean, chantable horror hook.
+- Add style brief (dark electro/industrial, tempo, sound design).

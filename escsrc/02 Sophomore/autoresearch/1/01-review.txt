@@ -1,0 +1,56 @@
+# Review: Song 1
+
+## Files Reviewed
+
+- Title: `01-title.txt`
+- Style: `01-style.txt`
+- Text: `01-text.txt`
+
+## Short Summary
+Catchy core idea, but the title is very long and the verses lean hard on dated slang/filler (bruh/yo/nah). Hook works; language needs cleanup to avoid anti-cringe skip.
+
+## Title Review
+
+Title: **Let’s Go Somewhere Just Me And You**
+
+Too long for playlists/chanting; the phrase is hookable but should be shortened (e.g., keep the 'Just Me and You' core).
+
+## Style Review
+Style file is generic and has grammar issues (A American, vocalists sings). Needs BPM, palette, vocal guidance, and EuroPulse specifics.
+
+## Lyrics Review
+Strong repetition and clear romantic ask. Biggest problems: non-native phrasing (Now what with you gon’ happen), tonal whiplash slang, and filler interjections that read like parody.
+
+## Critical Listener Risks
+- Anti-cringe youth listener: bruh/yo/nah adlibs and awkward questions can feel like 'adults writing teen slang'.
+- Native English: several lines are unidiomatic and may not scan naturally sung.
+- EuroPulse: needs more specific imagery than generic 'summer/beach/crush'.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 5.0 |  |
+| Style Specificity | 4.0 |  |
+| Genre Credibility | 5.5 |  |
+| Radio Accessibility | 6.2 |  |
+| Hook / Repetition Potential | 7.2 |  |
+| Lyric Clarity | 6.5 |  |
+| Lyric Originality | 5.0 |  |
+| Emotional Impact | 6.0 |  |
+| Anti-Cringe Safety | 4.2 |  |
+| Multilingual Accessibility | 6.7 |  |
+| Native English Naturalness | 4.8 |  |
+| Overall Song Potential | 6.0 |  |
+
+## Main Problems to Fix
+- Title length.
+- Dated/forced slang adlibs.
+- Unidiomatic lines in chorus tag.
+- Verses need 1-2 concrete images.
+
+## Improvement Directions
+- Shorten title to a 2–4 word hook phrase.
+- Remove bruh/yo/nah filler; keep one signature adlib max.
+- Rewrite the chorus tag into plain, singable English.
+- Add one specific scene detail (place/object) to ground the summer crush.

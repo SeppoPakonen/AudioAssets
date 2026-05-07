@@ -1,0 +1,56 @@
+# Review: Song 10
+
+## Files Reviewed
+
+- Title: `10-title.txt`
+- Style: `10-style.txt`
+- Text: `10-text.txt`
+
+## Short Summary
+Raw self-worth / loneliness theme has impact, but the framing is harsh and the Tinder reference dates it. Needs more empathy and less self-insult to be broadly listenable.
+
+## Title Review
+
+Title: **I no longer**
+
+'I no longer' is incomplete; needs a clearer emotional noun/verb (e.g., 'I Can't See Beauty').
+
+## Style Review
+No style file present for this song; needs one.
+
+## Lyrics Review
+Chorus is clear but repetitive. Verses have strong honesty, but some lines feel incel-adjacent/self-hate in a way that can push listeners away.
+
+## Critical Listener Risks
+- Low-friction: heavy negativity may repel without a hopeful turn.
+- Anti-cringe: 'too ugly' lists can feel self-pitying.
+- Timelessness: app-name reference dates the lyric.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 3.8 |  |
+| Style Specificity | 0.0 |  |
+| Genre Credibility | 5.8 |  |
+| Radio Accessibility | 5.2 |  |
+| Hook / Repetition Potential | 6.0 |  |
+| Lyric Clarity | 6.8 |  |
+| Lyric Originality | 6.2 |  |
+| Emotional Impact | 7.2 |  |
+| Anti-Cringe Safety | 4.8 |  |
+| Multilingual Accessibility | 6.5 |  |
+| Native English Naturalness | 6.2 |  |
+| Overall Song Potential | 5.8 |  |
+
+## Main Problems to Fix
+- Title incomplete.
+- Too much self-insult list writing.
+- Tinder mention dates it.
+- Needs a turn/relief section.
+
+## Improvement Directions
+- Retitle to the chorus thesis.
+- Shift verse from insults to felt experience (room, night, phone glow).
+- Replace app name with generic 'swipe'.
+- Add a bridge that offers a small hope or self-respect.

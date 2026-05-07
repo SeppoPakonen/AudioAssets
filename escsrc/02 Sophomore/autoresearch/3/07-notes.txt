@@ -1,0 +1,24 @@
+# Notes: Song 7
+
+## Source
+Improved from Folder A song `07`.
+
+## Main Review Problems Addressed
+- Title phrasing awkward
+- A few invented/clunky compounds
+- Needed a clearer style lane to support the mood
+
+## What Changed
+- Retitled to the simplest hook word: `Jitters`.
+- Style brief defined as dark-pop with anxious club energy.
+- Lyrics polished for naturalness while preserving structure and chorus identity.
+- Added one concrete bar-sound image (“countdown”) to lift lyric originality.
+
+## Why This Should Score Better
+Improves `title_strength`, `style_specificity`, `native_english_naturalness`, and `lyric_clarity`.
+
+## Structure Preservation
+Preserved verse/chorus/verse/chorus/bridge/chorus.
+
+## Remaining Risks
+Alcohol theme remains; needs empathetic delivery so it feels human, not glamorized.

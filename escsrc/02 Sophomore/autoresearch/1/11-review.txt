@@ -1,0 +1,54 @@
+# Review: Song 11
+
+## Files Reviewed
+
+- Title: `11-title.txt`
+- Style: `11-style.txt`
+- Text: `11-text.txt`
+
+## Short Summary
+Clear story of leaving a messy situation. Some teen-dialect phrases feel forced, but the hook is solid and the structure is radio-usable.
+
+## Title Review
+
+Title: **Great Escape (Teen dialect remix)**
+
+'Great Escape' is strong; the parenthetical is extra but acceptable.
+
+## Style Review
+No style file present for this song; needs one.
+
+## Lyrics Review
+Chorus works. Verses can be tightened; some slang ('big L', 'fr') may age fast and sound non-native.
+
+## Critical Listener Risks
+- Anti-cringe: slang authenticity risk.
+- Native English: a few phrases are off.
+- EuroPulse: needs more sonic identity in style brief.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.2 |  |
+| Style Specificity | 0.0 |  |
+| Genre Credibility | 6.2 |  |
+| Radio Accessibility | 6.8 |  |
+| Hook / Repetition Potential | 7.0 |  |
+| Lyric Clarity | 6.8 |  |
+| Lyric Originality | 5.8 |  |
+| Emotional Impact | 6.5 |  |
+| Anti-Cringe Safety | 5.0 |  |
+| Multilingual Accessibility | 6.6 |  |
+| Native English Naturalness | 5.5 |  |
+| Overall Song Potential | 6.4 |  |
+
+## Main Problems to Fix
+- Missing style file.
+- Slang can feel forced.
+- Some verse lines are wordy.
+
+## Improvement Directions
+- Replace 'teen dialect' with clean conversational English.
+- Keep the escape hook; sharpen one verse image.
+- Add style brief (tempo, bass, drums, guitar solo intent).

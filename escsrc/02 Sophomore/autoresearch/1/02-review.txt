@@ -1,0 +1,54 @@
+# Review: Song 2
+
+## Files Reviewed
+
+- Title: `02-title.txt`
+- Style: `02-style.txt`
+- Text: `02-text.txt`
+
+## Short Summary
+Nostalgic festival concept is clear and relatable. Title is bland, and a few lines pull in modern online-culture phrasing that risks dating the track.
+
+## Title Review
+
+Title: **Old tune**
+
+'Old tune' is generic; works as a placeholder but not memorable. Consider a more specific hook phrase from the chorus.
+
+## Style Review
+Style is detailed but reads like a generic AI prompt list. Needs tighter 'do/avoid' and EuroPulse direction; also fix wording/consistency.
+
+## Lyrics Review
+Verses have good observational detail (wristband/gate/lines). Some clunky bits (radio ratio, triggered) and a couple typos (familar). Chorus is solid and singable.
+
+## Critical Listener Risks
+- Native English: a few unnatural coinages ('radio ratio') and typos.
+- Anti-cringe: online discourse words ('triggered') can feel try-hard or dated.
+- Low-friction listener: verse density may be a bit talky; keep chorus payoff big.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 4.8 |  |
+| Style Specificity | 6.5 |  |
+| Genre Credibility | 6.5 |  |
+| Radio Accessibility | 6.8 |  |
+| Hook / Repetition Potential | 6.8 |  |
+| Lyric Clarity | 6.8 |  |
+| Lyric Originality | 6.2 |  |
+| Emotional Impact | 6.4 |  |
+| Anti-Cringe Safety | 5.8 |  |
+| Multilingual Accessibility | 6.5 |  |
+| Native English Naturalness | 6.2 |  |
+| Overall Song Potential | 6.6 |  |
+
+## Main Problems to Fix
+- Title too generic.
+- Some lines feel like internet-commentary rather than timeless memory.
+- Verse is a bit wordy/talk-rap.
+
+## Improvement Directions
+- Retitle using a chorus phrase (e.g., 'Spin It One More Time').
+- Replace online-culture words with concrete scene details.
+- Tighten verse syllables; keep the best 2-3 images per verse.

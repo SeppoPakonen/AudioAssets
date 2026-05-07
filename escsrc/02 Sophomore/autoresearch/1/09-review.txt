@@ -1,0 +1,54 @@
+# Review: Song 9
+
+## Files Reviewed
+
+- Title: `09-title.txt`
+- Style: `09-style.txt`
+- Text: `09-text.txt`
+
+## Short Summary
+Unique archaic-English argument duet. Strong imagery, but diction makes it harder for modern radio and multilingual listeners. Could be a standout if simplified slightly.
+
+## Title Review
+
+Title: **Winter night**
+
+'Winter night' is fine, but the chorus phrase 'Bright cold winter night' is stronger.
+
+## Style Review
+No style file present for this song; needs one.
+
+## Lyrics Review
+The archaic 'thou' voice is consistent, but some lines are hard to parse quickly. Chorus is memorable. Ending 'Huh?' is funny but may undercut mood.
+
+## Critical Listener Risks
+- Multilingual accessibility: archaic grammar reduces comprehension.
+- Radio: may read as novelty.
+- Anti-cringe: could flip into parody if sung too theatrically.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.0 |  |
+| Style Specificity | 0.0 |  |
+| Genre Credibility | 5.8 |  |
+| Radio Accessibility | 5.0 |  |
+| Hook / Repetition Potential | 6.6 |  |
+| Lyric Clarity | 5.2 |  |
+| Lyric Originality | 7.4 |  |
+| Emotional Impact | 6.3 |  |
+| Anti-Cringe Safety | 5.5 |  |
+| Multilingual Accessibility | 4.0 |  |
+| Native English Naturalness | 5.0 |  |
+| Overall Song Potential | 6.0 |  |
+
+## Main Problems to Fix
+- Missing style file.
+- Too much archaic diction for fast comprehension.
+- Tone risk (novelty).
+
+## Improvement Directions
+- Add a style brief that supports 'winter drama' without parody.
+- Keep a few 'thou' lines as flavor, but simplify the rest.
+- Consider removing comedic tags like 'Huh?' if aiming serious.

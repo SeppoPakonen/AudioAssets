@@ -1,0 +1,54 @@
+# Review: Song 15
+
+## Files Reviewed
+
+- Title: `15-title.txt`
+- Style: `15-style.txt`
+- Text: `15-text.txt`
+
+## Short Summary
+Hook idea (Truth or Dare) is strong, but heavy slang and some lines are awkward/overly explicit. Needs cleaner, more timeless phrasing.
+
+## Title Review
+
+Title: **Truth or Dare**
+
+Great title: short, game-like, hookable.
+
+## Style Review
+No style file present for this song; needs one.
+
+## Lyrics Review
+Chorus has a strong refrain ('Tongues'), but the line-by-line reads like internet slang transcription. Bridge has good sensual pacing.
+
+## Critical Listener Risks
+- Anti-cringe: 'fr', 'no cap', 'sir' can read like parody.
+- Native English: slang stacking makes it feel non-native.
+- Radio: explicitness needs tasteful framing.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.6 |  |
+| Style Specificity | 0.0 |  |
+| Genre Credibility | 6.2 |  |
+| Radio Accessibility | 5.8 |  |
+| Hook / Repetition Potential | 6.8 |  |
+| Lyric Clarity | 6.4 |  |
+| Lyric Originality | 5.8 |  |
+| Emotional Impact | 6.0 |  |
+| Anti-Cringe Safety | 4.2 |  |
+| Multilingual Accessibility | 6.2 |  |
+| Native English Naturalness | 4.8 |  |
+| Overall Song Potential | 6.0 |  |
+
+## Main Problems to Fix
+- Missing style file.
+- Slang overload.
+- A few awkward address terms ('sir').
+
+## Improvement Directions
+- Rewrite into clean, flirtatious English without internet slang.
+- Keep the game framing and the 'Tongues' motif.
+- Add a style brief (club-pop, call/response vocals).

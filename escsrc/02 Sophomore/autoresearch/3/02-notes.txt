@@ -1,0 +1,25 @@
+# Notes: Song 2
+
+## Source
+Improved from Folder A song `02`.
+
+## Main Review Problems Addressed
+- Title too generic
+- A few dated/online-commentary phrases
+- Verse density / talkiness
+
+## What Changed
+- Retitled to a chorus-hook phrase.
+- Style brief tightened into a specific EuroPulse dance-pop lane.
+- Replaced online-culture wording with scene details; corrected clunky phrases.
+- Chorus now contains the title phrase as a repeatable chant.
+- Added one vivid festival-image line to increase lyric originality without adding density.
+
+## Why This Should Score Better
+Improves `title_strength`, `radio_accessibility`, `multilingual_accessibility`, and `native_english_naturalness`.
+
+## Structure Preservation
+Kept intro/verse/pre/chorus/verse/bridge/chorus layout.
+
+## Remaining Risks
+Still nostalgia-forward; needs production identity so it doesn’t feel generic festival-pop.

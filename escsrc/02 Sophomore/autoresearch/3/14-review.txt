@@ -1,0 +1,46 @@
+# Review: Song 14
+
+## Files Reviewed
+
+- Title: `14-title.txt`
+- Style: `14-style.txt`
+- Text: `14-text.txt`
+
+## Short Summary
+Chorus is now easier to understand at first listen; simplified wording improves multilingual accessibility while keeping the anaphora power.
+
+## Title Review
+
+Title: **Late**
+
+Strong, clean title; fits the theme.
+
+## Style Review
+Good serious midtempo lane; needs a strong chorus lift to feel like pop, not spoken-word.
+
+## Lyrics Review
+Chorus language is less abstract; added “file number” line grounds verse 1.
+
+## Critical Listener Risks
+- Still concept-heavy; keep melodic phrasing and avoid overstuffing verses.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.0 | Simple, clear. |
+| Style Specificity | 7.4 | Solid. |
+| Genre Credibility | 7.1 | Production matters. |
+| Radio Accessibility | 6.9 | Heavy theme. |
+| Hook / Repetition Potential | 7.4 | Anaphora is strong. |
+| Lyric Clarity | 7.2 | Improved. |
+| Lyric Originality | 6.8 | Strong idea, now clearer. |
+| Emotional Impact | 7.1 | Resonant theme. |
+| Anti-Cringe Safety | 7.3 | Serious, not preachy. |
+| Multilingual Accessibility | 7.1 | Better word choices. |
+| Native English Naturalness | 7.2 | Smoother chorus. |
+| Overall Song Potential | 7.1 | Good with the right topline. |
+
+## Main Problems to Fix
+- Consider one more concrete image in verse 2 if you want more “scene” and less concept.
+

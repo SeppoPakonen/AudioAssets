@@ -1,0 +1,22 @@
+# Notes: Song 13
+
+## Source
+Improved from Folder A song `13`.
+
+## Main Review Problems Addressed
+- Missing style brief
+- Minor rhythm tightening
+
+## What Changed
+- Style brief added (indie-dance/pop-rock singalong lane).
+- Lyrics only lightly polished for flow; kept humor and structure.
+- Added one rehearsal-room image line to give verse 1 extra texture.
+
+## Why This Should Score Better
+Improves `style_specificity`, `genre_credibility`, and slightly `radio_accessibility`.
+
+## Structure Preservation
+Preserved verse/chorus/verse/chorus/bridge/final chorus.
+
+## Remaining Risks
+Alcohol joke in chorus is fine in-context, but delivery should keep it playful, not messy.

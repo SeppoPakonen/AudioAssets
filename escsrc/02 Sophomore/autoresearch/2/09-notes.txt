@@ -1,0 +1,22 @@
+# Notes: Song 9
+
+## Source
+Improved from Folder A song `09`.
+
+## Main Review Problems Addressed
+- Archaic 'thou' diction reduced clarity and risked novelty/parody
+- Missing style brief
+
+## What Changed
+- Retitled to the chorus hook phrase.
+- Style brief added (cinematic winter-pop, northern-lights shimmer).
+- Lyrics modernized while keeping duet argument structure and chorus identity.
+
+## Why This Should Score Better
+Improves `multilingual_accessibility`, `native_english_naturalness`, `radio_accessibility`, and `style_specificity`.
+
+## Structure Preservation
+Kept verse/pre/chorus/verse/pre/chorus/bridge/chorus shape.
+
+## Remaining Risks
+Still dramatic; performance should stay sincere, not theatrical.

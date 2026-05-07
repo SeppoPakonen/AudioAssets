@@ -1,0 +1,53 @@
+# Review: Song 6
+
+## Files Reviewed
+
+- Title: `06-title.txt`
+- Style: `06-style.txt`
+- Text: `06-text.txt`
+
+## Short Summary
+Best-written set here: clear theme, consistent tone, and strong hook. Minor improvements: tighten a couple slangy bits and sharpen imagery.
+
+## Title Review
+
+Title: **Thief of the Heart**
+
+'Thief of the Heart' is classic but effective; fits the concept.
+
+## Style Review
+Style points to folk-pop at 130 BPM, but needs more actionable production notes.
+
+## Lyrics Review
+Solid. A few words are slightly awkward (soft-sweet, so chill) but overall flows well and is easy to sing.
+
+## Critical Listener Risks
+- EuroPulse: could feel a bit 'cute' unless production gives it edge.
+- Native English: minor phrasing polish needed.
+- Hook: chorus is good but could be even more quotable.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.0 |  |
+| Style Specificity | 4.5 |  |
+| Genre Credibility | 6.8 |  |
+| Radio Accessibility | 7.2 |  |
+| Hook / Repetition Potential | 7.0 |  |
+| Lyric Clarity | 7.4 |  |
+| Lyric Originality | 6.5 |  |
+| Emotional Impact | 7.0 |  |
+| Anti-Cringe Safety | 6.8 |  |
+| Multilingual Accessibility | 7.3 |  |
+| Native English Naturalness | 6.5 |  |
+| Overall Song Potential | 7.2 |  |
+
+## Main Problems to Fix
+- Style brief too short.
+- A couple slang tags weaken timelessness.
+
+## Improvement Directions
+- Expand style file with tempo feel, instrumentation, and vocal references.
+- Swap 1-2 slang phrases for cleaner romantic language.
+- Consider one sharper signature image in verse 2.

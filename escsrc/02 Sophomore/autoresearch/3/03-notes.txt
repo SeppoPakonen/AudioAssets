@@ -1,0 +1,24 @@
+# Notes: Song 3
+
+## Source
+Improved from Folder A song `03`.
+
+## Main Review Problems Addressed
+- Over-explicit / high-cringe phrases
+- Unidiomatic grammar and slang tags
+
+## What Changed
+- Retitled to a clearer hook phrase.
+- Style brief reframed as tender pop/R&B duet with explicit 'avoid graphic wording'.
+- Lyrics rewritten to keep desire/intimacy but in suggestive, radio-safe language.
+- Hook now repeats 'Morning time / stuck in my mind' cleanly.
+- Added one simple morning-image payoff line to make the hook feel more personal.
+
+## Why This Should Score Better
+Improves `anti_cringe_safety`, `radio_accessibility`, `native_english_naturalness`, and `multilingual_accessibility`.
+
+## Structure Preservation
+Kept verse/chorus/verse/chorus/alt-chorus/bridge/final chorus shape.
+
+## Remaining Risks
+Theme is still intimate; delivery must stay warm and sincere, not cheesy.

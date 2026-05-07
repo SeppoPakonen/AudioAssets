@@ -1,0 +1,22 @@
+# Notes: Song 15
+
+## Source
+Improved from Folder A song `15`.
+
+## Main Review Problems Addressed
+- Slang overload and awkward address terms
+- Missing/weak style specificity for intended club-pop lane
+
+## What Changed
+- Style brief rewritten as EuroPulse club-pop duet.
+- Lyrics rewritten into cleaner, more timeless flirtation while keeping structure and the 'Truth or Dare' frame.
+- Removed internet slang and 'sir' phrasing; tightened bridge repetition.
+
+## Why This Should Score Better
+Improves `anti_cringe_safety`, `native_english_naturalness`, `radio_accessibility`, and `genre_credibility`.
+
+## Structure Preservation
+Kept verse/chorus/post/verse/chorus/bridge/chorus/outro flow.
+
+## Remaining Risks
+Still sensual; delivery must stay confident and not melodramatic.

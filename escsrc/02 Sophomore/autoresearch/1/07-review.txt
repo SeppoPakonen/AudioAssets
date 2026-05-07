@@ -1,0 +1,54 @@
+# Review: Song 7
+
+## Files Reviewed
+
+- Title: `07-title.txt`
+- Style: `07-style.txt`
+- Text: `07-text.txt`
+
+## Short Summary
+Strong anxious-night concept, good chorus pattern. Some lines are awkward/over-wordy, and the drinking angle can read bleak without a clear emotional center.
+
+## Title Review
+
+Title: **My jittering**
+
+'My jittering' is slightly awkward; 'Jitters' or 'Jittering' may sing better.
+
+## Style Review
+No style file present for this song; needs one.
+
+## Lyrics Review
+Chorus is clear and repeats well. Verses have good anxiety detail but can be tightened; a few lines are clunky (throat-throw).
+
+## Critical Listener Risks
+- Low-friction: heavy drinking theme needs a clean hook to stay listenable.
+- Native English: some invented phrases and over-dense bars.
+- EuroPulse: could work as dark-pop if production supports it.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 5.6 |  |
+| Style Specificity | 0.0 |  |
+| Genre Credibility | 6.0 |  |
+| Radio Accessibility | 6.0 |  |
+| Hook / Repetition Potential | 6.6 |  |
+| Lyric Clarity | 6.2 |  |
+| Lyric Originality | 6.3 |  |
+| Emotional Impact | 6.8 |  |
+| Anti-Cringe Safety | 6.0 |  |
+| Multilingual Accessibility | 6.3 |  |
+| Native English Naturalness | 5.2 |  |
+| Overall Song Potential | 6.4 |  |
+
+## Main Problems to Fix
+- Missing style file.
+- A few awkward invented phrases.
+- Verse density.
+
+## Improvement Directions
+- Add a style brief (tempo, genre, vocal, groove).
+- Replace awkward compounds with plain language.
+- Give the chorus one extra 'hook line' that summarises the feeling.

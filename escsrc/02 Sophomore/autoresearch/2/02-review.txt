@@ -1,0 +1,49 @@
+# Review: Song 2
+
+## Files Reviewed
+
+- Title: `02-title.txt`
+- Style: `02-style.txt`
+- Text: `02-text.txt`
+
+## Short Summary
+Retitle + chorus chant fixes the biggest weakness. Verses are now more timeless and less online-commentary. Strong candidate if the groove is right.
+
+## Title Review
+
+Title: **Spin It One More Time**
+
+Reads cleanly as a hook phrase and is easy to remember.
+
+## Style Review
+Specific, actionable, and aligned with the EuroPulse listener profiles.
+
+## Lyrics Review
+Clearer, more singable phrasing with reduced cringe risk; structure remains radio-usable.
+
+## Critical Listener Risks
+- Verse density is improved but still a touch talky; keep melodic phrasing.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.4 |  |
+| Style Specificity | 8.0 |  |
+| Genre Credibility | 7.4 |  |
+| Radio Accessibility | 7.6 |  |
+| Hook / Repetition Potential | 7.6 |  |
+| Lyric Clarity | 7.6 |  |
+| Lyric Originality | 6.5 |  |
+| Emotional Impact | 7.0 |  |
+| Anti-Cringe Safety | 7.2 |  |
+| Multilingual Accessibility | 7.4 |  |
+| Native English Naturalness | 7.4 |  |
+| Overall Song Potential | 7.4 |  |
+
+## Main Problems to Fix
+- Mostly incremental now: add 1 signature image and tighten any remaining generic lines.
+
+## Improvement Directions
+- Keep the chorus hook; focus on a single quotable line in verse 1.
+- Let production carry genre credibility; keep lyrics simple and confident.

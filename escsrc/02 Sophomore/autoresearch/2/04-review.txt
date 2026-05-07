@@ -1,0 +1,49 @@
+# Review: Song 4
+
+## Files Reviewed
+
+- Title: `04-title.txt`
+- Style: `04-style.txt`
+- Text: `04-text.txt`
+
+## Short Summary
+Style brief now sells the cinematic lane and the verses read more natural. Chorus remains chantable and distinctive.
+
+## Title Review
+
+Title: **Cougar**
+
+Reads cleanly as a hook phrase and is easy to remember.
+
+## Style Review
+Specific, actionable, and aligned with the EuroPulse listener profiles.
+
+## Lyrics Review
+Clearer, more singable phrasing with reduced cringe risk; structure remains radio-usable.
+
+## Critical Listener Risks
+- Predator/prey theme can still flip into caricature if performance is over-acted.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.4 |  |
+| Style Specificity | 7.8 |  |
+| Genre Credibility | 7.2 |  |
+| Radio Accessibility | 6.8 |  |
+| Hook / Repetition Potential | 7.0 |  |
+| Lyric Clarity | 7.0 |  |
+| Lyric Originality | 7.0 |  |
+| Emotional Impact | 6.8 |  |
+| Anti-Cringe Safety | 7.0 |  |
+| Multilingual Accessibility | 7.0 |  |
+| Native English Naturalness | 7.0 |  |
+| Overall Song Potential | 7.0 |  |
+
+## Main Problems to Fix
+- Mostly incremental now: add 1 signature image and tighten any remaining generic lines.
+
+## Improvement Directions
+- Keep the chorus hook; focus on a single quotable line in verse 1.
+- Let production carry genre credibility; keep lyrics simple and confident.

@@ -1,0 +1,53 @@
+# Review: Song 13
+
+## Files Reviewed
+
+- Title: `13-title.txt`
+- Style: `13-style.txt`
+- Text: `13-text.txt`
+
+## Short Summary
+Fun, vivid band-practice story with good humor. Strongest 'non-romance' track here; already quite listenable.
+
+## Title Review
+
+Title: **We’re the One True Band**
+
+Great title: memorable and chantable.
+
+## Style Review
+No style file present for this song; needs one.
+
+## Lyrics Review
+Clear scenes, good punchlines. Chorus repeats well. Minor polish: make a couple lines tighter for singability.
+
+## Critical Listener Risks
+- EuroPulse: depends on arrangement; could go pop-punk/indie-dance.
+- Radio: humor is fine, but keep it not too inside-baseball.
+- Native English: mostly good.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.8 |  |
+| Style Specificity | 0.0 |  |
+| Genre Credibility | 6.8 |  |
+| Radio Accessibility | 7.2 |  |
+| Hook / Repetition Potential | 7.2 |  |
+| Lyric Clarity | 7.6 |  |
+| Lyric Originality | 7.0 |  |
+| Emotional Impact | 6.2 |  |
+| Anti-Cringe Safety | 7.2 |  |
+| Multilingual Accessibility | 7.3 |  |
+| Native English Naturalness | 6.8 |  |
+| Overall Song Potential | 7.2 |  |
+
+## Main Problems to Fix
+- Missing style file.
+- A few lines could be shortened for rhythm.
+
+## Improvement Directions
+- Add style brief and decide genre lane (pop-punk vs indie-dance).
+- Tighten 1-2 long lines in verse 1.
+- Keep chorus unchanged.

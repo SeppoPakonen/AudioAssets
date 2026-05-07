@@ -1,0 +1,24 @@
+# Notes: Song 1
+
+## Source
+Improved from Folder A song `01`.
+
+## Main Review Problems Addressed
+- Title too long for radio/playlist
+- Dated slang/adlib filler and unidiomatic tag lines
+- Verses needed more specific, believable detail
+
+## What Changed
+- Title shortened to a chantable hook.
+- Style brief rewritten into actionable EuroPulse guidance.
+- Lyrics cleaned into natural conversational English; removed meme slang and awkward tag.
+- Added a small bridge thought to raise emotional tension.
+
+## Why This Should Score Better
+Improves `title_strength`, `native_english_naturalness`, `anti_cringe_safety`, `radio_accessibility`, and `lyric_clarity`.
+
+## Structure Preservation
+Preserved intro/verse/chorus/verse/chorus/bridge/final chorus flow.
+
+## Remaining Risks
+Still a familiar 'summer crush' theme; production needs one signature sound/detail to stand out.

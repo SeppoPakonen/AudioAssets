@@ -1,0 +1,46 @@
+# Review: Song 6
+
+## Files Reviewed
+
+- Title: `06-title.txt`
+- Style: `06-style.txt`
+- Text: `06-text.txt`
+
+## Short Summary
+Small vivid “evidence” detail helps the classic heist metaphor feel more modern; slang removal improves naturalness.
+
+## Title Review
+
+Title: **Thief of the Heart**
+
+Classic phrase; readable and thematic.
+
+## Style Review
+Actionable lane; works as pop-rock/folk-pop or sleek pop depending on arrangement.
+
+## Lyrics Review
+Better imagery now; chorus reads less forced without the “for real” tag.
+
+## Critical Listener Risks
+- Metaphor is familiar; needs a distinctive melody or rhythm pattern for identity.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.3 | Strong and clear. |
+| Style Specificity | 7.6 | Solid guidance. |
+| Genre Credibility | 7.2 | Production decides the lane. |
+| Radio Accessibility | 7.3 | Clean and simple. |
+| Hook / Repetition Potential | 7.1 | Chorus is steady, not huge. |
+| Lyric Clarity | 7.5 | Metaphor stays readable. |
+| Lyric Originality | 6.6 | Evidence line adds flavor. |
+| Emotional Impact | 7.0 | Cute and affectionate. |
+| Anti-Cringe Safety | 7.6 | Cleaner phrasing now. |
+| Multilingual Accessibility | 7.4 | Simple structure. |
+| Native English Naturalness | 7.5 | Improved. |
+| Overall Song Potential | 7.2 | Good album track. |
+
+## Main Problems to Fix
+- Consider a sharper final line in chorus if you want more “hook punch.”
+
