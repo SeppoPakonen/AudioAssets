@@ -1,0 +1,125 @@
+# Task 4: Optional Score Comparison Between Two Latest Folders
+
+## Goal
+
+Compare the two highest-numbered folders and report whether the newer folder appears to improve on the previous one.
+
+This task is optional and should be run after the newer folder has already been reviewed.
+
+Do not rewrite songs in this task.
+
+---
+
+## Folder Selection
+
+In the current project directory, find the two highest numeric folders.
+
+Example:
+
+- folders: `1/`, `2/`, `3/`, `4/`
+- previous folder = `3/`
+- newer folder = `4/`
+
+Both folders should contain `review.json`.
+
+If either `review.json` is missing, stop and report which one is missing.
+
+---
+
+## Required Output
+
+Create a comparison file in the newer folder:
+
+- `comparison-to-previous.md`
+
+---
+
+## Comparison Requirements
+
+Read:
+
+- previous folder `review.json`
+- newer folder `review.json`
+- per-song review files from both folders, if useful
+
+Compare:
+
+- folder overall score
+- category averages
+- per-song overall scores
+- main risks
+- whether improvements created new problems
+
+---
+
+## Suggested Output Structure
+
+```markdown
+# Comparison to Previous Folder
+
+## Folders Compared
+
+- Previous folder: `<previous>`
+- Newer folder: `<newer>`
+
+## Overall Result
+
+State whether the newer folder improved, declined, or changed mixedly.
+
+## Folder Score Change
+
+| Metric | Previous | Newer | Change |
+|---|---:|---:|---:|
+| Folder Overall Score |  |  |  |
+
+## Category Changes
+
+| Category | Previous | Newer | Change |
+|---|---:|---:|---:|
+| Title Strength |  |  |  |
+| Style Specificity |  |  |  |
+| Genre Credibility |  |  |  |
+| Radio Accessibility |  |  |  |
+| Hook / Repetition Potential |  |  |  |
+| Lyric Clarity |  |  |  |
+| Lyric Originality |  |  |  |
+| Emotional Impact |  |  |  |
+| Anti-Cringe Safety |  |  |  |
+| Multilingual Accessibility |  |  |  |
+| Native English Naturalness |  |  |  |
+| Overall Song Potential |  |  |  |
+
+## Per-Song Changes
+
+| Song | Previous Score | New Score | Change | Comment |
+|---|---:|---:|---:|---|
+
+## Improvements That Worked
+
+List what improved successfully.
+
+## Problems That Remain
+
+List remaining weaknesses.
+
+## New Problems Introduced
+
+List any areas where the newer version got worse.
+
+## Recommendation
+
+Recommend whether to:
+- continue iterating
+- keep the newer folder as current best
+- manually intervene on specific songs
+- stop optimizing because improvements are becoming marginal
+```
+
+---
+
+## Constraints
+
+- Do not modify song title/style/text files.
+- Do not modify either `review.json`.
+- Only create `comparison-to-previous.md` in the newer folder.
+- Use English.
