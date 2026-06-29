@@ -17,12 +17,27 @@ Entries
 - 004 — README Sync Check
   - Chapter: `004 - README Sync Check.md`
   - Compact: `README Sync Check.md`
- - 005 — Auto README Generator
+- 005 — Auto README Generator
   - Chapter: `005 - Auto README Generator.md`
- - Compact: `Auto README Generator.md`
- - 006 — Session Close Protocol
+  - Compact: `Auto README Generator.md`
+- 006 — Session Close Protocol
   - Chapter: `006 - Session Close Protocol.md`
   - Compact: `Session Close Protocol.md`
+- 007 — Creating LyricsEditor
+  - Chapter: `007 - Creating LyricsEditor.md`
+  - Compact: `Creating LyricsEditor.md`
+- 008 — Refining and Automating LyricsEditor
+  - Chapter: `008 - Refining and Automating LyricsEditor.md`
+  - Compact: `Refining and Automating LyricsEditor.md`
+- 009 — Dynamic Ratings, Part Bolding, and Multi-Task CLI Workflow
+  - Chapter: `009 - Dynamic Ratings, Part Bolding, and Multi-Task CLI Workflow.md`
+  - Compact: `Dynamic Ratings, Part Bolding, and Multi-Task CLI Workflow.md`
+- 010 — Save Prompts, Statusbar Notifications, and Robust JSON Parser
+  - Chapter: `010 - Save Prompts, Statusbar Notifications, and Robust JSON Parser.md`
+  - Compact: `Save Prompts, Statusbar Notifications, and Robust JSON Parser.md`
+- 011 — Sortable Grids, Part Attributes Dock, and Total Conversion Workflow
+  - Chapter: `011 - Sortable Grids, Part Attributes Dock, and Total Conversion Workflow.md`
+  - Compact: `Sortable Grids, Part Attributes Dock, and Total Conversion Workflow.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`
