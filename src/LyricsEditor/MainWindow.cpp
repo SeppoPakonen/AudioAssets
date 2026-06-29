@@ -970,8 +970,8 @@ void MainWindow::UpdateToolBar(Bar& bar)
 	if (tab == 0)      ToolBarTabLyrics(bar);
 	else if (tab == 1) ToolBarTabRules(bar);
 	else if (tab == 2) {
-		bar.Add("Refresh History", [=] { SyncHistoryGrid(); });
-		bar.Add("Restore Selected", THISBACK(RestoreHistoryVersion));
+		bar.Add("Refresh History", CtrlImg::open(), [=] { SyncHistoryGrid(); });
+		bar.Add("Restore Selected", CtrlImg::go_back(), THISBACK(RestoreHistoryVersion));
 	}
 	else               ToolBarTabDebug(bar);
 }
