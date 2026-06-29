@@ -214,8 +214,19 @@ MainWindow::MainWindow()
 
 	main_tabs_.Add(tab_lyrics_.SizePos(), "Lyrics Editor");
 	main_tabs_.Add(tab_rules_.SizePos(), "Rules");
+	main_tabs_.Add(tab_history_.SizePos(), "Version History");
 	main_tabs_.Add(debug_tab_.SizePos(), "Log");
 	main_tabs_.WhenSet = [=] { OnMainTabChanged(); };
+
+	tab_history_.Add(history_grid_.SizePos());
+	history_grid_.ColumnSortThreeState();
+	history_grid_.AddColumn("Date & Time", 150).Sorting();
+	history_grid_.AddColumn("Magic Score", 80).SortingBy([](const Value& a, const Value& b) {
+		return atof(a.ToString()) < atof(b.ToString()) ? -1 : (atof(a.ToString()) > atof(b.ToString()) ? 1 : 0);
+	});
+	history_grid_.AddColumn("Author", 100).Sorting();
+	history_grid_.AddColumn("File", 250).Sorting();
+	history_grid_.WhenLeftDouble = THISBACK(RestoreHistoryVersion);
 
 	Add(main_tabs_.SizePos());
 
@@ -506,7 +517,7 @@ void MainWindow::SyncGrid()
 		lyrics_grid_.Add(
 			make_cell(Format("%d", i + 1)),
 			make_bold_cell(line.section + (line.attributes.IsEmpty() ? "" : ", " + line.attributes), is_first_line_of_section),
-			make_cell(line.text),
+			AttrText(line.text).NormalPaper(bg).NormalInk(fg).Bold(!line.frozen),
 			make_cell(status_str),
 			make_cell(metric_val),
 			make_cell(line.rhyme_group_alliteration),
@@ -958,6 +969,10 @@ void MainWindow::UpdateToolBar(Bar& bar)
 	int tab = main_tabs_.Get();
 	if (tab == 0)      ToolBarTabLyrics(bar);
 	else if (tab == 1) ToolBarTabRules(bar);
+	else if (tab == 2) {
+		bar.Add("Refresh History", [=] { SyncHistoryGrid(); });
+		bar.Add("Restore Selected", THISBACK(RestoreHistoryVersion));
+	}
 	else               ToolBarTabDebug(bar);
 }
 
@@ -966,11 +981,21 @@ void MainWindow::OnMainTabChanged()
 	int next = main_tabs_.Get();
 	if (!loaded_ || next == current_tab_) return;
 
-	SaveUserLayout();
+	if (next != 0) {
+		SaveUserLayout();
+		for (DockableCtrl* dc : GetDockableCtrls())
+			DockWindow::Close(*dc);
+	} else {
+		if (!LoadUserLayout())
+			SetDefaultLayout();
+	}
+
 	current_tab_ = next;
 
-	if (!LoadUserLayout())
-		SetDefaultLayout();
+	if (next == 2) {
+		SyncHistoryGrid();
+	}
+
 	toolbar_.Set(THISBACK(UpdateToolBar));
 }
 
@@ -1097,5 +1122,84 @@ void MainWindow::PasteTotalConversionResult()
 		}
 	} else {
 		PromptOK("Vaihtoehtojen lataus epäonnistui. Varmista, että leikepöydällä on validi 'alternatives'-JSON-rakenne.");
+	}
+}
+
+void MainWindow::SyncHistoryGrid()
+{
+	history_grid_.Clear();
+	if (current_project_path_.IsEmpty() || song_.title.IsEmpty())
+		return;
+
+	String dir = AppendFileName(GetFileDirectory(current_project_path_), "undo_" + song_.title);
+	if (!DirectoryExists(dir))
+		return;
+
+	FindFile ff;
+	if (ff.Search(AppendFileName(dir, "*.json"))) {
+		do {
+			if (ff.IsFile()) {
+				String filename = ff.GetName();
+				String path = ff.GetPath();
+
+				String date_str = "";
+				if (filename.GetLength() >= 15 && filename[8] == '_') {
+					date_str = filename.Mid(0, 4) + "-" + filename.Mid(4, 2) + "-" + filename.Mid(6, 2) + " " +
+					           filename.Mid(9, 2) + ":" + filename.Mid(11, 2) + ":" + filename.Mid(13, 2);
+				} else {
+					date_str = Format(ff.GetLastWriteTime());
+				}
+
+				SongModel temp;
+				double magic = 0.0;
+				String author = "";
+				if (LoadFromJsonFile(temp, path)) {
+					magic = temp.ai_review.overall_magic;
+					author = temp.author;
+				}
+
+				history_grid_.Add(date_str, Format("%.1f", magic), author, filename);
+			}
+		} while (ff.Next());
+	}
+
+	history_grid_.Sort(0, [](const Value& a, const Value& b) {
+		String sa = a.ToString();
+		String sb = b.ToString();
+		return sa < sb ? 1 : (sa > sb ? -1 : 0);
+	});
+}
+
+void MainWindow::RestoreHistoryVersion()
+{
+	int row = history_grid_.GetCursor();
+	if (row < 0) return;
+
+	String filename = history_grid_.Get(row, 3).ToString();
+	String dir = AppendFileName(GetFileDirectory(current_project_path_), "undo_" + song_.title);
+	String path = AppendFileName(dir, filename);
+
+	if (!FileExists(path)) {
+		PromptOK("Tiedostoa ei löydy: " + path);
+		return;
+	}
+
+	if (PromptYesNo("Haluatko palauttaa valitun version? Nykyinen tila tallennetaan peruutushistoriaan.")) {
+		SaveUndoState();
+
+		if (LoadFromJsonFile(song_, path)) {
+			modified_ = true;
+			SyncGrid();
+			dock_metadata_.Load(song_);
+			dock_sections_.Load(song_);
+			dock_ai_review_.Load(song_.ai_review, rules_);
+			SyncTitle();
+			SyncHistoryGrid();
+			Log("Restored project version from trace: " + filename);
+			statusbar_.Set("Versio palautettu!");
+			SetTimeCallback(1000, THISBACK(ClearStatusBar));
+		} else {
+			PromptOK("Version palautus epäonnistui: Virheellinen tiedostosisältö.");
+		}
 	}
 }

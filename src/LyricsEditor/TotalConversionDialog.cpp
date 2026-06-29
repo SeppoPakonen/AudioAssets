@@ -11,18 +11,18 @@ TotalConversionDialog::TotalConversionDialog()
 
 	Add(edit_instructions_.HSizePos(8, 8).VSizePos(32, 48));
 
-	Add(btn_copy_task_.RightPos(136, 150).BottomPos(8, 30));
+	Add(btn_copy_task_.RightPos(136, 180).BottomPos(8, 30));
 	btn_copy_task_.SetLabel("Copy Task to Clipboard");
 	btn_copy_task_.WhenAction = THISBACK(OnCopyTask);
 
 	Add(btn_cancel_.RightPos(8, 120).BottomPos(8, 30));
 	btn_cancel_.SetLabel("Cancel");
-	btn_cancel_.WhenAction = [=] { Reject(); };
+	btn_cancel_.WhenAction = [=] { Break(IDCANCEL); };
 }
 
 void TotalConversionDialog::OnCopyTask()
 {
-	Accept();
+	Break(IDOK);
 }
 
 // ---------------------------------------------------------------------------

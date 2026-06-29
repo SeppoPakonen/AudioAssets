@@ -55,6 +55,8 @@ public:
 	void SaveUndoState();
 	void SyncGrid();
 	void SyncRulesGrid();
+	void SyncHistoryGrid();
+	void RestoreHistoryVersion();
 	void SyncUI();
 	void SyncTitle();
 
@@ -75,8 +77,10 @@ private:
 	TabCtrl    main_tabs_;
 	ParentCtrl tab_lyrics_;
 	ParentCtrl tab_rules_;
+	ParentCtrl tab_history_;
 	ArrayCtrl  lyrics_grid_;
 	ArrayCtrl  rules_grid_;
+	ArrayCtrl  history_grid_;
 	
 	DebugLog   debug_tab_;
 

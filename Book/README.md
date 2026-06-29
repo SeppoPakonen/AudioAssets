@@ -38,6 +38,9 @@ Entries
 - 011 — Sortable Grids, Part Attributes Dock, and Total Conversion Workflow
   - Chapter: `011 - Sortable Grids, Part Attributes Dock, and Total Conversion Workflow.md`
   - Compact: `Sortable Grids, Part Attributes Dock, and Total Conversion Workflow.md`
+- 012 — Docks Toggling, Bold Formatting, Version History Tab, and Total Conversion Dialog Fixes
+  - Chapter: `012 - Docks Toggling, Bold Formatting, Version History Tab, and Total Conversion Dialog Fixes.md`
+  - Compact: `Docks Toggling, Bold Formatting, Version History Tab, and Total Conversion Dialog Fixes.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`
