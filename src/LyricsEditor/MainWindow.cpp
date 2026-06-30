@@ -462,6 +462,7 @@ void MainWindow::SyncGrid()
 	SyncTitle();
 
 	int sel = lyrics_grid_.GetCursor();
+	int scroll = lyrics_grid_.GetScroll();
 	lyrics_grid_.Clear();
 	
 	String prev_section = "";
@@ -536,11 +537,13 @@ void MainWindow::SyncGrid()
 	
 	if (sel >= 0 && sel < lyrics_grid_.GetCount())
 		lyrics_grid_.SetCursor(sel);
+	lyrics_grid_.ScrollTo(scroll);
 }
 
 void MainWindow::SyncRulesGrid()
 {
 	int sel = rules_grid_.GetCursor();
+	int scroll = rules_grid_.GetScroll();
 	rules_grid_.Clear();
 	for (int i = 0; i < rules_.rules.GetCount(); i++) {
 		const SongRule& rule = rules_.rules[i];
@@ -563,6 +566,7 @@ void MainWindow::SyncRulesGrid()
 	if (sel >= 0 && sel < rules_grid_.GetCount()) {
 		rules_grid_.SetCursor(sel);
 	}
+	rules_grid_.ScrollTo(scroll);
 }
 
 void MainWindow::OnGridCursor()

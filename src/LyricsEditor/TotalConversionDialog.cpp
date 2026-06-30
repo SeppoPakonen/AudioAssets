@@ -123,6 +123,7 @@ bool TotalConversionCompareDialog::LoadAlternatives(const String& json_text)
 void TotalConversionCompareDialog::SyncGrid()
 {
 	int sel = grid_compare_.GetCursor();
+	int scroll = grid_compare_.GetScroll();
 	grid_compare_.Clear();
 
 	int line_count = old_song_.lines.GetCount();
@@ -165,6 +166,7 @@ void TotalConversionCompareDialog::SyncGrid()
 	if (sel >= 0 && sel < grid_compare_.GetCount()) {
 		grid_compare_.SetCursor(sel);
 	}
+	grid_compare_.ScrollTo(scroll);
 }
 
 void TotalConversionCompareDialog::OnGridClick()

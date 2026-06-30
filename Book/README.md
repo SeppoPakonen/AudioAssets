@@ -59,6 +59,9 @@ Entries
 - 018 — Fixing Value Cast Exceptions for Null or Double Ratings
   - Chapter: `018 - Fixing Value Cast Exceptions for Null or Double Ratings.md`
   - Compact: `Fixing Value Cast Exceptions for Null or Double Ratings.md`
+- 019 — Preserving Grid Scroll Position on Rebuild
+  - Chapter: `019 - Preserving Grid Scroll Position on Rebuild.md`
+  - Compact: `Preserving Grid Scroll Position on Rebuild.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`
