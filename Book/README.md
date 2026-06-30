@@ -44,6 +44,9 @@ Entries
 - 013 — Keyboard Freeze Toggle, Lyrics Line Inserting and Deleting, and Rule Editing Capabilities
   - Chapter: `013 - Keyboard Freeze Toggle, Lyrics Line Inserting and Deleting, and Rule Editing Capabilities.md`
   - Compact: `Keyboard Freeze Toggle, Lyrics Line Inserting and Deleting, and Rule Editing Capabilities.md`
+- 014 — Keeping Original Lyrics in Total Conversion Compare Dialog
+  - Chapter: `014 - Keeping Original Lyrics in Total Conversion Compare Dialog.md`
+  - Compact: `Keeping Original Lyrics in Total Conversion Compare Dialog.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

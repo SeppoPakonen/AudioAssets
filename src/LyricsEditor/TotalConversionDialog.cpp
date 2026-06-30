@@ -36,6 +36,7 @@ TotalConversionCompareDialog::TotalConversionCompareDialog(const SongModel& old_
 
 	Add(grid_compare_.HSizePos(8, 8).VSizePos(8, 170));
 	grid_compare_.WhenLeftClick = THISBACK(OnGridClick);
+	grid_compare_.WhenBar = THISBACK(OnGridMenu);
 
 	Label* lbl = new Label();
 	lbl->SetLabel("Explanation for rewrite / iteration:");
@@ -50,6 +51,10 @@ TotalConversionCompareDialog::TotalConversionCompareDialog(const SongModel& old_
 	Add(btn_paste_new_.LeftPos(216, 180).BottomPos(8, 30));
 	btn_paste_new_.SetLabel("Paste New Alternatives");
 	btn_paste_new_.WhenAction = THISBACK(OnPasteNew);
+
+	Add(btn_reject_all_.RightPos(284, 180).BottomPos(8, 30));
+	btn_reject_all_.SetLabel("Keep Original (Reject All)");
+	btn_reject_all_.WhenAction = THISBACK(OnRejectAll);
 
 	Add(btn_apply_.RightPos(136, 140).BottomPos(8, 30));
 	btn_apply_.SetLabel("Apply & Close");
@@ -250,6 +255,33 @@ void TotalConversionCompareDialog::OnApply()
 void TotalConversionCompareDialog::OnCancel()
 {
 	Break(IDCANCEL);
+}
+
+void TotalConversionCompareDialog::OnRejectAll()
+{
+	for (int r = 0; r < old_song_.lines.GetCount(); r++) {
+		selected_alt_idx_[r] = -1;
+	}
+	SyncGrid();
+}
+
+void TotalConversionCompareDialog::OnGridMenu(Bar& bar)
+{
+	int row = grid_compare_.GetCursor();
+	if (row < 0 || row >= old_song_.lines.GetCount()) return;
+
+	bar.Add("Use Original Line (Keep)", [=] {
+		selected_alt_idx_[row] = -1;
+		SyncGrid();
+	});
+
+	int alt_count = response_.alternatives.GetCount();
+	for (int j = 0; j < alt_count; j++) {
+		bar.Add("Use " + response_.alternatives[j].name, [=] {
+			selected_alt_idx_[row] = j;
+			SyncGrid();
+		});
+	}
 }
 
 SongModel TotalConversionCompareDialog::GetResultSong() const

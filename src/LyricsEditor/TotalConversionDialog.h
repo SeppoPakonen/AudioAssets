@@ -33,6 +33,7 @@ private:
 	Button                  btn_copy_feedback_;
 	Button                  btn_paste_new_;
 	Button                  btn_apply_;
+	Button                  btn_reject_all_;
 	Button                  btn_cancel_;
 
 	SongModel               old_song_;
@@ -42,9 +43,11 @@ private:
 
 	void SyncGrid();
 	void OnGridClick();
+	void OnGridMenu(Bar& bar);
 	void OnCopyFeedback();
 	void OnPasteNew();
 	void OnApply();
+	void OnRejectAll();
 	void OnCancel();
 };
 
