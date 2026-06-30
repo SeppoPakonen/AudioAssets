@@ -65,6 +65,9 @@ Entries
 - 020 — Switching AI Clipboard Serialization to TOON Format
   - Chapter: `020 - Switching AI Clipboard Serialization to TOON Format.md`
   - Compact: `Switching AI Clipboard Serialization to TOON Format.md`
+- 021 â€” Restoring Bootstrap and Source-Root Expansion
+  - Chapter: `021 - Restoring Bootstrap and Source-Root Expansion.md`
+  - Compact: `Restoring Bootstrap and Source-Root Expansion.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

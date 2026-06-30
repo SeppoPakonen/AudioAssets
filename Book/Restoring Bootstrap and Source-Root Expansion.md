@@ -1,0 +1,3 @@
+- 2026-06-30: Restored `stdsrc/build/bootstrap.ps1` from a broken one-line script back to a valid multi-line PowerShell file.
+- 2026-06-30: Tightened `stdsrc/build/main.cpp` source-root handling so redundant `ai-upp` roots are skipped instead of shadowing headers.
+- 2026-06-30: Rebuilt `build.exe` and bootstrapped `umk.exe`; verified `LyricsEditor` compiles and links after stopping the running `LyricsEditor.exe` process.
