@@ -41,6 +41,9 @@ Entries
 - 012 — Docks Toggling, Bold Formatting, Version History Tab, and Total Conversion Dialog Fixes
   - Chapter: `012 - Docks Toggling, Bold Formatting, Version History Tab, and Total Conversion Dialog Fixes.md`
   - Compact: `Docks Toggling, Bold Formatting, Version History Tab, and Total Conversion Dialog Fixes.md`
+- 013 — Keyboard Freeze Toggle, Lyrics Line Inserting and Deleting, and Rule Editing Capabilities
+  - Chapter: `013 - Keyboard Freeze Toggle, Lyrics Line Inserting and Deleting, and Rule Editing Capabilities.md`
+  - Compact: `Keyboard Freeze Toggle, Lyrics Line Inserting and Deleting, and Rule Editing Capabilities.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

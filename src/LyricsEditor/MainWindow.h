@@ -51,6 +51,16 @@ public:
 	void FreezeSelectedLines();
 	void UpdateSelectedLineEval();
 	void OnGridCursor();
+
+	void AddLyricsLine(bool below);
+	void DeleteSelectedLyricsLine();
+	void OnLyricsGridUpdateRow();
+	void LyricsGridMenu(Bar& bar);
+
+	void AddRule();
+	void DeleteSelectedRule();
+	void OnRulesGridUpdateRow();
+	void RulesGridMenu(Bar& bar);
 	
 	void SaveUndoState();
 	void SyncGrid();
@@ -81,6 +91,12 @@ private:
 	ArrayCtrl  lyrics_grid_;
 	ArrayCtrl  rules_grid_;
 	ArrayCtrl  history_grid_;
+
+	EditString edit_lyrics_text;
+	EditString edit_rule_id;
+	EditString edit_rule_cat;
+	EditInt    edit_rule_weight;
+	EditString edit_rule_desc;
 	
 	DebugLog   debug_tab_;
 

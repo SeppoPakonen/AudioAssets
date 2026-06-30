@@ -175,7 +175,7 @@ MainWindow::MainWindow()
 		return atoi(a.ToString()) < atoi(b.ToString()) ? -1 : (atoi(a.ToString()) > atoi(b.ToString()) ? 1 : 0);
 	});
 	lyrics_grid_.AddColumn("Part", 120).Sorting();
-	lyrics_grid_.AddColumn("Lyrics Text", 400).Sorting();
+	lyrics_grid_.AddColumn("Lyrics Text", 400).Edit(edit_lyrics_text).Sorting();
 	lyrics_grid_.AddColumn("Freeze", 60).Sorting();
 	lyrics_grid_.AddColumn("Magic", 60).SortingBy([](const Value& a, const Value& b) {
 		String sa = a.ToString();
@@ -193,10 +193,13 @@ MainWindow::MainWindow()
 	
 	lyrics_grid_.WhenSel = THISBACK(OnGridCursor);
 	lyrics_grid_.WhenLeftDouble = THISBACK(FreezeSelectedLines);
+	lyrics_grid_.WhenUpdateRow = THISBACK(OnLyricsGridUpdateRow);
+	lyrics_grid_.WhenBar = THISBACK(LyricsGridMenu);
+	lyrics_grid_.SetLineCy(EditField::GetStdHeight() + DPI(4));
 
 	// Setup rules grid columns
 	rules_grid_.ColumnSortThreeState();
-	rules_grid_.AddColumn("Rule ID", 80).SortingBy([](const Value& a, const Value& b) {
+	rules_grid_.AddColumn("Rule ID", 80).Edit(edit_rule_id).SortingBy([](const Value& a, const Value& b) {
 		String sa = a.ToString();
 		String sb = b.ToString();
 		bool a_is_num = IsDigit(sa[0]);
@@ -206,11 +209,15 @@ MainWindow::MainWindow()
 		}
 		return sa < sb ? -1 : (sa > sb ? 1 : 0);
 	});
-	rules_grid_.AddColumn("Category", 120).Sorting();
-	rules_grid_.AddColumn("Weight", 80).SortingBy([](const Value& a, const Value& b) {
+	rules_grid_.AddColumn("Category", 120).Edit(edit_rule_cat).Sorting();
+	rules_grid_.AddColumn("Weight", 80).Edit(edit_rule_weight).SortingBy([](const Value& a, const Value& b) {
 		return atoi(a.ToString()) < atoi(b.ToString()) ? -1 : (atoi(a.ToString()) > atoi(b.ToString()) ? 1 : 0);
 	});
-	rules_grid_.AddColumn("Rule Description", 600).Sorting();
+	rules_grid_.AddColumn("Rule Description", 600).Edit(edit_rule_desc).Sorting();
+
+	rules_grid_.WhenUpdateRow = THISBACK(OnRulesGridUpdateRow);
+	rules_grid_.WhenBar = THISBACK(RulesGridMenu);
+	rules_grid_.SetLineCy(EditField::GetStdHeight() + DPI(4));
 
 	main_tabs_.Add(tab_lyrics_.SizePos(), "Lyrics Editor");
 	main_tabs_.Add(tab_rules_.SizePos(), "Rules");
@@ -533,8 +540,10 @@ void MainWindow::SyncGrid()
 
 void MainWindow::SyncRulesGrid()
 {
+	int sel = rules_grid_.GetCursor();
 	rules_grid_.Clear();
-	for (const SongRule& rule : rules_.rules) {
+	for (int i = 0; i < rules_.rules.GetCount(); i++) {
+		const SongRule& rule = rules_.rules[i];
 		Color meta_c = GetMetaphoricalColor(rule.category, rule.text);
 		Color bg = Blend(meta_c, Color(255, 255, 255));
 		Color fg = Color(0, 0, 0);
@@ -547,38 +556,63 @@ void MainWindow::SyncRulesGrid()
 			make_cell(rule.id),
 			make_cell(rule.category),
 			make_cell(Format("%d", rule.weight)),
-			make_cell(rule.text)
+			make_cell(rule.text),
+			i
 		);
+	}
+	if (sel >= 0 && sel < rules_grid_.GetCount()) {
+		rules_grid_.SetCursor(sel);
 	}
 }
 
 void MainWindow::OnGridCursor()
 {
 	int row = lyrics_grid_.GetCursor();
-	if (row >= 0 && row < song_.lines.GetCount()) {
-		dock_line_eval_.Load(song_.lines[row]);
-	} else {
-		dock_line_eval_.Clear();
+	if (row >= 0 && row < lyrics_grid_.GetCount()) {
+		int orig_idx = atoi(lyrics_grid_.Get(row, 0).ToString()) - 1;
+		if (orig_idx >= 0 && orig_idx < song_.lines.GetCount()) {
+			dock_line_eval_.Load(song_.lines[orig_idx]);
+			return;
+		}
 	}
+	dock_line_eval_.Clear();
 }
 
 void MainWindow::UpdateSelectedLineEval()
 {
 	int row = lyrics_grid_.GetCursor();
-	if (row >= 0 && row < song_.lines.GetCount()) {
-		dock_line_eval_.Save(song_.lines[row]);
-		SaveUndoState();
-		SyncGrid();
+	if (row >= 0 && row < lyrics_grid_.GetCount()) {
+		int orig_idx = atoi(lyrics_grid_.Get(row, 0).ToString()) - 1;
+		if (orig_idx >= 0 && orig_idx < song_.lines.GetCount()) {
+			dock_line_eval_.Save(song_.lines[orig_idx]);
+			SaveUndoState();
+			SyncGrid();
+		}
 	}
 }
 
 void MainWindow::FreezeSelectedLines()
 {
 	bool changed = false;
+	bool has_selection = false;
 	for (int r = 0; r < lyrics_grid_.GetCount(); r++) {
 		if (lyrics_grid_.IsSelected(r)) {
-			song_.lines[r].frozen = !song_.lines[r].frozen;
-			changed = true;
+			has_selection = true;
+			int orig_idx = atoi(lyrics_grid_.Get(r, 0).ToString()) - 1;
+			if (orig_idx >= 0 && orig_idx < song_.lines.GetCount()) {
+				song_.lines[orig_idx].frozen = !song_.lines[orig_idx].frozen;
+				changed = true;
+			}
+		}
+	}
+	if (!has_selection) {
+		int row = lyrics_grid_.GetCursor();
+		if (row >= 0 && row < lyrics_grid_.GetCount()) {
+			int orig_idx = atoi(lyrics_grid_.Get(row, 0).ToString()) - 1;
+			if (orig_idx >= 0 && orig_idx < song_.lines.GetCount()) {
+				song_.lines[orig_idx].frozen = !song_.lines[orig_idx].frozen;
+				changed = true;
+			}
 		}
 	}
 	if (changed) {
@@ -1201,5 +1235,158 @@ void MainWindow::RestoreHistoryVersion()
 		} else {
 			PromptOK("Version palautus epäonnistui: Virheellinen tiedostosisältö.");
 		}
+	}
+}
+
+void MainWindow::AddLyricsLine(bool below)
+{
+	int row = lyrics_grid_.GetCursor();
+	int insert_idx = song_.lines.GetCount();
+	String current_section = "Verse 1";
+	if (row >= 0 && row < lyrics_grid_.GetCount()) {
+		int orig_idx = atoi(lyrics_grid_.Get(row, 0).ToString()) - 1;
+		if (orig_idx >= 0 && orig_idx < song_.lines.GetCount()) {
+			insert_idx = below ? (orig_idx + 1) : orig_idx;
+			current_section = song_.lines[orig_idx].section;
+		}
+	}
+	
+	LyricsLine line;
+	line.text = "New lyrics line";
+	line.section = current_section;
+	line.frozen = false;
+	
+	if (insert_idx >= song_.lines.GetCount()) {
+		song_.lines.Add(line);
+	} else {
+		song_.lines.Insert(insert_idx, line);
+	}
+	
+	SaveUndoState();
+	SyncGrid();
+	
+	for (int r = 0; r < lyrics_grid_.GetCount(); r++) {
+		int orig = atoi(lyrics_grid_.Get(r, 0).ToString()) - 1;
+		if (orig == insert_idx) {
+			lyrics_grid_.SetCursor(r);
+			break;
+		}
+	}
+	
+	dock_sections_.Load(song_);
+	Log("Added new lyric line.");
+}
+
+void MainWindow::DeleteSelectedLyricsLine()
+{
+	int row = lyrics_grid_.GetCursor();
+	if (row >= 0 && row < lyrics_grid_.GetCount()) {
+		int orig_idx = atoi(lyrics_grid_.Get(row, 0).ToString()) - 1;
+		if (orig_idx >= 0 && orig_idx < song_.lines.GetCount()) {
+			if (PromptYesNo("Haluatko varmasti poistaa valitun rivin?")) {
+				song_.lines.Remove(orig_idx);
+				SaveUndoState();
+				SyncGrid();
+				dock_sections_.Load(song_);
+				Log("Deleted lyric line.");
+			}
+		}
+	}
+}
+
+void MainWindow::OnLyricsGridUpdateRow()
+{
+	int row = lyrics_grid_.GetCursor();
+	if (row < 0 || row >= lyrics_grid_.GetCount()) return;
+	
+	int orig_idx = atoi(lyrics_grid_.Get(row, 0).ToString()) - 1;
+	if (orig_idx >= 0 && orig_idx < song_.lines.GetCount()) {
+		String edited_text = lyrics_grid_.Get(row, 2).ToString();
+		if (song_.lines[orig_idx].text != edited_text) {
+			song_.lines[orig_idx].text = edited_text;
+			SaveUndoState();
+			SyncGrid();
+		}
+	}
+}
+
+void MainWindow::LyricsGridMenu(Bar& bar)
+{
+	bar.Add("Add Line Above", [=] { AddLyricsLine(false); });
+	bar.Add("Add Line Below", [=] { AddLyricsLine(true); });
+	int row = lyrics_grid_.GetCursor();
+	if (row >= 0) {
+		bar.Add("Delete Line", THISBACK(DeleteSelectedLyricsLine));
+	}
+}
+
+void MainWindow::AddRule()
+{
+	SongRule r;
+	r.id = Format("M%d", rules_.rules.GetCount() + 1);
+	r.category = "AI Mitigation Rule";
+	r.weight = 10;
+	r.text = "New songwriting rule description";
+	rules_.rules.Add(r);
+	
+	SaveUndoState();
+	SyncRulesGrid();
+	
+	for (int row = 0; row < rules_grid_.GetCount(); row++) {
+		int orig = rules_grid_.Get(row, 4);
+		if (orig == rules_.rules.GetCount() - 1) {
+			rules_grid_.SetCursor(row);
+			break;
+		}
+	}
+	Log("Added new songwriting rule.");
+}
+
+void MainWindow::DeleteSelectedRule()
+{
+	int row = rules_grid_.GetCursor();
+	if (row >= 0 && row < rules_grid_.GetCount()) {
+		int orig_idx = rules_grid_.Get(row, 4);
+		if (orig_idx >= 0 && orig_idx < rules_.rules.GetCount()) {
+			if (PromptYesNo("Haluatko varmasti poistaa valitun säännön?")) {
+				rules_.rules.Remove(orig_idx);
+				SaveUndoState();
+				SyncRulesGrid();
+				Log("Deleted songwriting rule.");
+			}
+		}
+	}
+}
+
+void MainWindow::OnRulesGridUpdateRow()
+{
+	int row = rules_grid_.GetCursor();
+	if (row < 0 || row >= rules_grid_.GetCount()) return;
+	
+	int orig_idx = rules_grid_.Get(row, 4);
+	if (orig_idx >= 0 && orig_idx < rules_.rules.GetCount()) {
+		String id = rules_grid_.Get(row, 0).ToString();
+		String cat = rules_grid_.Get(row, 1).ToString();
+		int weight = rules_grid_.Get(row, 2);
+		String desc = rules_grid_.Get(row, 3).ToString();
+		
+		SongRule& rule = rules_.rules[orig_idx];
+		if (rule.id != id || rule.category != cat || rule.weight != weight || rule.text != desc) {
+			rule.id = id;
+			rule.category = cat;
+			rule.weight = weight;
+			rule.text = desc;
+			SaveUndoState();
+			SyncRulesGrid();
+		}
+	}
+}
+
+void MainWindow::RulesGridMenu(Bar& bar)
+{
+	bar.Add("Add Rule", THISBACK(AddRule));
+	int row = rules_grid_.GetCursor();
+	if (row >= 0) {
+		bar.Add("Delete Rule", THISBACK(DeleteSelectedRule));
 	}
 }
