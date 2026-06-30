@@ -53,6 +53,9 @@ Entries
 - 016 — Removing Hardcoded Absolute Paths for Rules and CLI Logs
   - Chapter: `016 - Removing Hardcoded Absolute Paths for Rules and CLI Logs.md`
   - Compact: `Removing Hardcoded Absolute Paths for Rules and CLI Logs.md`
+- 017 — Fixing Real-time Editing Loop in Line Evaluator
+  - Chapter: `017 - Fixing Real-time Editing Loop in Line Evaluator.md`
+  - Compact: `Fixing Real-time Editing Loop in Line Evaluator.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

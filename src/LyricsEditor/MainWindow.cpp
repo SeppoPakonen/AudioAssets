@@ -586,7 +586,46 @@ void MainWindow::UpdateSelectedLineEval()
 		if (orig_idx >= 0 && orig_idx < song_.lines.GetCount()) {
 			dock_line_eval_.Save(song_.lines[orig_idx]);
 			SaveUndoState();
-			SyncGrid();
+
+			LyricsLine& line = song_.lines[orig_idx];
+			int selected_metric = rating_selector_.Get();
+			String metric_val;
+			switch (selected_metric) {
+				case 0:
+					if (line.magic_score > 0) {
+						for (int m = 0; m < line.magic_score; m++) metric_val += "*";
+					} else {
+						metric_val = "0";
+					}
+					break;
+				case 1: metric_val = Format("%d", line.singability); break;
+				case 2: metric_val = Format("%d", line.punchiness); break;
+				case 3: metric_val = Format("%d", line.satisfaction); break;
+				case 4: metric_val = Format("%d", line.rhyme_quality); break;
+			}
+
+			Color meta_c = ParseHexColor(line.color);
+			Color base_bg = Color(255, 255, 255);
+			if (!IsNull(meta_c)) {
+				base_bg = Blend(meta_c, Color(255, 255, 255));
+			} else if (line.correction_need >= 3) {
+				base_bg = Color(255, 230, 230);
+			}
+
+			Color bg = line.frozen ? Blend(base_bg, Color(220, 220, 220)) : base_bg;
+			Color fg = line.frozen ? Color(0, 102, 204) : Color(30, 30, 30);
+
+			auto make_cell = [&](const String& txt) {
+				return AttrText(txt).NormalPaper(bg).NormalInk(fg);
+			};
+
+			lyrics_grid_.Set(row, 2, AttrText(line.text).NormalPaper(bg).NormalInk(fg).Bold(!line.frozen));
+			lyrics_grid_.Set(row, 3, make_cell(line.frozen ? "Locked" : "Edit"));
+			lyrics_grid_.Set(row, 4, make_cell(metric_val));
+			lyrics_grid_.Set(row, 5, make_cell(line.rhyme_group_alliteration));
+			lyrics_grid_.Set(row, 6, make_cell(line.rhyme_group_internal));
+			lyrics_grid_.Set(row, 7, make_cell(line.rhyme_group_end));
+			lyrics_grid_.Set(row, 8, make_cell(Format("%d", line.correction_need)));
 		}
 	}
 }
