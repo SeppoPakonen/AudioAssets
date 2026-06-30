@@ -47,6 +47,9 @@ Entries
 - 014 — Keeping Original Lyrics in Total Conversion Compare Dialog
   - Chapter: `014 - Keeping Original Lyrics in Total Conversion Compare Dialog.md`
   - Compact: `Keeping Original Lyrics in Total Conversion Compare Dialog.md`
+- 015 — Accept All and Double Click Toggle in Total Conversion Compare
+  - Chapter: `015 - Accept All and Double Click Toggle in Total Conversion Compare.md`
+  - Compact: `Accept All and Double Click Toggle in Total Conversion Compare.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

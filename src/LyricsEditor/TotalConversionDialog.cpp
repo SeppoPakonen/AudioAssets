@@ -36,6 +36,7 @@ TotalConversionCompareDialog::TotalConversionCompareDialog(const SongModel& old_
 
 	Add(grid_compare_.HSizePos(8, 8).VSizePos(8, 170));
 	grid_compare_.WhenLeftClick = THISBACK(OnGridClick);
+	grid_compare_.WhenLeftDouble = THISBACK(OnGridDoubleLeft);
 	grid_compare_.WhenBar = THISBACK(OnGridMenu);
 
 	Label* lbl = new Label();
@@ -51,6 +52,10 @@ TotalConversionCompareDialog::TotalConversionCompareDialog(const SongModel& old_
 	Add(btn_paste_new_.LeftPos(216, 180).BottomPos(8, 30));
 	btn_paste_new_.SetLabel("Paste New Alternatives");
 	btn_paste_new_.WhenAction = THISBACK(OnPasteNew);
+
+	Add(btn_accept_all_.RightPos(472, 120).BottomPos(8, 30));
+	btn_accept_all_.SetLabel("Accept All");
+	btn_accept_all_.WhenAction = THISBACK(OnAcceptAll);
 
 	Add(btn_reject_all_.RightPos(284, 180).BottomPos(8, 30));
 	btn_reject_all_.SetLabel("Keep Original (Reject All)");
@@ -263,6 +268,27 @@ void TotalConversionCompareDialog::OnRejectAll()
 		selected_alt_idx_[r] = -1;
 	}
 	SyncGrid();
+}
+
+void TotalConversionCompareDialog::OnAcceptAll()
+{
+	for (int r = 0; r < old_song_.lines.GetCount(); r++) {
+		selected_alt_idx_[r] = 0;
+	}
+	SyncGrid();
+}
+
+void TotalConversionCompareDialog::OnGridDoubleLeft()
+{
+	int row = grid_compare_.GetCursor();
+	if (row >= 0 && row < old_song_.lines.GetCount()) {
+		if (selected_alt_idx_[row] >= 0) {
+			selected_alt_idx_[row] = -1;
+		} else {
+			selected_alt_idx_[row] = 0;
+		}
+		SyncGrid();
+	}
 }
 
 void TotalConversionCompareDialog::OnGridMenu(Bar& bar)

@@ -33,6 +33,7 @@ private:
 	Button                  btn_copy_feedback_;
 	Button                  btn_paste_new_;
 	Button                  btn_apply_;
+	Button                  btn_accept_all_;
 	Button                  btn_reject_all_;
 	Button                  btn_cancel_;
 
@@ -43,10 +44,12 @@ private:
 
 	void SyncGrid();
 	void OnGridClick();
+	void OnGridDoubleLeft();
 	void OnGridMenu(Bar& bar);
 	void OnCopyFeedback();
 	void OnPasteNew();
 	void OnApply();
+	void OnAcceptAll();
 	void OnRejectAll();
 	void OnCancel();
 };
