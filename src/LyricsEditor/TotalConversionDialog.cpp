@@ -1,4 +1,244 @@
-#include "TotalConversionDialog.h"
+﻿#include "TotalConversionDialog.h"
+
+static int CountLeadingWhitespace(const String& s)
+{
+	int i = 0;
+	while (i < s.GetLength()) {
+		char c = s[i];
+		if (c != ' ' && c != '\t')
+			break;
+		i++;
+	}
+	return i;
+}
+
+static String DeindentToonBlock(const String& text)
+{
+	String trimmed = TrimBoth(text);
+	Vector<String> lines = Split(trimmed, '\n');
+	int min_indent = INT_MAX;
+
+	for (const String& line : lines) {
+		String cur = line;
+		if (cur.EndsWith("\r"))
+			cur = cur.Left(cur.GetCount() - 1);
+		if (TrimBoth(cur).IsEmpty())
+			continue;
+		int indent = CountLeadingWhitespace(cur);
+		if (indent < min_indent)
+			min_indent = indent;
+	}
+
+	if (min_indent <= 0 || min_indent == INT_MAX)
+		return trimmed;
+
+	String out;
+	for (const String& line : lines) {
+		String cur = line;
+		if (cur.EndsWith("\r"))
+			cur = cur.Left(cur.GetCount() - 1);
+		if (cur.GetCount() >= min_indent)
+			cur = cur.Mid(min_indent);
+		out << cur << '\n';
+	}
+
+	return TrimBoth(out);
+}
+
+static String EscapeToonQuoted(const String& s)
+{
+	String out;
+	out.Cat('"');
+	for (int i = 0; i < s.GetLength(); i++) {
+		char c = s[i];
+		if (c == '\\' || c == '"')
+			out.Cat('\\');
+		out.Cat(c);
+	}
+	out.Cat('"');
+	return out;
+}
+
+static bool ParseTabularScalarHeader(const String& line, String& head, String& count, String& field, int& header_indent)
+{
+	header_indent = CountLeadingWhitespace(line);
+	String trimmed = line.Mid(header_indent);
+	if (trimmed.IsEmpty() || trimmed.GetCount() < 3 || trimmed.Right(1) != ":")
+		return false;
+
+	int lb = trimmed.Find('[');
+	int rb = trimmed.Find(']', lb + 1);
+	if (lb <= 0 || rb <= lb + 1)
+		return false;
+
+	int lb_field = trimmed.Find('{', rb + 1);
+	int rb_field = trimmed.Find('}', lb_field + 1);
+	int colon = trimmed.ReverseFind(':');
+	if (colon < 0 || colon != trimmed.GetCount() - 1)
+		return false;
+
+	head = TrimBoth(trimmed.Left(lb));
+	count = TrimBoth(trimmed.Mid(lb + 1, rb - lb - 1));
+	field.Clear();
+	if (lb_field >= 0 && rb_field > lb_field) {
+		field = TrimBoth(trimmed.Mid(lb_field + 1, rb_field - lb_field - 1));
+	}
+
+	if (head.IsEmpty() || count.IsEmpty() || field.IsEmpty())
+		return false;
+
+	return true;
+}
+
+static String NormalizeTotalConversionToon(const String& toon_text)
+{
+	Vector<String> raw_lines = Split(toon_text, '\n');
+	String normalized;
+
+	for (int i = 0; i < raw_lines.GetCount(); i++) {
+		String raw = raw_lines[i];
+		if (raw.EndsWith("\r"))
+			raw = raw.Left(raw.GetCount() - 1);
+
+		String head;
+		String count;
+		String field;
+		int header_indent = 0;
+		if (!ParseTabularScalarHeader(raw, head, count, field, header_indent)) {
+			normalized << raw << '\n';
+			continue;
+		}
+
+		int j = i + 1;
+		int actual_count = 0;
+		for (; j < raw_lines.GetCount(); j++) {
+			String child = raw_lines[j];
+			if (child.EndsWith("\r"))
+				child = child.Left(child.GetCount() - 1);
+			if (child.IsEmpty())
+				continue;
+			if (CountLeadingWhitespace(child) <= header_indent)
+				break;
+			actual_count++;
+		}
+
+		normalized << String(header_indent, ' ') << head << "[" << actual_count << "]{" << field << "}:\n";
+		for (; j < raw_lines.GetCount(); j++) {
+			String child = raw_lines[j];
+			if (child.EndsWith("\r"))
+				child = child.Left(child.GetCount() - 1);
+			if (!child.IsEmpty() && CountLeadingWhitespace(child) <= header_indent)
+				break;
+			normalized << child << '\n';
+		}
+		i = j - 1;
+	}
+
+	return normalized;
+}
+
+bool LoadTotalConversionResponse(TotalConversionResponse& response, const String& toon_text)
+{
+	response.alternatives.Clear();
+
+	if (LoadFromTOON(response, toon_text) || LoadFromJson(response, toon_text)) {
+		return !response.alternatives.IsEmpty();
+	}
+
+	String deindented = DeindentToonBlock(toon_text);
+	String normalized = NormalizeTotalConversionToon(deindented);
+	if (normalized != deindented) {
+		response.alternatives.Clear();
+		if (LoadFromTOON(response, normalized) || LoadFromJson(response, normalized)) {
+			return !response.alternatives.IsEmpty();
+		}
+
+		Value toon_value = ParseTOON(normalized, false);
+		if (!toon_value.IsError()) {
+			try {
+				LoadFromJsonValue(response, toon_value);
+				if (!response.alternatives.IsEmpty()) {
+					return true;
+				}
+			}
+			catch(...) {
+			}
+		}
+	}
+
+	if (deindented != toon_text) {
+		response.alternatives.Clear();
+		if (LoadFromTOON(response, deindented) || LoadFromJson(response, deindented)) {
+			return !response.alternatives.IsEmpty();
+		}
+
+		Value toon_value = ParseTOON(deindented, false);
+		if (!toon_value.IsError()) {
+			try {
+				LoadFromJsonValue(response, toon_value);
+				if (!response.alternatives.IsEmpty()) {
+					return true;
+				}
+			}
+			catch(...) {
+			}
+		}
+	}
+
+	Value toon_value = ParseTOON(toon_text, false);
+	if (!toon_value.IsError()) {
+		try {
+			LoadFromJsonValue(response, toon_value);
+			if (!response.alternatives.IsEmpty()) {
+				return true;
+			}
+		}
+		catch(...) {
+			// Fall through to the normalization fallback below.
+		}
+	}
+
+	if (normalized != deindented) {
+		response.alternatives.Clear();
+		if (LoadFromTOON(response, normalized) || LoadFromJson(response, normalized)) {
+			return !response.alternatives.IsEmpty();
+		}
+
+		toon_value = ParseTOON(normalized, false);
+		if (!toon_value.IsError()) {
+			try {
+				LoadFromJsonValue(response, toon_value);
+				if (!response.alternatives.IsEmpty()) {
+					return true;
+				}
+			}
+			catch(...) {
+			}
+		}
+
+		String normalized_deindented = DeindentToonBlock(normalized);
+		if (normalized_deindented != normalized) {
+			response.alternatives.Clear();
+			if (LoadFromTOON(response, normalized_deindented) || LoadFromJson(response, normalized_deindented)) {
+				return !response.alternatives.IsEmpty();
+			}
+
+			toon_value = ParseTOON(normalized_deindented, false);
+			if (!toon_value.IsError()) {
+				try {
+					LoadFromJsonValue(response, toon_value);
+					if (!response.alternatives.IsEmpty()) {
+						return true;
+					}
+				}
+				catch(...) {
+				}
+			}
+		}
+	}
+
+	return false;
+}
 
 TotalConversionDialog::TotalConversionDialog()
 {
@@ -73,14 +313,7 @@ TotalConversionCompareDialog::TotalConversionCompareDialog(const SongModel& old_
 bool TotalConversionCompareDialog::LoadAlternatives(const String& toon_text)
 {
 	response_.alternatives.Clear();
-	bool loaded = false;
-	if (LoadFromTOON(response_, toon_text)) {
-		loaded = true;
-	} else if (LoadFromJson(response_, toon_text)) {
-		loaded = true;
-	}
-
-	if (!loaded || response_.alternatives.IsEmpty()) {
+	if (!LoadTotalConversionResponse(response_, toon_text)) {
 		return false;
 	}
 
@@ -197,7 +430,7 @@ void TotalConversionCompareDialog::OnCopyFeedback()
 {
 	String instructions = (~edit_iteration_).ToString();
 	if (instructions.IsEmpty()) {
-		PromptOK("Ole hyvä ja kirjoita selite ensin.");
+		PromptOK("Ole hyvÃ¤ ja kirjoita selite ensin.");
 		return;
 	}
 
@@ -206,56 +439,72 @@ void TotalConversionCompareDialog::OnCopyFeedback()
 	task << "## Iteration Goal\n";
 	task << instructions << "\n\n";
 	task << "Please correct the song based on the original song and rules, and provide 1 to 5 updated alternatives matching the target schema.\n\n";
-	task << "## Target JSON Schema\n";
-	task << "```json\n";
-	task << "{\n";
-	task << "  \"alternatives\": [\n";
-	task << "    {\n";
-	task << "      \"name\": \"Alternative 1: <Short description>\",\n";
-	task << "      \"lines\": [\n";
-	task << "        { \"text\": \"Rewritten line text\" }\n";
-	grid_compare_.Get(0, 0); // dummy usage to keep compiler happy
-	task << "      ]\n";
-	task << "    }\n";
-	task << "  ]\n";
-	task << "}\n";
+	task << "## Target TOON Schema\n";
+	task << "```toon\n";
+	task << "alternatives[1]:\n";
+	task << "  - name: Alternative 1: <Short description>\n";
+	task << "    lines[1]:\n";
+	task << "      - text: Rewritten line text\n";
 	task << "```\n\n";
+	task << "## Current Song TOON Data\n";
+	task << "```toon\n" << StoreAsTOON(old_song_) << "\n```\n";
 
 	WriteClipboardText(task);
-	PromptOK("Iteraatioprompt kopioitu leikepöydälle!");
+	PromptOK("Iteraatioprompt kopioitu leikepÃ¶ydÃ¤lle!");
 }
+
+static String ExtractStructuredClipboardText(const String& clip);
+static String NormalizeToonClipboardBlock(const String& text);
 
 void TotalConversionCompareDialog::OnPasteNew()
 {
 	String clip = ReadClipboardText();
 	if (clip.IsEmpty()) {
-		PromptOK("Leikepöytä on tyhjä.");
+		PromptOK("LeikepÃ¶ytÃ¤ on tyhjÃ¤.");
 		return;
 	}
 
-	String json_text = clip;
-	int start = clip.Find("```json");
+	String toon_text = ExtractStructuredClipboardText(clip);
+
+	if (LoadAlternatives(toon_text)) {
+		PromptOK("Uudet vaihtoehdot ladattu onnistuneesti!");
+	} else {
+		PromptOK("Vaihtoehtojen lataus epäonnistui. Varmista, että leikepöydällä on validi TOON- tai JSON-rakenne.");
+	}
+}
+
+static String ExtractStructuredClipboardText(const String& clip)
+{
+	String trimmed = TrimBoth(clip);
+	String toon_text = trimmed;
+	int start = clip.Find("```toon");
 	if (start >= 0) {
 		start += 7;
-		int end = clip.Find("```", start);
+		int end = clip.ReverseFind("```");
 		if (end >= 0) {
-			json_text = clip.Mid(start, end - start);
+			toon_text = DeindentToonBlock(clip.Mid(start, end - start));
 		}
 	} else {
-		start = clip.Find("{");
+		start = clip.Find("```json");
 		if (start >= 0) {
-			int end = clip.ReverseFind("}");
-			if (end >= start) {
-				json_text = clip.Mid(start, end - start + 1);
+			start += 7;
+			int end = clip.ReverseFind("```");
+			if (end >= 0) {
+				toon_text = TrimBoth(clip.Mid(start, end - start));
+			}
+		} else {
+			if (trimmed.StartsWith("{")) {
+				int start = clip.Find("{");
+				int end = clip.ReverseFind("}");
+				if (end >= start) {
+					toon_text = TrimBoth(clip.Mid(start, end - start + 1));
+				}
+			} else {
+				toon_text = DeindentToonBlock(trimmed);
 			}
 		}
 	}
-
-	if (LoadAlternatives(json_text)) {
-		PromptOK("Uudet vaihtoehdot ladattu onnistuneesti!");
-	} else {
-		PromptOK("Vaihtoehtojen lataus epäonnistui. Varmista validi JSON.");
-	}
+	return toon_text;
 }
 
 void TotalConversionCompareDialog::OnApply()
@@ -330,3 +579,4 @@ SongModel TotalConversionCompareDialog::GetResultSong() const
 	}
 	return res;
 }
+

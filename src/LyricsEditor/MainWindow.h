@@ -111,6 +111,7 @@ private:
 	RuleSet   rules_;
 	String    current_project_path_;
 	String    current_rules_path_;
+	Vector<String> recent_project_files_;
 	
 	bool        loaded_       = false;
 	bool        modified_     = false;
@@ -133,6 +134,10 @@ private:
 	void LoadAppState();
 	void SaveAppState();
 	void InitRegistry();
+	void AddRecentProjectFile(const String& path);
+	void MenuRecentProjects(Bar& bar);
+	String GetProjectDialogDir() const;
+	String GetRulesDialogDir() const;
 
 	// ---- Tab/toolbar coordination
 	void UpdateToolBar(Bar& bar);

@@ -54,4 +54,6 @@ private:
 	void OnCancel();
 };
 
+bool LoadTotalConversionResponse(TotalConversionResponse& response, const String& toon_text);
+
 #endif

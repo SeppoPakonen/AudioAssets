@@ -5,11 +5,13 @@ struct AppState {
 	String active_tab_name;    // primary: stable tab label
 	int    active_tab_index = 0; // fallback if label not found
 	int    editor_mode      = 0; // 0 = View, 1 = Edit
+	Vector<String> recent_project_files;
 
 	void Jsonize(JsonIO& jio) {
 		jio("active_tab_name",  active_tab_name)
 		   ("active_tab_index", active_tab_index)
-		   ("editor_mode",      editor_mode);
+		   ("editor_mode",      editor_mode)
+		   ("recent_project_files", recent_project_files);
 	}
 };
 

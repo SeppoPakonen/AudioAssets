@@ -65,9 +65,27 @@ Entries
 - 020 — Switching AI Clipboard Serialization to TOON Format
   - Chapter: `020 - Switching AI Clipboard Serialization to TOON Format.md`
   - Compact: `Switching AI Clipboard Serialization to TOON Format.md`
-- 021 â€” Restoring Bootstrap and Source-Root Expansion
+- 021 — Restoring Bootstrap and Source-Root Expansion
   - Chapter: `021 - Restoring Bootstrap and Source-Root Expansion.md`
   - Compact: `Restoring Bootstrap and Source-Root Expansion.md`
+- 022 — Fixing Total Conversion TOON Parser
+  - Chapter: `022 - Fixing Total Conversion TOON Parser.md`
+  - Compact: `Fixing Total Conversion TOON Parser.md`
+- 023 — Fixing Initialize Color Ratings TOON Counts
+  - Chapter: `023 - Fixing Initialize Color Ratings TOON Counts.md`
+  - Compact: `Fixing Initialize Color Ratings TOON Counts.md`
+- 024 — Fixing Rating Selector and Total Conversion Normalization
+  - Chapter: `024 - Fixing Rating Selector and Total Conversion Normalization.md`
+  - Compact: `Fixing Rating Selector and Total Conversion Normalization.md`
+- 025 — Adding Low Friction Rating
+  - Chapter: `025 - Adding Low Friction Rating.md`
+  - Compact: `Adding Low Friction Rating.md`
+- 026 — Fixing Metadata Dock Startup Crash
+  - Chapter: `026 - Fixing Metadata Dock Startup Crash.md`
+  - Compact: `Fixing Metadata Dock Startup Crash.md`
+- 027 — Adding Recent Project Files and Folder Memory
+  - Chapter: `027 - Adding Recent Project Files and Folder Memory.md`
+  - Compact: `Adding Recent Project Files and Folder Memory.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

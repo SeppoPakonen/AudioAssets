@@ -124,6 +124,7 @@ LineEvalDock::LineEvalDock()
 	PopulateRatings(edit_punchiness, -5, 10);
 	PopulateRatings(edit_satisfaction, -5, 10);
 	PopulateRatings(edit_rhyme, -5, 10);
+	PopulateRatings(edit_low_friction, 0, 10);
 
 	PopulateCorrectionNeed(edit_corr);
 	PopulateCorrectionNeed(edit_corr_allit);
@@ -139,6 +140,7 @@ LineEvalDock::LineEvalDock()
 		{ "Punchiness", &edit_punchiness },
 		{ "Satisfaction", &edit_satisfaction },
 		{ "Rhyme Quality", &edit_rhyme },
+		{ "Low Friction", &edit_low_friction },
 		{ "Corr Need (Overall)", &edit_corr },
 		{ "Corr Need (Allit)", &edit_corr_allit },
 		{ "Corr Need (Internal)", &edit_corr_internal },
@@ -150,7 +152,7 @@ LineEvalDock::LineEvalDock()
 		{ "Line Comments", &edit_comment }
 	};
 
-	for (int i = 0; i < 14; i++) {
+	for (int i = 0; i < 15; i++) {
 		grid.Add(fields[i].name);
 		grid.SetCtrl(i, 1, *fields[i].ctrl);
 
@@ -172,6 +174,7 @@ void LineEvalDock::Load(const LyricsLine& line)
 	edit_punchiness.SetData(line.punchiness);
 	edit_satisfaction.SetData(line.satisfaction);
 	edit_rhyme.SetData(line.rhyme_quality);
+	edit_low_friction.SetData(line.low_friction);
 	edit_corr.SetData(line.correction_need);
 	edit_corr_allit.SetData(line.correction_need_alliteration);
 	edit_corr_internal.SetData(line.correction_need_internal);
@@ -191,6 +194,7 @@ void LineEvalDock::Save(LyricsLine& line)
 	line.punchiness = GetValueInt(~edit_punchiness);
 	line.satisfaction = GetValueInt(~edit_satisfaction);
 	line.rhyme_quality = GetValueInt(~edit_rhyme);
+	line.low_friction = GetValueInt(~edit_low_friction);
 	line.correction_need = GetValueInt(~edit_corr);
 	line.correction_need_alliteration = GetValueInt(~edit_corr_allit);
 	line.correction_need_internal = GetValueInt(~edit_corr_internal);
@@ -210,6 +214,7 @@ void LineEvalDock::Clear()
 	edit_punchiness.SetData(Null);
 	edit_satisfaction.SetData(Null);
 	edit_rhyme.SetData(Null);
+	edit_low_friction.SetData(Null);
 	edit_corr.SetData(Null);
 	edit_corr_allit.SetData(Null);
 	edit_corr_internal.SetData(Null);
@@ -349,4 +354,3 @@ void SectionsDock::OnUpdateRow()
 
 	WhenChanged();
 }
-

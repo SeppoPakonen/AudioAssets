@@ -1,4 +1,5 @@
 #include "MainWindow.h"
+#include "TotalConversionDialog.h"
 #include <iostream>
 
 #ifdef PLATFORM_WIN32
@@ -40,9 +41,209 @@ void WriteToStdout(const String& text)
 #endif
 }
 
+static int CountLeadingWhitespace(const String& s)
+{
+	int i = 0;
+	while (i < s.GetLength()) {
+		char c = s[i];
+		if (c != ' ' && c != '\t')
+			break;
+		i++;
+	}
+	return i;
+}
+
+static bool ParseArrayHeaderLine(const String& line, String& prefix, String& suffix)
+{
+	int indent = CountLeadingWhitespace(line);
+	String trimmed = line.Mid(indent);
+	if (trimmed.IsEmpty())
+		return false;
+
+	int lb = trimmed.Find('[');
+	if (lb <= 0)
+		return false;
+
+	int rb = trimmed.Find(']', lb + 1);
+	if (rb <= lb + 1)
+		return false;
+
+	String count = TrimBoth(trimmed.Mid(lb + 1, rb - lb - 1));
+	if (count.IsEmpty())
+		return false;
+	for (int i = 0; i < count.GetLength(); i++) {
+		if (!IsDigit(count[i]))
+			return false;
+	}
+
+	int p = rb + 1;
+	if (p < trimmed.GetLength() && trimmed[p] == '{') {
+		int rb_fields = trimmed.Find('}', p + 1);
+		if (rb_fields <= p)
+			return false;
+		p = rb_fields + 1;
+	}
+
+	if (p >= trimmed.GetLength() || trimmed[p] != ':')
+		return false;
+
+	prefix = line.Left(indent + lb + 1);
+	suffix = trimmed.Mid(rb);
+	return true;
+}
+
+static void NormalizeToonArrayCounts(Vector<String>& lines, int start, int base_indent)
+{
+	int i = start;
+	while (i < lines.GetCount()) {
+		String line = lines[i];
+		if (TrimBoth(line).IsEmpty()) {
+			i++;
+			continue;
+		}
+
+		int indent = CountLeadingWhitespace(line);
+		if (indent < base_indent)
+			return;
+		if (indent > base_indent) {
+			i++;
+			continue;
+		}
+
+		String prefix, suffix;
+		if (ParseArrayHeaderLine(line, prefix, suffix)) {
+			int child_indent = base_indent + 2;
+			int next = i + 1;
+			while (next < lines.GetCount() && TrimBoth(lines[next]).IsEmpty())
+				next++;
+
+			int child_end = next;
+			if (next < lines.GetCount() && CountLeadingWhitespace(lines[next]) > base_indent) {
+				child_end = next;
+				while (child_end < lines.GetCount()) {
+					String child = lines[child_end];
+					if (TrimBoth(child).IsEmpty()) {
+						child_end++;
+						continue;
+					}
+					int child_line_indent = CountLeadingWhitespace(child);
+					if (child_line_indent <= base_indent)
+						break;
+					child_end++;
+				}
+				NormalizeToonArrayCounts(lines, next, child_indent);
+			}
+
+			int item_count = 0;
+			for (int j = next; j < child_end; j++) {
+				String child = lines[j];
+				if (TrimBoth(child).IsEmpty())
+					continue;
+				if (CountLeadingWhitespace(child) == child_indent)
+					item_count++;
+			}
+
+			lines[i] = prefix + AsString(item_count) + suffix;
+			i = child_end;
+			continue;
+		}
+
+		int next = i + 1;
+		while (next < lines.GetCount() && TrimBoth(lines[next]).IsEmpty())
+			next++;
+		if (next < lines.GetCount() && CountLeadingWhitespace(lines[next]) > base_indent) {
+			NormalizeToonArrayCounts(lines, next, base_indent + 2);
+			i = next;
+			continue;
+		}
+
+		i++;
+	}
+}
+
+static String NormalizeToonArrayCounts(const String& text)
+{
+	Vector<String> lines = Split(TrimBoth(text), '\n');
+	NormalizeToonArrayCounts(lines, 0, 0);
+	String out;
+	for (const String& line : lines)
+		out << line << '\n';
+	return TrimBoth(out);
+}
+
 GUI_APP_MAIN
 {
 	const Vector<String>& cmd = CommandLine();
+	if (cmd.GetCount() > 0 && cmd[0] == "--test-total-conversion-toon") {
+		if (cmd.GetCount() < 2 || cmd[1].StartsWith("--")) {
+			WriteToStdout("Error: missing path for --test-total-conversion-toon\n");
+			return;
+		}
+
+		String toon_text = LoadFile(cmd[1]);
+		if (toon_text.IsEmpty()) {
+			WriteToStdout("Error: failed to read TOON file: " + cmd[1] + "\n");
+			return;
+		}
+
+		TotalConversionResponse response;
+		if (!LoadTotalConversionResponse(response, toon_text)) {
+			WriteToStdout("Error: failed to parse total conversion TOON\n");
+			return;
+		}
+
+		String out;
+		out << "Success: parsed " << response.alternatives.GetCount() << " alternatives\n";
+		for (int i = 0; i < response.alternatives.GetCount(); i++) {
+			out << "  [" << (i + 1) << "] " << response.alternatives[i].name
+			    << " - " << response.alternatives[i].lines.GetCount() << " lines\n";
+		}
+		WriteToStdout(out);
+		return;
+	}
+
+	if (cmd.GetCount() > 0 && cmd[0] == "--test-song-toon") {
+		if (cmd.GetCount() < 2 || cmd[1].StartsWith("--")) {
+			WriteToStdout("Error: missing path for --test-song-toon\n");
+			return;
+		}
+
+		String toon_text = LoadFile(cmd[1]);
+		if (toon_text.IsEmpty()) {
+			WriteToStdout("Error: failed to read TOON file: " + cmd[1] + "\n");
+			return;
+		}
+
+		toon_text = NormalizeToonArrayCounts(toon_text);
+
+		Value val = ParseTOON(toon_text, false);
+		if (val.IsError()) {
+			WriteToStdout(String("Error: ParseTOON failed: ") + GetErrorText(val) + "\n");
+			return;
+		}
+
+		SongModel song;
+		try {
+			LoadFromJsonValue(song, val);
+		}
+		catch(CParser::Error e) {
+			WriteToStdout(String("Error: LoadFromJsonValue failed: ") + e + "\n");
+			return;
+		}
+		catch(...) {
+			WriteToStdout("Error: LoadFromJsonValue failed with unknown exception\n");
+			return;
+		}
+
+		String out;
+		out << "Success: parsed song '" << song.title << "' with " << song.lines.GetCount() << " lines\n";
+		if (song.lines.GetCount() > 0) {
+			out << "  First line: " << song.lines[0].text << "\n";
+		}
+		WriteToStdout(out);
+		return;
+	}
+
 	if (cmd.GetCount() > 0 && !cmd[0].StartsWith("--")) {
 		String proj_path = cmd[0];
 		
@@ -171,6 +372,7 @@ GUI_APP_MAIN
 					song.lines[i].punchiness = new_song.lines[i].punchiness;
 					song.lines[i].satisfaction = new_song.lines[i].satisfaction;
 					song.lines[i].rhyme_quality = new_song.lines[i].rhyme_quality;
+					song.lines[i].low_friction = new_song.lines[i].low_friction;
 					song.lines[i].rhyme_group_alliteration = new_song.lines[i].rhyme_group_alliteration;
 					song.lines[i].rhyme_group_internal = new_song.lines[i].rhyme_group_internal;
 					song.lines[i].rhyme_group_end = new_song.lines[i].rhyme_group_end;

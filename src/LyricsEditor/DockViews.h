@@ -57,6 +57,7 @@ private:
 	DropList    edit_punchiness;
 	DropList    edit_satisfaction;
 	DropList    edit_rhyme;
+	DropList    edit_low_friction;
 	DropList    edit_corr;
 	DropList    edit_corr_allit;
 	DropList    edit_corr_internal;

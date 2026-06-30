@@ -27,6 +27,7 @@ struct LyricsLine : Moveable<LyricsLine> {
 	int    punchiness = 0;
 	int    satisfaction = 0;
 	int    rhyme_quality = 0;
+	int    low_friction = 0;
 	int    correction_need = 0;
 	int    correction_need_alliteration = 0;
 	int    correction_need_internal = 0;
@@ -48,6 +49,7 @@ struct LyricsLine : Moveable<LyricsLine> {
 			("punchiness", punchiness)
 			("satisfaction", satisfaction)
 			("rhyme_quality", rhyme_quality)
+			("low_friction", low_friction)
 			("correction_need", correction_need)
 			("correction_need_alliteration", correction_need_alliteration)
 			("correction_need_internal", correction_need_internal)

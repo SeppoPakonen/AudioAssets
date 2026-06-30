@@ -50,6 +50,7 @@ void MainWindow::MenuFile(Bar& bar)
 	}).Key(K_CTRL_N);
 
 	bar.Add("Open Project…", THISBACK(OpenProject)).Key(K_CTRL_O);
+	bar.Sub("Recent Files", THISBACK(MenuRecentProjects));
 	bar.Add("Save Project", THISBACK(SaveProject)).Key(K_CTRL_S);
 	bar.Add("Save Project As…", THISBACK(SaveProjectAs));
 	bar.Separator();
@@ -60,6 +61,20 @@ void MainWindow::MenuFile(Bar& bar)
 	bar.Separator();
 
 	bar.Add("Exit", [=] { Break(); }).Key(K_ALT_F4);
+}
+
+void MainWindow::MenuRecentProjects(Bar& bar)
+{
+	if (recent_project_files_.IsEmpty()) {
+		bar.Add("(None)", [] {});
+		return;
+	}
+
+	for (int i = 0; i < recent_project_files_.GetCount(); i++) {
+		String path = recent_project_files_[i];
+		String label = Format("&%d %s", i + 1, GetFileTitle(path));
+		bar.Add(label, [=] { OpenProjectFile(path); });
+	}
 }
 
 void MainWindow::MenuEdit(Bar& bar)

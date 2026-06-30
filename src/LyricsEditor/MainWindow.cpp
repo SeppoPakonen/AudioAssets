@@ -44,6 +44,146 @@ static Color GetMetaphoricalColor(const String& category, const String& text)
 	return Color(128, 128, 128);
 }
 
+static int CountLeadingWhitespace(const String& s)
+{
+	int i = 0;
+	while (i < s.GetLength()) {
+		char c = s[i];
+		if (c != ' ' && c != '\t')
+			break;
+		i++;
+	}
+	return i;
+}
+
+static bool ParseArrayHeaderLine(const String& line, String& prefix, String& suffix)
+{
+	int indent = CountLeadingWhitespace(line);
+	String trimmed = line.Mid(indent);
+	if (trimmed.IsEmpty())
+		return false;
+
+	int lb = trimmed.Find('[');
+	if (lb <= 0)
+		return false;
+
+	int rb = trimmed.Find(']', lb + 1);
+	if (rb <= lb + 1)
+		return false;
+
+	String count = TrimBoth(trimmed.Mid(lb + 1, rb - lb - 1));
+	if (count.IsEmpty())
+		return false;
+	for (int i = 0; i < count.GetLength(); i++) {
+		if (!IsDigit(count[i]))
+			return false;
+	}
+
+	int p = rb + 1;
+	if (p < trimmed.GetLength() && trimmed[p] == '{') {
+		int rb_fields = trimmed.Find('}', p + 1);
+		if (rb_fields <= p)
+			return false;
+		p = rb_fields + 1;
+	}
+
+	if (p >= trimmed.GetLength() || trimmed[p] != ':')
+		return false;
+
+	prefix = line.Left(indent + lb + 1);
+	suffix = trimmed.Mid(rb);
+	return true;
+}
+
+static void NormalizeToonArrayCounts(Vector<String>& lines, int start, int base_indent)
+{
+	int i = start;
+	while (i < lines.GetCount()) {
+		String line = lines[i];
+		if (TrimBoth(line).IsEmpty()) {
+			i++;
+			continue;
+		}
+
+		int indent = CountLeadingWhitespace(line);
+		if (indent < base_indent)
+			return;
+		if (indent > base_indent) {
+			i++;
+			continue;
+		}
+
+		String prefix, suffix;
+		if (ParseArrayHeaderLine(line, prefix, suffix)) {
+			int child_indent = base_indent + 2;
+			int next = i + 1;
+			while (next < lines.GetCount() && TrimBoth(lines[next]).IsEmpty())
+				next++;
+
+			int child_end = next;
+			if (next < lines.GetCount() && CountLeadingWhitespace(lines[next]) > base_indent) {
+				child_end = next;
+				while (child_end < lines.GetCount()) {
+					String child = lines[child_end];
+					if (TrimBoth(child).IsEmpty()) {
+						child_end++;
+						continue;
+					}
+					int child_indent = CountLeadingWhitespace(child);
+					if (child_indent <= base_indent)
+						break;
+					child_end++;
+				}
+				NormalizeToonArrayCounts(lines, next, child_indent);
+			}
+
+			int item_count = 0;
+			for (int j = next; j < child_end; j++) {
+				String child = lines[j];
+				if (TrimBoth(child).IsEmpty())
+					continue;
+				if (CountLeadingWhitespace(child) == child_indent)
+					item_count++;
+			}
+
+			lines[i] = prefix + AsString(item_count) + suffix;
+			i = child_end;
+			continue;
+		}
+
+		int next = i + 1;
+		while (next < lines.GetCount() && TrimBoth(lines[next]).IsEmpty())
+			next++;
+		if (next < lines.GetCount() && CountLeadingWhitespace(lines[next]) > base_indent) {
+			NormalizeToonArrayCounts(lines, next, base_indent + 2);
+			i = next;
+			continue;
+		}
+
+		i++;
+	}
+}
+
+static String NormalizeToonArrayCounts(const String& text)
+{
+	Vector<String> lines = Split(TrimBoth(text), '\n');
+	NormalizeToonArrayCounts(lines, 0, 0);
+	String out;
+	for (const String& line : lines)
+		out << line << '\n';
+	return TrimBoth(out);
+}
+
+static String FormatRatingStars(int value)
+{
+	if (value <= 0)
+		return "0";
+	String out;
+	for (int i = 0; i < value; i++)
+		out << "*";
+	return out;
+}
+
 String BuildTaskPrompt(const SongModel& song, const RuleSet& rules, const String& task_name)
 {
 	String task;
@@ -67,12 +207,13 @@ String BuildTaskPrompt(const SongModel& song, const RuleSet& rules, const String
 		task << "## Assignment Instructions\n";
 		task << "For each line in 'lines', fill in the following fields:\n";
 		task << "1. 'color': Assign a metaphorical hex color based on the line's emotional tone.\n";
-		task << "2. Quality ratings (on a -5 to 10 scale, 0 to 10 for magic):\n";
+		task << "2. Quality ratings (on a -5 to 10 scale, 0 to 10 for magic/low friction):\n";
 		task << "   - 'magic_score': assess if the line has that special songwriting spark.\n";
 		task << "   - 'singability': assess flow, vocalization, rhythm.\n";
 		task << "   - 'punchiness': assess impact, surprise, hook factor.\n";
 		task << "   - 'satisfaction': assess emotional payoff.\n";
 		task << "   - 'rhyme_quality': quality of rhymes with context.\n";
+		task << "   - 'low_friction': assess whether the line is immediately easy to parse, sing, and follow without strain.\n";
 		task << "3. Rhyme groups (use matching short codes e.g. \"A\", \"B\", \"C\" to group rhyming lines):\n";
 		task << "   - 'rhyme_group_alliteration': lines starting with the same sounds (alkusointu).\n";
 		task << "   - 'rhyme_group_internal': lines with internal rhymes (sisäsointu).\n";
@@ -141,8 +282,8 @@ String BuildTaskPrompt(const SongModel& song, const RuleSet& rules, const String
 void MainWindow::OnRatingSelectorChanged()
 {
 	int sel = ~rating_selector_;
-	static const char* labels[] = { "Magic", "Singability", "Punchiness", "Satisfaction", "Rhyme Q" };
-	if (sel >= 0 && sel < 5) {
+	static const char* labels[] = { "Magic", "Singability", "Punchiness", "Satisfaction", "Rhyme Q", "Low Friction" };
+	if (sel >= 0 && sel < 6) {
 		lyrics_grid_.HeaderObject().Tab(4).SetText(labels[sel]);
 		lyrics_grid_.HeaderObject().Refresh();
 	}
@@ -253,6 +394,7 @@ MainWindow::MainWindow()
 	rating_selector_.Add(2, "Punchiness");
 	rating_selector_.Add(3, "Satisfaction");
 	rating_selector_.Add(4, "Rhyme Quality");
+	rating_selector_.Add(5, "Low Friction");
 	rating_selector_.SetData(0);
 	rating_selector_.WhenAction = THISBACK(OnRatingSelectorChanged);
 }
@@ -425,6 +567,7 @@ void MainWindow::LoadAppState()
 	// Retrieve last paths from registry values
 	current_project_path_ = registry_.Get("project_file", "");
 	current_rules_path_ = registry_.Get("rules_file", "");
+	recent_project_files_ <<= st.recent_project_files;
 }
 
 void MainWindow::SaveAppState()
@@ -434,10 +577,43 @@ void MainWindow::SaveAppState()
 	st.active_tab_name = main_tabs_.GetItem(tab).GetText();
 	st.active_tab_index = tab;
 	st.editor_mode = 0; // standard view
+	st.recent_project_files <<= recent_project_files_;
 	registry_.SaveJson("app.state", st);
 
 	registry_.Set("project_file", current_project_path_);
 	registry_.Set("rules_file", current_rules_path_);
+}
+
+void MainWindow::AddRecentProjectFile(const String& path)
+{
+	if (path.IsEmpty())
+		return;
+
+	for (int i = 0; i < recent_project_files_.GetCount(); i++) {
+		if (recent_project_files_[i] == path) {
+			recent_project_files_.Remove(i);
+			break;
+		}
+	}
+
+	recent_project_files_.Insert(0, path);
+	while (recent_project_files_.GetCount() > 10) {
+		recent_project_files_.Drop();
+	}
+}
+
+String MainWindow::GetProjectDialogDir() const
+{
+	if (!current_project_path_.IsEmpty())
+		return GetFileDirectory(current_project_path_);
+	return GetCurrentDirectory();
+}
+
+String MainWindow::GetRulesDialogDir() const
+{
+	if (!current_rules_path_.IsEmpty())
+		return GetFileDirectory(current_rules_path_);
+	return GetCurrentDirectory();
 }
 
 // ---------------------------------------------------------------------------
@@ -466,7 +642,7 @@ void MainWindow::SyncGrid()
 	lyrics_grid_.Clear();
 	
 	String prev_section = "";
-	int selected_metric = GetValueInt(rating_selector_.Get());
+	int selected_metric = GetValueInt(~rating_selector_);
 
 	for (int i = 0; i < song_.lines.GetCount(); i++) {
 		const LyricsLine& line = song_.lines[i];
@@ -506,17 +682,12 @@ void MainWindow::SyncGrid()
 		
 		String metric_val;
 		switch (selected_metric) {
-			case 0: // Magic
-				if (line.magic_score > 0) {
-					for (int m = 0; m < line.magic_score; m++) metric_val += "*";
-				} else {
-					metric_val = "0";
-				}
-				break;
-			case 1: metric_val = Format("%d", line.singability); break;
-			case 2: metric_val = Format("%d", line.punchiness); break;
-			case 3: metric_val = Format("%d", line.satisfaction); break;
-			case 4: metric_val = Format("%d", line.rhyme_quality); break;
+			case 0: metric_val = FormatRatingStars(line.magic_score); break;
+			case 1: metric_val = FormatRatingStars(line.singability); break;
+			case 2: metric_val = FormatRatingStars(line.punchiness); break;
+			case 3: metric_val = FormatRatingStars(line.satisfaction); break;
+			case 4: metric_val = FormatRatingStars(line.rhyme_quality); break;
+			case 5: metric_val = FormatRatingStars(line.low_friction); break;
 			default: metric_val = ""; break;
 		}
 		
@@ -592,20 +763,15 @@ void MainWindow::UpdateSelectedLineEval()
 			SaveUndoState();
 
 			LyricsLine& line = song_.lines[orig_idx];
-			int selected_metric = GetValueInt(rating_selector_.Get());
+			int selected_metric = GetValueInt(~rating_selector_);
 			String metric_val;
 			switch (selected_metric) {
-				case 0:
-					if (line.magic_score > 0) {
-						for (int m = 0; m < line.magic_score; m++) metric_val += "*";
-					} else {
-						metric_val = "0";
-					}
-					break;
-				case 1: metric_val = Format("%d", line.singability); break;
-				case 2: metric_val = Format("%d", line.punchiness); break;
-				case 3: metric_val = Format("%d", line.satisfaction); break;
-				case 4: metric_val = Format("%d", line.rhyme_quality); break;
+				case 0: metric_val = FormatRatingStars(line.magic_score); break;
+				case 1: metric_val = FormatRatingStars(line.singability); break;
+				case 2: metric_val = FormatRatingStars(line.punchiness); break;
+				case 3: metric_val = FormatRatingStars(line.satisfaction); break;
+				case 4: metric_val = FormatRatingStars(line.rhyme_quality); break;
+				case 5: metric_val = FormatRatingStars(line.low_friction); break;
 			}
 
 			Color meta_c = ParseHexColor(line.color);
@@ -697,6 +863,7 @@ void MainWindow::OpenProject()
 {
 	FileSel fs;
 	fs.Type("JSON Song Files", "*.json");
+	fs.ActiveDir(GetProjectDialogDir());
 	if (fs.ExecuteOpen("Open Song Project")) {
 		OpenProjectFile(fs.Get());
 	}
@@ -709,6 +876,7 @@ void MainWindow::OpenProjectFile(const String& path)
 	
 	if (LoadFromJsonFile(song_, path)) {
 		current_project_path_ = path;
+		AddRecentProjectFile(path);
 		modified_ = false;
 		dock_metadata_.Load(song_);
 		dock_sections_.Load(song_);
@@ -736,6 +904,7 @@ void MainWindow::SaveProjectAs()
 {
 	FileSel fs;
 	fs.Type("JSON Song Files", "*.json");
+	fs.ActiveDir(GetProjectDialogDir());
 	if (fs.ExecuteSaveAs("Save Song Project As")) {
 		SaveProjectFile(fs.Get());
 	}
@@ -746,6 +915,7 @@ void MainWindow::SaveProjectFile(const String& path)
 	dock_metadata_.Save(song_);
 	if (StoreAsJsonFile(song_, path)) {
 		current_project_path_ = path;
+		AddRecentProjectFile(path);
 		Log("Saved project: " + path);
 		statusbar_.Set("Saved " + path);
 		SetTimeCallback(1000, THISBACK(ClearStatusBar));
@@ -762,6 +932,7 @@ void MainWindow::OpenRules()
 {
 	FileSel fs;
 	fs.Type("JSON Rule Files", "*.json");
+	fs.ActiveDir(GetRulesDialogDir());
 	if (fs.ExecuteOpen("Open Rule Set")) {
 		OpenRulesFile(fs.Get());
 	}
@@ -795,6 +966,7 @@ void MainWindow::SaveRulesAs()
 {
 	FileSel fs;
 	fs.Type("JSON Rule Files", "*.json");
+	fs.ActiveDir(GetRulesDialogDir());
 	if (fs.ExecuteSaveAs("Save Rule Set As")) {
 		SaveRulesFile(fs.Get());
 	}
@@ -868,32 +1040,68 @@ void MainWindow::PasteResultFromClipboardWith(String task_name)
 	}
 
 	// Extract TOON or JSON
-	String toon_text = clip;
+	String trimmed = TrimBoth(clip);
+	String toon_text = trimmed;
 	int start = clip.Find("```toon");
 	if (start >= 0) {
 		start += 7;
-		int end = clip.Find("```", start);
+		int end = clip.ReverseFind("```");
 		if (end >= 0) {
-			toon_text = clip.Mid(start, end - start);
+			toon_text = TrimBoth(clip.Mid(start, end - start));
 		}
 	} else {
 		start = clip.Find("```json");
 		if (start >= 0) {
 			start += 7;
-			int end = clip.Find("```", start);
+			int end = clip.ReverseFind("```");
 			if (end >= 0) {
-				toon_text = clip.Mid(start, end - start);
+				toon_text = TrimBoth(clip.Mid(start, end - start));
 			}
 		} else {
-			start = clip.Find("{");
-			if (start >= 0) {
+			if (trimmed.StartsWith("{")) {
+				int start = clip.Find("{");
 				int end = clip.ReverseFind("}");
 				if (end >= start) {
-					toon_text = clip.Mid(start, end - start + 1);
+					toon_text = TrimBoth(clip.Mid(start, end - start + 1));
+				}
+			} else {
+				Vector<String> lines = Split(trimmed, '\n');
+				int min_indent = INT_MAX;
+				for (const String& line : lines) {
+					String cur = line;
+					if (cur.EndsWith("\r"))
+						cur = cur.Left(cur.GetCount() - 1);
+					if (TrimBoth(cur).IsEmpty())
+						continue;
+					int indent = 0;
+					while (indent < cur.GetCount()) {
+						char c = cur[indent];
+						if (c != ' ' && c != '\t')
+							break;
+						indent++;
+					}
+					if (indent < min_indent)
+						min_indent = indent;
+				}
+				if (min_indent > 0 && min_indent < INT_MAX) {
+					String out;
+					for (const String& line : lines) {
+						String cur = line;
+						if (cur.EndsWith("\r"))
+							cur = cur.Left(cur.GetCount() - 1);
+						if (cur.GetCount() >= min_indent)
+							cur = cur.Mid(min_indent);
+						out << cur << '\n';
+					}
+					toon_text = TrimBoth(out);
+				} else {
+					toon_text = trimmed;
 				}
 			}
 		}
 	}
+
+	toon_text = NormalizeToonArrayCounts(toon_text);
 
 	SongModel new_song;
 	bool loaded = false;
@@ -913,6 +1121,7 @@ void MainWindow::PasteResultFromClipboardWith(String task_name)
 				song_.lines[i].punchiness = new_song.lines[i].punchiness;
 				song_.lines[i].satisfaction = new_song.lines[i].satisfaction;
 				song_.lines[i].rhyme_quality = new_song.lines[i].rhyme_quality;
+				song_.lines[i].low_friction = new_song.lines[i].low_friction;
 				song_.lines[i].rhyme_group_alliteration = new_song.lines[i].rhyme_group_alliteration;
 				song_.lines[i].rhyme_group_internal = new_song.lines[i].rhyme_group_internal;
 				song_.lines[i].rhyme_group_end = new_song.lines[i].rhyme_group_end;
@@ -1168,8 +1377,8 @@ void MainWindow::CopyTotalConversionTask()
 		task << "```toon\n";
 		task << "alternatives[2]:\n";
 		task << "  - name: Alternative 1: <Short description>\n";
-		task << "    lines[1]{text}:\n";
-		task << "      Rewritten line text\n";
+		task << "    lines[1]:\n";
+		task << "      - text: Rewritten line text\n";
 		task << "```\n\n";
 
 		task << "## Current Song TOON Data\n";
@@ -1218,6 +1427,8 @@ void MainWindow::PasteTotalConversionResult()
 			}
 		}
 	}
+
+	toon_text = NormalizeToonArrayCounts(toon_text);
 
 	TotalConversionCompareDialog cmp(song_, rules_);
 	if (cmp.LoadAlternatives(toon_text)) {
