@@ -56,6 +56,9 @@ Entries
 - 017 — Fixing Real-time Editing Loop in Line Evaluator
   - Chapter: `017 - Fixing Real-time Editing Loop in Line Evaluator.md`
   - Compact: `Fixing Real-time Editing Loop in Line Evaluator.md`
+- 018 — Fixing Value Cast Exceptions for Null or Double Ratings
+  - Chapter: `018 - Fixing Value Cast Exceptions for Null or Double Ratings.md`
+  - Compact: `Fixing Value Cast Exceptions for Null or Double Ratings.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

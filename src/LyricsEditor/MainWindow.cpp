@@ -465,7 +465,7 @@ void MainWindow::SyncGrid()
 	lyrics_grid_.Clear();
 	
 	String prev_section = "";
-	int selected_metric = ~rating_selector_;
+	int selected_metric = GetValueInt(rating_selector_.Get());
 
 	for (int i = 0; i < song_.lines.GetCount(); i++) {
 		const LyricsLine& line = song_.lines[i];
@@ -588,7 +588,7 @@ void MainWindow::UpdateSelectedLineEval()
 			SaveUndoState();
 
 			LyricsLine& line = song_.lines[orig_idx];
-			int selected_metric = rating_selector_.Get();
+			int selected_metric = GetValueInt(rating_selector_.Get());
 			String metric_val;
 			switch (selected_metric) {
 				case 0:
@@ -1423,7 +1423,7 @@ void MainWindow::OnRulesGridUpdateRow()
 	if (orig_idx >= 0 && orig_idx < rules_.rules.GetCount()) {
 		String id = rules_grid_.Get(row, 0).ToString();
 		String cat = rules_grid_.Get(row, 1).ToString();
-		int weight = rules_grid_.Get(row, 2);
+		int weight = GetValueInt(rules_grid_.Get(row, 2));
 		String desc = rules_grid_.Get(row, 3).ToString();
 		
 		SongRule& rule = rules_.rules[orig_idx];

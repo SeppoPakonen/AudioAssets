@@ -186,15 +186,15 @@ void LineEvalDock::Load(const LyricsLine& line)
 
 void LineEvalDock::Save(LyricsLine& line)
 {
-	line.magic_score = ~edit_magic;
-	line.singability = ~edit_singability;
-	line.punchiness = ~edit_punchiness;
-	line.satisfaction = ~edit_satisfaction;
-	line.rhyme_quality = ~edit_rhyme;
-	line.correction_need = ~edit_corr;
-	line.correction_need_alliteration = ~edit_corr_allit;
-	line.correction_need_internal = ~edit_corr_internal;
-	line.correction_need_end = ~edit_corr_end;
+	line.magic_score = GetValueInt(~edit_magic);
+	line.singability = GetValueInt(~edit_singability);
+	line.punchiness = GetValueInt(~edit_punchiness);
+	line.satisfaction = GetValueInt(~edit_satisfaction);
+	line.rhyme_quality = GetValueInt(~edit_rhyme);
+	line.correction_need = GetValueInt(~edit_corr);
+	line.correction_need_alliteration = GetValueInt(~edit_corr_allit);
+	line.correction_need_internal = GetValueInt(~edit_corr_internal);
+	line.correction_need_end = GetValueInt(~edit_corr_end);
 	line.rhyme_group_alliteration = (~edit_grp_allit).ToString();
 	line.rhyme_group_internal = (~edit_grp_internal).ToString();
 	line.rhyme_group_end = (~edit_grp_end).ToString();

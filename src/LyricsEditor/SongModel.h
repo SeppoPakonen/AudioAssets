@@ -5,6 +5,18 @@
 
 using namespace Upp;
 
+inline int GetValueInt(const Value& v)
+{
+	if (IsNull(v)) return 0;
+	if (v.Is<double>()) {
+		double d = v;
+		if (IsNull(d)) return 0;
+		return (int)d;
+	}
+	if (v.Is<int>()) return (int)v;
+	return atoi(v.ToString());
+}
+
 struct LyricsLine : Moveable<LyricsLine> {
 	String text;
 	String section;
