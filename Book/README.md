@@ -50,6 +50,9 @@ Entries
 - 015 — Accept All and Double Click Toggle in Total Conversion Compare
   - Chapter: `015 - Accept All and Double Click Toggle in Total Conversion Compare.md`
   - Compact: `Accept All and Double Click Toggle in Total Conversion Compare.md`
+- 016 — Removing Hardcoded Absolute Paths for Rules and CLI Logs
+  - Chapter: `016 - Removing Hardcoded Absolute Paths for Rules and CLI Logs.md`
+  - Compact: `Removing Hardcoded Absolute Paths for Rules and CLI Logs.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

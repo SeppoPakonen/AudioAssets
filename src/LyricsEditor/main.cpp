@@ -10,7 +10,7 @@ using namespace Upp;
 void WriteToStdout(const String& text)
 {
 	// Log to local file for debug/redirection fallback
-	SaveFile("C:\\Users\\sblo\\Dev\\AudioAssets\\bin\\cli.log", text);
+	SaveFile(ConfigFile("cli.log"), text);
 
 #ifdef PLATFORM_WIN32
 	HANDLE hOut = GetStdHandle(STD_OUTPUT_HANDLE);
@@ -80,10 +80,26 @@ GUI_APP_MAIN
 			
 			// Load rules based on language
 			RuleSet rules;
-			String folder = "C:\\Users\\sblo\\Dev\\AudioAssets\\src\\LyricsEditor\\rules";
-			String rules_path = AppendFileName(folder, Format("rules_%s.json", song.language.IsEmpty() ? "fi" : song.language));
+			String filename = Format("rules_%s.json", song.language.IsEmpty() ? "fi" : song.language);
+			String rules_path = AppendFileName(AppendFileName(GetFileDirectory(GetExeFilePath()), "rules"), filename);
 			if (!FileExists(rules_path)) {
-				rules_path = AppendFileName(GetFileDirectory(GetExeFilePath()), Format("rules/rules_%s.json", song.language.IsEmpty() ? "fi" : song.language));
+				rules_path = AppendFileName(ConfigFile("rules"), filename);
+			}
+			if (!FileExists(rules_path)) {
+				rules_path = AppendFileName(GetFileDirectory(GetFileDirectory(GetExeFilePath())), "src/LyricsEditor/rules/" + filename);
+			}
+			if (!FileExists(rules_path)) {
+				String dir = GetFileDirectory(GetExeFilePath());
+				for (int i = 0; i < 5; i++) {
+					String test = AppendFileName(dir, "src/LyricsEditor/rules/" + filename);
+					if (FileExists(test)) {
+						rules_path = test;
+						break;
+					}
+					String up = GetFileDirectory(dir);
+					if (up == dir) break;
+					dir = up;
+				}
 			}
 			LoadFromJsonFile(rules, rules_path);
 			

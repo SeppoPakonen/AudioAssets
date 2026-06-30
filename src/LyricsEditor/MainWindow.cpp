@@ -769,11 +769,28 @@ void MainWindow::SaveRulesFile(const String& path)
 
 void MainWindow::LoadDefaultRules(const String& lang)
 {
-	String folder = "C:\\Users\\sblo\\Dev\\AudioAssets\\src\\LyricsEditor\\rules";
-	String path = AppendFileName(folder, Format("rules_%s.json", lang.IsEmpty() ? "fi" : lang));
+	String filename = Format("rules_%s.json", lang.IsEmpty() ? "fi" : lang);
+	String path = AppendFileName(AppendFileName(GetFileDirectory(GetExeFilePath()), "rules"), filename);
 	if (!FileExists(path)) {
-		path = AppendFileName(GetFileDirectory(GetFileDirectory(GetExeFilePath())), Format("src/LyricsEditor/rules/rules_%s.json", lang.IsEmpty() ? "fi" : lang));
+		path = AppendFileName(ConfigFile("rules"), filename);
 	}
+	if (!FileExists(path)) {
+		path = AppendFileName(GetFileDirectory(GetFileDirectory(GetExeFilePath())), "src/LyricsEditor/rules/" + filename);
+	}
+	if (!FileExists(path)) {
+		String dir = GetFileDirectory(GetExeFilePath());
+		for (int i = 0; i < 5; i++) {
+			String test = AppendFileName(dir, "src/LyricsEditor/rules/" + filename);
+			if (FileExists(test)) {
+				path = test;
+				break;
+			}
+			String up = GetFileDirectory(dir);
+			if (up == dir) break;
+			dir = up;
+		}
+	}
+
 	if (FileExists(path)) {
 		OpenRulesFile(path);
 	} else {
