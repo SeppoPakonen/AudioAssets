@@ -80,8 +80,8 @@ String BuildTaskPrompt(const SongModel& song, const RuleSet& rules, const String
 		task << "4. Correction Need (0 if fine, 1-5 if needs work):\n";
 		task << "   - 'correction_need': overall necessity to rewrite the line.\n";
 		task << "   - 'correction_need_alliteration', 'correction_need_internal', 'correction_need_end'.\n\n";
-
-		task << "Return ONLY a single JSON block representing the updated SongModel. Do not modify the lyrics text itself.\n\n";
+ 
+		task << "Return ONLY a single TOON block representing the updated SongModel. Do not modify the lyrics text itself.\n\n";
 	} else if (task_name == "eval") {
 		task << "Task: Adherence Evaluation for the song '" << song.title << "'.\n\n";
 		task << "## Rules / Style Constraints\n";
@@ -96,7 +96,7 @@ String BuildTaskPrompt(const SongModel& song, const RuleSet& rules, const String
 		task << "   - 'feedback': write a detailed summary feedback explaining which rules are broken/followed and advice.\n";
 		task << "   - 'overall_magic': rate the song's overall magic score (0 to 10).\n";
 		task << "   - 'rule_scores': an array containing the score for each rule (e.g. {\"id\": \"1\", \"score\": 8}).\n";
-		task << "3. Return ONLY a single JSON block representing the updated SongModel. Do not modify the lyrics lines at all.\n\n";
+		task << "3. Return ONLY a single TOON block representing the updated SongModel. Do not modify the lyrics lines at all.\n\n";
 	} else {
 		task << "Task: Revise the lyrics of the song '" << song.title << "'.\n\n";
 		task << "## Rules / Style Constraints\n";
@@ -120,7 +120,7 @@ String BuildTaskPrompt(const SongModel& song, const RuleSet& rules, const String
 		task << "2. Only lines with non-zero 'correction_need' fields (or specific rhyme correction needs) should be modified.\n";
 		task << "3. Pay attention to the 'comment' fields of individual lines for instructions.\n";
 		task << "4. Re-evaluate the overall song and provide textual feedback in the 'feedback' section of 'ai_review'.\n";
-		task << "5. Return ONLY a single JSON block representing the updated SongModel. Do not include markdown around it except standard fenced blocks.\n\n";
+		task << "5. Return ONLY a single TOON block representing the updated SongModel. Do not include markdown around it except standard fenced blocks.\n\n";
 		
 		task << "## Metaphorical Colors for Lines\n";
 		task << "Each line in 'lines' has a 'color' field, which represents the emotional/thematic tone of that line. You must supply this color as a hex code (e.g. \"#FF0000\"). Use these guidelines:\n";
@@ -133,8 +133,8 @@ String BuildTaskPrompt(const SongModel& song, const RuleSet& rules, const String
 		task << "Please assign the best metaphorical color hex code to the 'color' field of each updated line.\n\n";
 	}
 
-	task << "## Current Song JSON Data\n";
-	task << "```json\n" << StoreAsJson(song, true) << "\n```\n";
+	task << "## Current Song TOON Data\n";
+	task << "```toon\n" << StoreAsTOON(song) << "\n```\n";
 	return task;
 }
 
@@ -867,27 +867,43 @@ void MainWindow::PasteResultFromClipboardWith(String task_name)
 		return;
 	}
 
-	// Extract JSON
-	String json_text = clip;
-	int start = clip.Find("```json");
+	// Extract TOON or JSON
+	String toon_text = clip;
+	int start = clip.Find("```toon");
 	if (start >= 0) {
 		start += 7;
 		int end = clip.Find("```", start);
 		if (end >= 0) {
-			json_text = clip.Mid(start, end - start);
+			toon_text = clip.Mid(start, end - start);
 		}
 	} else {
-		start = clip.Find("{");
+		start = clip.Find("```json");
 		if (start >= 0) {
-			int end = clip.ReverseFind("}");
-			if (end >= start) {
-				json_text = clip.Mid(start, end - start + 1);
+			start += 7;
+			int end = clip.Find("```", start);
+			if (end >= 0) {
+				toon_text = clip.Mid(start, end - start);
+			}
+		} else {
+			start = clip.Find("{");
+			if (start >= 0) {
+				int end = clip.ReverseFind("}");
+				if (end >= start) {
+					toon_text = clip.Mid(start, end - start + 1);
+				}
 			}
 		}
 	}
 
 	SongModel new_song;
-	if (LoadFromJson(new_song, json_text)) {
+	bool loaded = false;
+	if (LoadFromTOON(new_song, toon_text)) {
+		loaded = true;
+	} else if (LoadFromJson(new_song, toon_text)) {
+		loaded = true;
+	}
+
+	if (loaded) {
 		if (task_name == "init") {
 			// Merge rating metadata, rhyme groups and color
 			for (int i = 0; i < song_.lines.GetCount() && i < new_song.lines.GetCount(); i++) {
@@ -949,7 +965,7 @@ void MainWindow::PasteResultFromClipboardWith(String task_name)
 					String task = ReadClipboardText();
 					task << "\n## ITERATIVE USER FEEDBACK (Re-refine based on this):\n";
 					task << feedback << "\n\n";
-					task << "Please correct the song and output the updated JSON.\n";
+					task << "Please correct the song and output the updated TOON.\n";
 					WriteClipboardText(task);
 					Log("Iteration task generated and copied to clipboard.");
 					
@@ -964,7 +980,7 @@ void MainWindow::PasteResultFromClipboardWith(String task_name)
 			}
 		}
 	} else {
-		PromptOK("JSONin lukeminen epäonnistui. Varmista että leikepöydällä on pelkkä validi JSON tai json lohko.");
+		PromptOK("Lataus epäonnistui. Varmista että leikepöydällä on validi TOON tai JSON -rakenne.");
 	}
 }
 
@@ -1146,24 +1162,18 @@ void MainWindow::CopyTotalConversionTask()
 		task << "2. Keep the exact same structure (same sections/parts and same line count).\n";
 		task << "3. Frozen lines ('\"frozen\": true') MUST NOT be modified under any circumstances.\n";
 		task << "4. Provide between 1 to 5 different complete alternatives depending on instructions complexity. You decide the amount.\n";
-		task << "5. Return ONLY a single JSON block conforming to the schema below. Do not output anything except the JSON inside a fenced code block.\n\n";
+		task << "5. Return ONLY a single TOON block conforming to the schema below. Do not output anything except the TOON inside a fenced code block.\n\n";
 
-		task << "## Target JSON Schema\n";
-		task << "```json\n";
-		task << "{\n";
-		task << "  \"alternatives\": [\n";
-		task << "    {\n";
-		task << "      \"name\": \"Alternative 1: <Short description>\",\n";
-		task << "      \"lines\": [\n";
-		task << "        { \"text\": \"Rewritten line text\" }\n";
-		task << "      ]\n";
-		task << "    }\n";
-		task << "  ]\n";
-		task << "}\n";
+		task << "## Target TOON Schema\n";
+		task << "```toon\n";
+		task << "alternatives[2]:\n";
+		task << "  - name: Alternative 1: <Short description>\n";
+		task << "    lines[1]{text}:\n";
+		task << "      Rewritten line text\n";
 		task << "```\n\n";
 
-		task << "## Current Song JSON Data\n";
-		task << "```json\n" << StoreAsJson(song_, true) << "\n```\n";
+		task << "## Current Song TOON Data\n";
+		task << "```toon\n" << StoreAsTOON(song_) << "\n```\n";
 
 		WriteClipboardText(task);
 		Log("Total Conversion task generated and copied to clipboard.");
@@ -1181,26 +1191,36 @@ void MainWindow::PasteTotalConversionResult()
 		return;
 	}
 
-	String json_text = clip;
-	int start = clip.Find("```json");
+	// Extract TOON or JSON
+	String toon_text = clip;
+	int start = clip.Find("```toon");
 	if (start >= 0) {
 		start += 7;
 		int end = clip.Find("```", start);
 		if (end >= 0) {
-			json_text = clip.Mid(start, end - start);
+			toon_text = clip.Mid(start, end - start);
 		}
 	} else {
-		start = clip.Find("{");
+		start = clip.Find("```json");
 		if (start >= 0) {
-			int end = clip.ReverseFind("}");
-			if (end >= start) {
-				json_text = clip.Mid(start, end - start + 1);
+			start += 7;
+			int end = clip.Find("```", start);
+			if (end >= 0) {
+				toon_text = clip.Mid(start, end - start);
+			}
+		} else {
+			start = clip.Find("{");
+			if (start >= 0) {
+				int end = clip.ReverseFind("}");
+				if (end >= start) {
+					toon_text = clip.Mid(start, end - start + 1);
+				}
 			}
 		}
 	}
 
 	TotalConversionCompareDialog cmp(song_, rules_);
-	if (cmp.LoadAlternatives(json_text)) {
+	if (cmp.LoadAlternatives(toon_text)) {
 		if (cmp.Execute() == IDOK) {
 			song_ = cmp.GetResultSong();
 			SaveUndoState();
@@ -1215,7 +1235,7 @@ void MainWindow::PasteTotalConversionResult()
 			SetTimeCallback(1000, THISBACK(ClearStatusBar));
 		}
 	} else {
-		PromptOK("Vaihtoehtojen lataus epäonnistui. Varmista, että leikepöydällä on validi 'alternatives'-JSON-rakenne.");
+		PromptOK("Vaihtoehtojen lataus epäonnistui. Varmista, että leikepöydällä on validi 'alternatives'-TOON- tai JSON-rakenne.");
 	}
 }
 

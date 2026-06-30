@@ -70,13 +70,17 @@ TotalConversionCompareDialog::TotalConversionCompareDialog(const SongModel& old_
 	btn_cancel_.WhenAction = THISBACK(OnCancel);
 }
 
-bool TotalConversionCompareDialog::LoadAlternatives(const String& json_text)
+bool TotalConversionCompareDialog::LoadAlternatives(const String& toon_text)
 {
 	response_.alternatives.Clear();
-	if (!LoadFromJson(response_, json_text)) {
-		return false;
+	bool loaded = false;
+	if (LoadFromTOON(response_, toon_text)) {
+		loaded = true;
+	} else if (LoadFromJson(response_, toon_text)) {
+		loaded = true;
 	}
-	if (response_.alternatives.IsEmpty()) {
+
+	if (!loaded || response_.alternatives.IsEmpty()) {
 		return false;
 	}
 

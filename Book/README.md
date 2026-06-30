@@ -62,6 +62,9 @@ Entries
 - 019 — Preserving Grid Scroll Position on Rebuild
   - Chapter: `019 - Preserving Grid Scroll Position on Rebuild.md`
   - Compact: `Preserving Grid Scroll Position on Rebuild.md`
+- 020 — Switching AI Clipboard Serialization to TOON Format
+  - Chapter: `020 - Switching AI Clipboard Serialization to TOON Format.md`
+  - Compact: `Switching AI Clipboard Serialization to TOON Format.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

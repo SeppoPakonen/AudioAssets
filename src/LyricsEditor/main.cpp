@@ -121,28 +121,44 @@ GUI_APP_MAIN
 				return;
 			}
 			
-			// Extract JSON
-			String json_text = result_content;
-			int start = result_content.Find("```json");
+			// Extract TOON or JSON
+			String toon_text = result_content;
+			int start = result_content.Find("```toon");
 			if (start >= 0) {
 				start += 7;
 				int end = result_content.Find("```", start);
 				if (end >= 0) {
-					json_text = result_content.Mid(start, end - start);
+					toon_text = result_content.Mid(start, end - start);
 				}
 			} else {
-				start = result_content.Find("{");
+				start = result_content.Find("```json");
 				if (start >= 0) {
-					int end = result_content.ReverseFind("}");
-					if (end >= start) {
-						json_text = result_content.Mid(start, end - start + 1);
+					start += 7;
+					int end = result_content.Find("```", start);
+					if (end >= 0) {
+						toon_text = result_content.Mid(start, end - start);
+					}
+				} else {
+					start = result_content.Find("{");
+					if (start >= 0) {
+						int end = result_content.ReverseFind("}");
+						if (end >= start) {
+							toon_text = result_content.Mid(start, end - start + 1);
+						}
 					}
 				}
 			}
 			
 			SongModel new_song;
-			if (!LoadFromJson(new_song, json_text)) {
-				WriteToStdout("Error: Failed to parse JSON from result file.\n");
+			bool loaded = false;
+			if (LoadFromTOON(new_song, toon_text)) {
+				loaded = true;
+			} else if (LoadFromJson(new_song, toon_text)) {
+				loaded = true;
+			}
+
+			if (!loaded) {
+				WriteToStdout("Error: Failed to parse TOON or JSON from result file.\n");
 				return;
 			}
 			

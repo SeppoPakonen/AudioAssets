@@ -25,7 +25,7 @@ public:
 	TotalConversionCompareDialog(const SongModel& old_song, const RuleSet& rules);
 
 	SongModel GetResultSong() const;
-	bool LoadAlternatives(const String& json_text);
+	bool LoadAlternatives(const String& toon_text);
 
 private:
 	ArrayCtrl               grid_compare_;
