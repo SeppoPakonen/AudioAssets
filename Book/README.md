@@ -89,6 +89,9 @@ Entries
 - 028 — Requiring New Song Titles in Total Conversion
   - Chapter: `028 - Requiring New Song Titles in Total Conversion.md`
   - Compact: `Requiring New Song Titles in Total Conversion.md`
+- 029 — Packaging LyricsEditor v0.1 Release
+  - Chapter: `029 - Packaging LyricsEditor v0.1 Release.md`
+  - Compact: `Packaging LyricsEditor v0.1 Release.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

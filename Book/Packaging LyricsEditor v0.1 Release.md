@@ -1,0 +1,3 @@
+- 2026-07-03: Built a fresh LyricsEditor executable and packaged it under `bin/v0.1/`.
+- 2026-07-03: Added `Readme.txt`, runtime rules JSON, and a sanitized `example.json` based on `escsrc/01 Freshman/E01.json`.
+- 2026-07-03: Fixed BLITZ helper-name collisions in LyricsEditor source files so the build could link again.

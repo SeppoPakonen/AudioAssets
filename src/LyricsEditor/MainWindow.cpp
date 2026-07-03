@@ -44,7 +44,7 @@ static Color GetMetaphoricalColor(const String& category, const String& text)
 	return Color(128, 128, 128);
 }
 
-static int CountLeadingWhitespace(const String& s)
+static int CountLeadingWhitespaceMainWindow(const String& s)
 {
 	int i = 0;
 	while (i < s.GetLength()) {
@@ -56,9 +56,9 @@ static int CountLeadingWhitespace(const String& s)
 	return i;
 }
 
-static bool ParseArrayHeaderLine(const String& line, String& prefix, String& suffix)
+static bool ParseArrayHeaderLineMainWindow(const String& line, String& prefix, String& suffix)
 {
-	int indent = CountLeadingWhitespace(line);
+	int indent = CountLeadingWhitespaceMainWindow(line);
 	String trimmed = line.Mid(indent);
 	if (trimmed.IsEmpty())
 		return false;
@@ -95,7 +95,7 @@ static bool ParseArrayHeaderLine(const String& line, String& prefix, String& suf
 	return true;
 }
 
-static void NormalizeToonArrayCounts(Vector<String>& lines, int start, int base_indent)
+static void NormalizeToonArrayCountsMainWindow(Vector<String>& lines, int start, int base_indent)
 {
 	int i = start;
 	while (i < lines.GetCount()) {
@@ -105,7 +105,7 @@ static void NormalizeToonArrayCounts(Vector<String>& lines, int start, int base_
 			continue;
 		}
 
-		int indent = CountLeadingWhitespace(line);
+		int indent = CountLeadingWhitespaceMainWindow(line);
 		if (indent < base_indent)
 			return;
 		if (indent > base_indent) {
@@ -114,14 +114,14 @@ static void NormalizeToonArrayCounts(Vector<String>& lines, int start, int base_
 		}
 
 		String prefix, suffix;
-		if (ParseArrayHeaderLine(line, prefix, suffix)) {
+		if (ParseArrayHeaderLineMainWindow(line, prefix, suffix)) {
 			int child_indent = base_indent + 2;
 			int next = i + 1;
 			while (next < lines.GetCount() && TrimBoth(lines[next]).IsEmpty())
 				next++;
 
 			int child_end = next;
-			if (next < lines.GetCount() && CountLeadingWhitespace(lines[next]) > base_indent) {
+			if (next < lines.GetCount() && CountLeadingWhitespaceMainWindow(lines[next]) > base_indent) {
 				child_end = next;
 				while (child_end < lines.GetCount()) {
 					String child = lines[child_end];
@@ -129,12 +129,12 @@ static void NormalizeToonArrayCounts(Vector<String>& lines, int start, int base_
 						child_end++;
 						continue;
 					}
-					int child_indent = CountLeadingWhitespace(child);
+					int child_indent = CountLeadingWhitespaceMainWindow(child);
 					if (child_indent <= base_indent)
 						break;
 					child_end++;
 				}
-				NormalizeToonArrayCounts(lines, next, child_indent);
+				NormalizeToonArrayCountsMainWindow(lines, next, child_indent);
 			}
 
 			int item_count = 0;
@@ -142,7 +142,7 @@ static void NormalizeToonArrayCounts(Vector<String>& lines, int start, int base_
 				String child = lines[j];
 				if (TrimBoth(child).IsEmpty())
 					continue;
-				if (CountLeadingWhitespace(child) == child_indent)
+				if (CountLeadingWhitespaceMainWindow(child) == child_indent)
 					item_count++;
 			}
 
@@ -154,8 +154,8 @@ static void NormalizeToonArrayCounts(Vector<String>& lines, int start, int base_
 		int next = i + 1;
 		while (next < lines.GetCount() && TrimBoth(lines[next]).IsEmpty())
 			next++;
-		if (next < lines.GetCount() && CountLeadingWhitespace(lines[next]) > base_indent) {
-			NormalizeToonArrayCounts(lines, next, base_indent + 2);
+		if (next < lines.GetCount() && CountLeadingWhitespaceMainWindow(lines[next]) > base_indent) {
+			NormalizeToonArrayCountsMainWindow(lines, next, base_indent + 2);
 			i = next;
 			continue;
 		}
@@ -164,10 +164,10 @@ static void NormalizeToonArrayCounts(Vector<String>& lines, int start, int base_
 	}
 }
 
-static String NormalizeToonArrayCounts(const String& text)
+static String NormalizeToonArrayCountsMainWindow(const String& text)
 {
 	Vector<String> lines = Split(TrimBoth(text), '\n');
-	NormalizeToonArrayCounts(lines, 0, 0);
+	NormalizeToonArrayCountsMainWindow(lines, 0, 0);
 	String out;
 	for (const String& line : lines)
 		out << line << '\n';
@@ -1101,7 +1101,7 @@ void MainWindow::PasteResultFromClipboardWith(String task_name)
 		}
 	}
 
-	toon_text = NormalizeToonArrayCounts(toon_text);
+		toon_text = NormalizeToonArrayCountsMainWindow(toon_text);
 
 	SongModel new_song;
 	bool loaded = false;
@@ -1430,7 +1430,7 @@ void MainWindow::PasteTotalConversionResult()
 		}
 	}
 
-	toon_text = NormalizeToonArrayCounts(toon_text);
+	toon_text = NormalizeToonArrayCountsMainWindow(toon_text);
 
 	TotalConversionCompareDialog cmp(song_, rules_);
 	if (cmp.LoadAlternatives(toon_text)) {

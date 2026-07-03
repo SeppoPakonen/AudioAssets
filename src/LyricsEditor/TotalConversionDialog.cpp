@@ -1,6 +1,6 @@
 ﻿#include "TotalConversionDialog.h"
 
-static int CountLeadingWhitespace(const String& s)
+static int CountLeadingWhitespaceTotalConversion(const String& s)
 {
 	int i = 0;
 	while (i < s.GetLength()) {
@@ -24,7 +24,7 @@ static String DeindentToonBlock(const String& text)
 			cur = cur.Left(cur.GetCount() - 1);
 		if (TrimBoth(cur).IsEmpty())
 			continue;
-		int indent = CountLeadingWhitespace(cur);
+		int indent = CountLeadingWhitespaceTotalConversion(cur);
 		if (indent < min_indent)
 			min_indent = indent;
 	}
@@ -61,7 +61,7 @@ static String EscapeToonQuoted(const String& s)
 
 static bool ParseTabularScalarHeader(const String& line, String& head, String& count, String& field, int& header_indent)
 {
-	header_indent = CountLeadingWhitespace(line);
+	header_indent = CountLeadingWhitespaceTotalConversion(line);
 	String trimmed = line.Mid(header_indent);
 	if (trimmed.IsEmpty() || trimmed.GetCount() < 3 || trimmed.Right(1) != ":")
 		return false;
@@ -117,7 +117,7 @@ static String NormalizeTotalConversionToon(const String& toon_text)
 				child = child.Left(child.GetCount() - 1);
 			if (child.IsEmpty())
 				continue;
-			if (CountLeadingWhitespace(child) <= header_indent)
+			if (CountLeadingWhitespaceTotalConversion(child) <= header_indent)
 				break;
 			actual_count++;
 		}
@@ -127,7 +127,7 @@ static String NormalizeTotalConversionToon(const String& toon_text)
 			String child = raw_lines[j];
 			if (child.EndsWith("\r"))
 				child = child.Left(child.GetCount() - 1);
-			if (!child.IsEmpty() && CountLeadingWhitespace(child) <= header_indent)
+			if (!child.IsEmpty() && CountLeadingWhitespaceTotalConversion(child) <= header_indent)
 				break;
 			normalized << child << '\n';
 		}
