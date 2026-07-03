@@ -86,6 +86,9 @@ Entries
 - 027 — Adding Recent Project Files and Folder Memory
   - Chapter: `027 - Adding Recent Project Files and Folder Memory.md`
   - Compact: `Adding Recent Project Files and Folder Memory.md`
+- 028 — Requiring New Song Titles in Total Conversion
+  - Chapter: `028 - Requiring New Song Titles in Total Conversion.md`
+  - Compact: `Requiring New Song Titles in Total Conversion.md`
 
 Conventions
 - Chapters: `Book/%03d - <Title>.md`

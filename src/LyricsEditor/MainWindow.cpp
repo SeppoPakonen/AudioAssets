@@ -1370,13 +1370,15 @@ void MainWindow::CopyTotalConversionTask()
 		task << "1. Rewrite the lyrics to satisfy the conversion goal and songwriting rules.\n";
 		task << "2. Keep the exact same structure (same sections/parts and same line count).\n";
 		task << "3. Frozen lines ('\"frozen\": true') MUST NOT be modified under any circumstances.\n";
-		task << "4. Provide between 1 to 5 different complete alternatives depending on instructions complexity. You decide the amount.\n";
-		task << "5. Return ONLY a single TOON block conforming to the schema below. Do not output anything except the TOON inside a fenced code block.\n\n";
+		task << "4. Rename the song as part of the conversion. Every alternative MUST include a new song title that is clearly different from the original title.\n";
+		task << "5. Provide between 1 to 5 different complete alternatives depending on instructions complexity. You decide the amount.\n";
+		task << "6. Return ONLY a single TOON block conforming to the schema below. Do not output anything except the TOON inside a fenced code block.\n\n";
 
 		task << "## Target TOON Schema\n";
 		task << "```toon\n";
-		task << "alternatives[2]:\n";
-		task << "  - name: Alternative 1: <Short description>\n";
+		task << "alternatives[1]:\n";
+		task << "  - title: New Song Title\n";
+		task << "    name: Alternative 1: <Short description>\n";
 		task << "    lines[1]:\n";
 		task << "      - text: Rewritten line text\n";
 		task << "```\n\n";
@@ -1405,7 +1407,7 @@ void MainWindow::PasteTotalConversionResult()
 	int start = clip.Find("```toon");
 	if (start >= 0) {
 		start += 7;
-		int end = clip.Find("```", start);
+		int end = clip.ReverseFind("```");
 		if (end >= 0) {
 			toon_text = clip.Mid(start, end - start);
 		}
@@ -1413,7 +1415,7 @@ void MainWindow::PasteTotalConversionResult()
 		start = clip.Find("```json");
 		if (start >= 0) {
 			start += 7;
-			int end = clip.Find("```", start);
+			int end = clip.ReverseFind("```");
 			if (end >= 0) {
 				toon_text = clip.Mid(start, end - start);
 			}

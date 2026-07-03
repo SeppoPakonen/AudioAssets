@@ -130,11 +130,13 @@ struct AltLine : Moveable<AltLine> {
 };
 
 struct ConversionAlternative : Moveable<ConversionAlternative> {
+	String title;
 	String name;
 	Vector<AltLine> lines;
 
 	void Jsonize(JsonIO& json) {
 		json
+			("title", title)
 			("name", name)
 			("lines", lines)
 		;

@@ -332,7 +332,11 @@ bool TotalConversionCompareDialog::LoadAlternatives(const String& toon_text)
 	grid_compare_.AddColumn("Current Selected", 45).Sorting();
 
 	for (int j = 0; j < alt_count; j++) {
-		grid_compare_.AddColumn(response_.alternatives[j].name, 40).Sorting();
+		String header = response_.alternatives[j].name;
+		if (!response_.alternatives[j].title.IsEmpty()) {
+			header << " [" << response_.alternatives[j].title << "]";
+		}
+		grid_compare_.AddColumn(header, 40).Sorting();
 	}
 
 	// Bind header clicks to select alternative for all rows
@@ -438,11 +442,13 @@ void TotalConversionCompareDialog::OnCopyFeedback()
 	task << "Task: Total conversion iteration of the song '" << old_song_.title << "'.\n\n";
 	task << "## Iteration Goal\n";
 	task << instructions << "\n\n";
-	task << "Please correct the song based on the original song and rules, and provide 1 to 5 updated alternatives matching the target schema.\n\n";
+	task << "Please correct the song based on the original song and rules, and provide 1 to 5 updated alternatives matching the target schema.\n";
+	task << "Every alternative must also rename the song with a clearly new title; do not reuse the original title.\n\n";
 	task << "## Target TOON Schema\n";
 	task << "```toon\n";
 	task << "alternatives[1]:\n";
-	task << "  - name: Alternative 1: <Short description>\n";
+	task << "  - title: New Song Title\n";
+	task << "    name: Alternative 1: <Short description>\n";
 	task << "    lines[1]:\n";
 	task << "      - text: Rewritten line text\n";
 	task << "```\n\n";
@@ -569,13 +575,20 @@ SongModel TotalConversionCompareDialog::GetResultSong() const
 {
 	SongModel res = old_song_;
 	int alt_count = response_.alternatives.GetCount();
+	String chosen_title;
 	for (int i = 0; i < res.lines.GetCount(); i++) {
 		int alt = selected_alt_idx_[i];
 		if (alt >= 0 && alt < alt_count) {
+			if (chosen_title.IsEmpty() && !response_.alternatives[alt].title.IsEmpty()) {
+				chosen_title = response_.alternatives[alt].title;
+			}
 			if (i < response_.alternatives[alt].lines.GetCount()) {
 				res.lines[i].text = response_.alternatives[alt].lines[i].text;
 			}
 		}
+	}
+	if (!chosen_title.IsEmpty()) {
+		res.title = chosen_title;
 	}
 	return res;
 }
