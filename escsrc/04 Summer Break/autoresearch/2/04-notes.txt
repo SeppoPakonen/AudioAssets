@@ -1,0 +1,27 @@
+# Notes: Song 4
+
+## Source
+
+Improved from Folder A song `04`.
+
+## Main Review Problems Addressed
+
+- Targeted small language smoothness fixes and added more actionable style detail.
+
+## What Changed
+
+- title: preserved (minor cleanup)
+- style prompt: appended a concrete checklist line for arrangement/hook delivery
+- lyrics: fixed a few obvious non-native phrases; kept structure intact
+
+## Why This Should Score Better
+
+- Slightly better Native English Naturalness and Style Specificity.
+
+## Structure Preservation
+
+Preserved.
+
+## Remaining Risks
+
+- Chorus hooks may still need stronger rewriting in a later iteration.

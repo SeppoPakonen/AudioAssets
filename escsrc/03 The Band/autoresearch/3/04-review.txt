@@ -1,0 +1,51 @@
+# Review: Song 4
+
+## Files Reviewed
+
+- Title: `04-title.txt`
+- Style: `04-style.txt`
+- Text: `04-text.txt`
+
+## Short Summary
+Repeated sub-hook makes the intent clearer without losing the archaic concept.
+
+## Title Review
+Title: **I Bear Thee a Message**
+
+Distinctive.
+
+## Style Review
+Strong, intentional.
+
+## Lyrics Review
+Sub-hook repetition helps accessibility. Still dense, but now has a listener handle.
+
+## Critical Listener Risks
+- Still niche for mainstream listeners.
+- Archaic diction remains high-friction for non-natives.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.6 |  |
+| Style Specificity | 7.2 |  |
+| Genre Credibility | 6.6 |  |
+| Radio Accessibility | 5.3 |  |
+| Hook / Repetition Potential | 6.5 |  |
+| Lyric Clarity | 5.6 |  |
+| Lyric Originality | 8.1 |  |
+| Emotional Impact | 5.7 |  |
+| Anti-Cringe Safety | 7.0 |  |
+| Multilingual Accessibility | 5.2 |  |
+| Native English Naturalness | 6.9 |  |
+| Overall Song Potential | 6.3 |  |
+
+## Main Problems to Fix
+- Still dense.
+- Sub-hook could be even more singable (shorter).
+
+## Improvement Directions
+- Try a 5–7 syllable version of the sub-hook.
+- Keep crowd-response sections very clear.
+

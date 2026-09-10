@@ -1,0 +1,321 @@
+{
+  "folder": "1",
+  "reviewed_song_count": 13,
+  "songs": {
+    "1": {
+      "title": "Bass Line Calls",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 8.3,
+        "genre_credibility": 7.3,
+        "radio_accessibility": 7.5,
+        "hook_repetition_potential": 8.4,
+        "lyric_clarity": 7.4,
+        "lyric_originality": 6.0,
+        "emotional_impact": 7.0,
+        "anti_cringe_safety": 6.5,
+        "multilingual_accessibility": 7.6,
+        "native_english_naturalness": 7.0,
+        "overall_song_potential": 7.4
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Native English: a few stock phrases; needs one fresher line to avoid 'template club song' feel",
+        "Anti-cringe: 'beg for more' can read thirsty if vocal sells it too literally",
+        "Authenticity: sacred imagery must feel intentional, not cosplay"
+      ]
+    },
+    "2": {
+      "title": "Heaven Has a Back Door",
+      "scores": {
+        "title_strength": 8.7,
+        "style_specificity": 8.1,
+        "genre_credibility": 7.6,
+        "radio_accessibility": 7.2,
+        "hook_repetition_potential": 8.6,
+        "lyric_clarity": 6.6,
+        "lyric_originality": 7.7,
+        "emotional_impact": 7.4,
+        "anti_cringe_safety": 6.3,
+        "multilingual_accessibility": 6.6,
+        "native_english_naturalness": 7.2,
+        "overall_song_potential": 8.1
+      },
+      "overall_score": 7.8,
+      "main_risks": [
+        "Multilingual clarity: some lines are metaphor-stacked and fast to process",
+        "Anti-cringe: 'unholy knees' can land as try-hard if performance is too serious",
+        "Genre purist: sacred aesthetics need tasteful restraint to avoid cosplay"
+      ]
+    },
+    "3": {
+      "title": "Velvet Trouble",
+      "scores": {
+        "title_strength": 7.4,
+        "style_specificity": 8.0,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.6,
+        "hook_repetition_potential": 8.2,
+        "lyric_clarity": 7.8,
+        "lyric_originality": 4.7,
+        "emotional_impact": 6.0,
+        "anti_cringe_safety": 6.3,
+        "multilingual_accessibility": 7.8,
+        "native_english_naturalness": 7.3,
+        "overall_song_potential": 6.7
+      },
+      "overall_score": 6.3,
+      "main_risks": [
+        "Listener 15-25: may perceive it as 'stock club lyric' without a twist",
+        "Native English: fine, but very template-y",
+        "Over-clean production risk if the track doesn't add texture"
+      ]
+    },
+    "4": {
+      "title": "No goodbye",
+      "scores": {
+        "title_strength": 5.8,
+        "style_specificity": 8.4,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 6.3,
+        "hook_repetition_potential": 6.1,
+        "lyric_clarity": 6.2,
+        "lyric_originality": 6.7,
+        "emotional_impact": 6.1,
+        "anti_cringe_safety": 6.4,
+        "multilingual_accessibility": 6.8,
+        "native_english_naturalness": 6.3,
+        "overall_song_potential": 6.7
+      },
+      "overall_score": 6.4,
+      "main_risks": [
+        "Radio: chorus payoff is weak for how much energy the verse builds",
+        "Native English: a few fragments feel placeholder",
+        "Anti-cringe: 'rules run dry' risks sounding like copywriting"
+      ]
+    },
+    "5": {
+      "title": "Summer Sinners Smile",
+      "scores": {
+        "title_strength": 6.8,
+        "style_specificity": 7.9,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 7.7,
+        "hook_repetition_potential": 7.8,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 5.8,
+        "emotional_impact": 6.4,
+        "anti_cringe_safety": 5.7,
+        "multilingual_accessibility": 7.8,
+        "native_english_naturalness": 7.1,
+        "overall_song_potential": 7.1
+      },
+      "overall_score": 6.9,
+      "main_risks": [
+        "Anti-cringe: moral framing can read dated",
+        "Radio: title phrase is not a clear chorus hook",
+        "Youth: could be perceived as generic summer-party language"
+      ]
+    },
+    "6": {
+      "title": "Tonight We Run Free",
+      "scores": {
+        "title_strength": 4.8,
+        "style_specificity": 8.6,
+        "genre_credibility": 6.2,
+        "radio_accessibility": 6.5,
+        "hook_repetition_potential": 6.6,
+        "lyric_clarity": 7.5,
+        "lyric_originality": 2.8,
+        "emotional_impact": 4.0,
+        "anti_cringe_safety": 3.7,
+        "multilingual_accessibility": 8.0,
+        "native_english_naturalness": 6.6,
+        "overall_song_potential": 4.9
+      },
+      "overall_score": 4.2,
+      "main_risks": [
+        "Fake authenticity / generic party energy",
+        "Native English: technically fine but reads like marketing copy",
+        "Youth anti-cringe: 'unity' phrasing can feel corny without a twist"
+      ]
+    },
+    "7": {
+      "title": "We don’t sleep tonight",
+      "scores": {
+        "title_strength": 5.6,
+        "style_specificity": 8.1,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.4,
+        "hook_repetition_potential": 8.0,
+        "lyric_clarity": 7.2,
+        "lyric_originality": 5.4,
+        "emotional_impact": 6.2,
+        "anti_cringe_safety": 6.0,
+        "multilingual_accessibility": 7.7,
+        "native_english_naturalness": 6.8,
+        "overall_song_potential": 6.9
+      },
+      "overall_score": 6.6,
+      "main_risks": [
+        "Title is weaker than chorus hook for discovery",
+        "Some phrases feel generic; needs one distinctive image",
+        "'Saints' line could feel random without context"
+      ]
+    },
+    "8": {
+      "title": "Club Permission",
+      "scores": {
+        "title_strength": 6.0,
+        "style_specificity": 8.2,
+        "genre_credibility": 6.8,
+        "radio_accessibility": 6.7,
+        "hook_repetition_potential": 7.0,
+        "lyric_clarity": 6.9,
+        "lyric_originality": 5.0,
+        "emotional_impact": 5.8,
+        "anti_cringe_safety": 5.3,
+        "multilingual_accessibility": 7.3,
+        "native_english_naturalness": 5.6,
+        "overall_song_potential": 6.2
+      },
+      "overall_score": 5.8,
+      "main_risks": [
+        "Native English: idiom issues ('show me admission', 'start the ignition')",
+        "Anti-cringe: hook can feel cheesy/forced",
+        "Authenticity: risks sounding 'written for a brief'"
+      ]
+    },
+    "9": {
+      "title": "Sugar Under Streetlights",
+      "scores": {
+        "title_strength": 8.0,
+        "style_specificity": 7.6,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.9,
+        "hook_repetition_potential": 7.7,
+        "lyric_clarity": 8.2,
+        "lyric_originality": 5.6,
+        "emotional_impact": 6.2,
+        "anti_cringe_safety": 5.4,
+        "multilingual_accessibility": 8.5,
+        "native_english_naturalness": 7.2,
+        "overall_song_potential": 7.3
+      },
+      "overall_score": 6.9,
+      "main_risks": [
+        "Anti-cringe: 'good/bad girl' trope can read dated",
+        "Repetition sometimes feels like filler rather than hook",
+        "Needs one fresher image for native English listeners"
+      ]
+    },
+    "10": {
+      "title": "Saints Don’t Stay Here",
+      "scores": {
+        "title_strength": 8.1,
+        "style_specificity": 8.2,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 4.8,
+        "hook_repetition_potential": 4.5,
+        "lyric_clarity": 7.3,
+        "lyric_originality": 6.6,
+        "emotional_impact": 6.3,
+        "anti_cringe_safety": 6.7,
+        "multilingual_accessibility": 7.2,
+        "native_english_naturalness": 7.2,
+        "overall_song_potential": 6.0
+      },
+      "overall_score": 5.6,
+      "main_risks": [
+        "Radio: instrumental chorus = low memorability",
+        "Style/lyric mismatch: title suggests saints framing, lyric doesn't deliver it",
+        "Needs a vocal chorus hook to be review-competitive"
+      ]
+    },
+    "11": {
+      "title": "Café After Curfew",
+      "scores": {
+        "title_strength": 7.8,
+        "style_specificity": 7.5,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 7.2,
+        "hook_repetition_potential": 7.0,
+        "lyric_clarity": 8.1,
+        "lyric_originality": 6.4,
+        "emotional_impact": 7.0,
+        "anti_cringe_safety": 8.2,
+        "multilingual_accessibility": 7.9,
+        "native_english_naturalness": 7.8,
+        "overall_song_potential": 7.4
+      },
+      "overall_score": 7.1,
+      "main_risks": [
+        "Radio: may feel unfinished without a bridge or final twist",
+        "Title not used as a lyric hook",
+        "Needs one standout image line"
+      ]
+    },
+    "12": {
+      "title": "Say It Tonight",
+      "scores": {
+        "title_strength": 7.5,
+        "style_specificity": 8.4,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 8.2,
+        "hook_repetition_potential": 8.6,
+        "lyric_clarity": 7.9,
+        "lyric_originality": 4.8,
+        "emotional_impact": 6.0,
+        "anti_cringe_safety": 5.5,
+        "multilingual_accessibility": 8.3,
+        "native_english_naturalness": 6.9,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 6.6,
+      "main_risks": [
+        "Anti-cringe: 'bad girl, good girl' feels dated",
+        "Generic party energy: lots of verbs, little story",
+        "Hook risks feeling like a prompt list"
+      ]
+    },
+    "13": {
+      "title": "What's up",
+      "scores": {
+        "title_strength": 2.8,
+        "style_specificity": 1.5,
+        "genre_credibility": 3.2,
+        "radio_accessibility": 3.5,
+        "hook_repetition_potential": 3.8,
+        "lyric_clarity": 4.1,
+        "lyric_originality": 5.2,
+        "emotional_impact": 4.6,
+        "anti_cringe_safety": 3.6,
+        "multilingual_accessibility": 4.2,
+        "native_english_naturalness": 2.9,
+        "overall_song_potential": 3.8
+      },
+      "overall_score": 3.6,
+      "main_risks": [
+        "Native English: forced phrasing and slang feels unnatural",
+        "Radio: chorus hook is unclear and contains a jarring 'work at home' phrase",
+        "Anti-cringe: the hyphenation and 'nah' read forced"
+      ]
+    }
+  },
+  "category_averages": {
+    "title_strength": 6.685,
+    "style_specificity": 7.6,
+    "genre_credibility": 6.654,
+    "radio_accessibility": 6.808,
+    "hook_repetition_potential": 7.1,
+    "lyric_clarity": 7.138,
+    "lyric_originality": 5.592,
+    "emotional_impact": 6.077,
+    "anti_cringe_safety": 5.815,
+    "multilingual_accessibility": 7.362,
+    "native_english_naturalness": 6.608,
+    "overall_song_potential": 6.592
+  },
+  "folder_overall_score": 6.231,
+  "folder_summary": "Folder 1 has several usable hook-first club tracks (notably songs 1, 2, 9, 11) but also multiple generic or linguistically weak entries (especially 6 and 13). The fastest gains are: reduce cliché density, fix idiomatic English in hooks, align titles with hooks, and ensure every song has a vocal chorus hook."
+}

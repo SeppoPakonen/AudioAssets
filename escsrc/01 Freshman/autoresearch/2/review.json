@@ -1,0 +1,308 @@
+{
+  "folder": "2",
+  "reviewed_song_count": 13,
+  "songs": {
+    "1": {
+      "title": "Bass Line Calls",
+      "scores": {
+        "title_strength": 7.8,
+        "style_specificity": 8.6,
+        "genre_credibility": 7.5,
+        "radio_accessibility": 7.7,
+        "hook_repetition_potential": 8.5,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 6.8,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 6.7,
+        "multilingual_accessibility": 7.7,
+        "native_english_naturalness": 7.5,
+        "overall_song_potential": 7.7
+      },
+      "overall_score": 7.6,
+      "main_risks": [
+        "Anti-cringe: 'beg for more' still needs tasteful delivery",
+        "Authenticity: chapel vibe should stay subtle; avoid over-the-top gospel theatrics",
+        "Radio: keep intro short so chorus arrives quickly"
+      ]
+    },
+    "2": {
+      "title": "Heaven Has a Back Door",
+      "scores": {
+        "title_strength": 8.7,
+        "style_specificity": 8.4,
+        "genre_credibility": 7.7,
+        "radio_accessibility": 7.7,
+        "hook_repetition_potential": 8.7,
+        "lyric_clarity": 7.4,
+        "lyric_originality": 7.8,
+        "emotional_impact": 7.6,
+        "anti_cringe_safety": 6.6,
+        "multilingual_accessibility": 7.1,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 8.2
+      },
+      "overall_score": 8.0,
+      "main_risks": [
+        "Anti-cringe: sacred language still needs controlled delivery",
+        "Multilingual: a few lines are still metaphor-rich, but much improved"
+      ]
+    },
+    "3": {
+      "title": "Velvet Trouble",
+      "scores": {
+        "title_strength": 7.4,
+        "style_specificity": 8.2,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 7.7,
+        "hook_repetition_potential": 8.1,
+        "lyric_clarity": 7.8,
+        "lyric_originality": 6.1,
+        "emotional_impact": 6.5,
+        "anti_cringe_safety": 6.6,
+        "multilingual_accessibility": 7.8,
+        "native_english_naturalness": 7.5,
+        "overall_song_potential": 7.1
+      },
+      "overall_score": 7.0,
+      "main_risks": [
+        "Originality is better but still needs production identity to stand out",
+        "Anti-cringe: keep 'velvet' vibe stylish; avoid over-earnest delivery"
+      ]
+    },
+    "4": {
+      "title": "Neon Fever",
+      "scores": {
+        "title_strength": 7.9,
+        "style_specificity": 8.4,
+        "genre_credibility": 7.3,
+        "radio_accessibility": 7.5,
+        "hook_repetition_potential": 7.6,
+        "lyric_clarity": 7.3,
+        "lyric_originality": 6.8,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 6.7,
+        "multilingual_accessibility": 7.4,
+        "native_english_naturalness": 7.0,
+        "overall_song_potential": 7.5
+      },
+      "overall_score": 7.3,
+      "main_risks": [
+        "Anti-cringe: keep phrasing cool; avoid sounding like a tagline",
+        "Multilingual: still fine; mostly short lines"
+      ]
+    },
+    "5": {
+      "title": "Summer Comes (Neon Heat)",
+      "scores": {
+        "title_strength": 7.2,
+        "style_specificity": 8.0,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.9,
+        "hook_repetition_potential": 8.0,
+        "lyric_clarity": 7.8,
+        "lyric_originality": 6.2,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 7.2,
+        "multilingual_accessibility": 8.0,
+        "native_english_naturalness": 7.4,
+        "overall_song_potential": 7.6
+      },
+      "overall_score": 7.4,
+      "main_risks": [
+        "Radio: ensure chorus melody differentiates from generic summer-pop",
+        "Genre purist: keep trip-hop shadow in production so it isn't pure sunshine"
+      ]
+    },
+    "6": {
+      "title": "Glow Under Pressure",
+      "scores": {
+        "title_strength": 7.9,
+        "style_specificity": 8.3,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.4,
+        "hook_repetition_potential": 7.7,
+        "lyric_clarity": 7.7,
+        "lyric_originality": 6.8,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 7.1,
+        "multilingual_accessibility": 7.8,
+        "native_english_naturalness": 7.4,
+        "overall_song_potential": 7.4
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Could drift into 'serious motivational' if production is too clean",
+        "Needs a strong melodic lift to feel like a club anthem, not just a statement"
+      ]
+    },
+    "7": {
+      "title": "Saints Don’t Dance",
+      "scores": {
+        "title_strength": 7.4,
+        "style_specificity": 7.8,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 7.6,
+        "hook_repetition_potential": 8.2,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 5.9,
+        "emotional_impact": 6.6,
+        "anti_cringe_safety": 6.6,
+        "multilingual_accessibility": 7.9,
+        "native_english_naturalness": 7.1,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 7.0,
+      "main_risks": [
+        "Needs production identity to avoid sounding like a generic chant track",
+        "Watch for 'saints' concept drifting into cosplay if over-emphasized"
+      ]
+    },
+    "8": {
+      "title": "Give Me The Green Light",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 7.7,
+        "genre_credibility": 6.9,
+        "radio_accessibility": 7.4,
+        "hook_repetition_potential": 8.0,
+        "lyric_clarity": 7.8,
+        "lyric_originality": 6.0,
+        "emotional_impact": 6.6,
+        "anti_cringe_safety": 7.2,
+        "multilingual_accessibility": 8.0,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 7.1
+      },
+      "overall_score": 6.9,
+      "main_risks": [
+        "Originality: 'green light' is a known hook; needs a unique twist",
+        "Radio: ensure chorus melody is distinctive"
+      ]
+    },
+    "9": {
+      "title": "Sugar Under Streetlights",
+      "scores": {
+        "title_strength": 8.1,
+        "style_specificity": 7.7,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 8.0,
+        "hook_repetition_potential": 7.9,
+        "lyric_clarity": 8.2,
+        "lyric_originality": 6.2,
+        "emotional_impact": 6.7,
+        "anti_cringe_safety": 7.1,
+        "multilingual_accessibility": 8.6,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 7.7
+      },
+      "overall_score": 7.4,
+      "main_risks": [
+        "Still repetition-heavy; needs melodic variation",
+        "Could use one more striking lyric image"
+      ]
+    },
+    "10": {
+      "title": "Saints Don’t Stay Here",
+      "scores": {
+        "title_strength": 8.1,
+        "style_specificity": 8.2,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.2,
+        "hook_repetition_potential": 7.5,
+        "lyric_clarity": 7.7,
+        "lyric_originality": 6.7,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 6.9,
+        "multilingual_accessibility": 7.6,
+        "native_english_naturalness": 7.4,
+        "overall_song_potential": 7.4
+      },
+      "overall_score": 7.1,
+      "main_risks": [
+        "Chorus is chanty; needs melodic identity",
+        "Avoid overusing saints imagery beyond the hook line"
+      ]
+    },
+    "11": {
+      "title": "Café After Curfew",
+      "scores": {
+        "title_strength": 7.9,
+        "style_specificity": 7.7,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.4,
+        "hook_repetition_potential": 7.2,
+        "lyric_clarity": 8.3,
+        "lyric_originality": 6.6,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 8.3,
+        "multilingual_accessibility": 8.1,
+        "native_english_naturalness": 7.9,
+        "overall_song_potential": 7.7
+      },
+      "overall_score": 7.5,
+      "main_risks": [
+        "Still depends on production intimacy; could feel small on big radio if not arranged well"
+      ]
+    },
+    "12": {
+      "title": "Say It Tonight",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 8.4,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 8.2,
+        "hook_repetition_potential": 8.4,
+        "lyric_clarity": 8.0,
+        "lyric_originality": 5.8,
+        "emotional_impact": 6.6,
+        "anti_cringe_safety": 6.8,
+        "multilingual_accessibility": 8.4,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 7.5
+      },
+      "overall_score": 7.1,
+      "main_risks": [
+        "Could still feel generic if production doesn't add identity",
+        "Keep chorus from sounding like a command list via melody/vocal attitude"
+      ]
+    },
+    "13": {
+      "title": "Stand Alone (Don’t Fold)",
+      "scores": {
+        "title_strength": 6.0,
+        "style_specificity": 7.1,
+        "genre_credibility": 6.6,
+        "radio_accessibility": 6.8,
+        "hook_repetition_potential": 7.0,
+        "lyric_clarity": 7.3,
+        "lyric_originality": 5.9,
+        "emotional_impact": 6.3,
+        "anti_cringe_safety": 6.7,
+        "multilingual_accessibility": 7.4,
+        "native_english_naturalness": 7.1,
+        "overall_song_potential": 6.8
+      },
+      "overall_score": 6.6,
+      "main_risks": [
+        "Risk of generic 'confidence advice' tone if production is too clean",
+        "Needs one memorable image or local detail"
+      ]
+    }
+  },
+  "category_averages": {
+    "title_strength": 7.615,
+    "style_specificity": 8.038,
+    "genre_credibility": 7.154,
+    "radio_accessibility": 7.577,
+    "hook_repetition_potential": 7.908,
+    "lyric_clarity": 7.731,
+    "lyric_originality": 6.431,
+    "emotional_impact": 6.838,
+    "anti_cringe_safety": 6.962,
+    "multilingual_accessibility": 7.831,
+    "native_english_naturalness": 7.438,
+    "overall_song_potential": 7.454
+  },
+  "folder_overall_score": 7.238,
+  "folder_summary": "Folder 2 shows clear improvement over Folder 1: fewer clichés, more concrete imagery, better title-to-hook alignment, and fixed major radio issues (notably adding a vocal chorus to song 10 and rebuilding song 6). Remaining work is mostly originality polish: add 1-2 signature images per song and keep hooks idiomatic and socially credible."
+}

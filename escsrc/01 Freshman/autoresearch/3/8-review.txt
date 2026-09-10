@@ -1,0 +1,50 @@
+# Review: Song 8
+## Files Reviewed
+
+- Title: `8-title.txt`
+- Style: `8-style.txt`
+- Text: `8-text.txt`
+
+## Short Summary
+Still consent-forward and clear; added a small twist tag and a local detail to reduce “generic green light song” risk.
+
+## Title Review
+
+Title: **Give Me The Green Light**
+
+## Style Review
+
+Style is usable and constraint-based; it reads like an actionable brief rather than a generic prompt.
+
+## Lyrics Review
+
+Lyrics generally preserve a radio-friendly structure with clear chorus repetition; iteration improvements mainly target specificity and anti-cringe safety.
+
+## Critical Listener Risks
+- Title/hook is common; uniqueness must come from topline + one signature moment
+- Keep chorus from feeling like instructions via attitude/melody
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.0 |  |
+| Style Specificity | 7.7 |  |
+| Genre Credibility | 6.9 |  |
+| Radio Accessibility | 7.4 |  |
+| Hook Repetition Potential | 8.0 |  |
+| Lyric Clarity | 7.8 |  |
+| Lyric Originality | 6.3 |  |
+| Emotional Impact | 6.6 |  |
+| Anti Cringe Safety | 7.2 |  |
+| Multilingual Accessibility | 8.0 |  |
+| Native English Naturalness | 7.6 |  |
+| Overall Song Potential | 7.2 |  |
+
+## Main Problems to Fix
+
+- Most remaining risk is 'replaceability': needs a signature melodic/production moment to feel unique.
+
+## Improvement Directions
+
+- If iterating again, add 1 more unique object/place image and consider trimming any weakest bridge/verse line.

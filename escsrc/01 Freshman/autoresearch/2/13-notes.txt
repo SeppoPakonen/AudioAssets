@@ -1,0 +1,24 @@
+# Notes: Song 13
+
+## Source
+Improved from Folder A song `13`.
+
+## Main Review Problems Addressed
+- Title was too generic; style prompt was too vague.
+- Chorus had a jarring unrelated line ('work at home').
+- Forced hyphenation and non-idiomatic phrasing reduced singability.
+
+## What Changed
+- Title: expanded into a clearer, more discoverable hook phrase.
+- Style: made the brief concrete (tempo, groove, concept rules) and removed vagueness.
+- Lyrics: rewrote chorus around a clear thesis (stand alone without folding), removed office-life references, removed forced hyphenation, and reduced preachiness.
+
+## Why This Should Score Better
+- Better Radio Accessibility, Lyric Clarity, and Native English Naturalness.
+- Higher Anti-Cringe Safety due to cleaner, less forced phrasing.
+
+## Structure Preservation
+Kept the original verse/pre/chorus/bridge shape but rebuilt lines for clarity.
+
+## Remaining Risks
+- Supportive theme can still feel generic; needs one distinctive production motif or image to stand out.

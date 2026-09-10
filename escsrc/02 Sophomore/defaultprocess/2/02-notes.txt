@@ -1,0 +1,33 @@
+# Notes: Song 02
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Removed discourse/time-stamped vocabulary (“triggered”, “safe space”, “post online”).
+- Replaced awkward phrasing (“memory toys”) with simpler sensory nostalgia.
+- Tightened intent into a pure “song unlocks memory” arc.
+
+## Rewrite Source
+
+Option 1 from `1/02-rewrite-options.md`.
+
+## What Changed
+
+- Chorus becomes more emotional and idiomatic.
+- Verses focus on scene/feeling instead of commentary.
+
+## Structure Preservation
+
+Kept intro, two verses, pre-chorus, repeated chorus, and a short bridge.
+
+## Why This Should Score Better
+
+Improves Radio Accessibility, Multilingual Accessibility, and reduces polarization risk while preserving hook mechanics.
+
+## Remaining Risks
+
+Could still use one unique “signature” line beyond the chorus to avoid generic festival-pop feel.
+

@@ -1,0 +1,130 @@
+# Task 5: Compare Two Latest Reviewed Folders
+
+## Goal
+
+Compare the two highest-numbered folders after both have been reviewed.
+
+This task does not rewrite songs.
+
+It creates a comparison report in the newer folder:
+
+- `comparison-to-previous.md`
+
+---
+
+## Folder Selection
+
+Find the two highest numeric folders:
+
+- previous folder = second highest
+- newer folder = highest
+
+Both should contain `review.json`.
+
+If either is missing, stop and report the missing file.
+
+---
+
+## Inputs
+
+Read:
+
+- previous folder `review.json`
+- newer folder `review.json`
+- all `<number>-review.txt` files in both folders
+- newer folder `<number>-notes.txt` files, if present
+
+---
+
+## Output
+
+Create in the newer folder:
+
+- `comparison-to-previous.md`
+
+---
+
+## Required Structure
+
+```markdown
+# Deep Comparison to Previous Folder
+
+## Folders Compared
+
+- Previous folder: `<previous>`
+- Newer folder: `<newer>`
+
+## Executive Verdict
+
+State whether the newer folder improved, declined, or changed unevenly.
+
+Do not rely only on averages. Explain the creative result.
+
+## Folder Score Change
+
+| Metric | Previous | Newer | Change |
+|---|---:|---:|---:|
+| Folder Overall Score |  |  |  |
+
+## Category Changes
+
+| Category | Previous | Newer | Change | Interpretation |
+|---|---:|---:|---:|---|
+| Title Strength |  |  |  |  |
+| Style Specificity |  |  |  |  |
+| Genre Credibility |  |  |  |  |
+| Radio Accessibility |  |  |  |  |
+| Hook / Repetition Potential |  |  |  |  |
+| Lyric Clarity |  |  |  |  |
+| Lyric Originality |  |  |  |  |
+| Emotional Impact |  |  |  |  |
+| Anti-Cringe Safety |  |  |  |  |
+| Multilingual Accessibility |  |  |  |  |
+| Native English Naturalness |  |  |  |  |
+| Rhyme / Sonic Wordplay |  |  |  |  |
+| Structure / Singability |  |  |  |  |
+| Overall Song Potential |  |  |  |  |
+
+## Per-Song Comparison
+
+For each song, write a short but meaningful comparison.
+
+Do not only list numbers.
+
+For each song, explain:
+- what improved
+- what got worse
+- whether the identity survived
+- whether the new score is earned
+- whether the song should continue to another iteration
+
+## Improvements That Worked
+
+## Improvements That Failed
+
+## New Problems Introduced
+
+## Songs Worth Iterating Again
+
+## Songs Close to Final
+
+## Recommendation
+
+Recommend one of:
+
+- continue full-folder iteration
+- iterate only specific songs
+- stop and manually edit
+- keep newer folder as current best
+- revert some songs to previous versions
+```
+
+---
+
+## Constraints
+
+- Do not edit song files.
+- Do not edit review files.
+- Do not edit JSON files.
+- Only create `comparison-to-previous.md`.
+- Use English.

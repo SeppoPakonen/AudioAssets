@@ -19,7 +19,7 @@ for chapter in "$BOOK_DIR"/[0-9][0-9][0-9]\ -\ *.md; do
   compact="$BOOK_DIR/$title"
   if [[ -f "$compact" ]]; then
     echo "OK  - $base ↔ $(basename "$compact")"
-    ((ok++))
+    ok=$((ok + 1))
   else
     echo "MISS-Compact for chapter: $base"
     missing_compact+=("$compact")
@@ -32,9 +32,9 @@ for chapter in "$BOOK_DIR"/[0-9][0-9][0-9]\ -\ *.md; do
   chapter_ref_line="  - Chapter: \`$base\`"
   compact_ref_line="  - Compact: \`$title\`"
   if [[ -f "$README" ]]; then
-    grep -Fq "$chapter_line" "$README" || readme_misses+=("Entry line: $chapter_line")
-    grep -Fq "$chapter_ref_line" "$README" || readme_misses+=("Chapter ref: $base")
-    grep -Fq "$compact_ref_line" "$README" || readme_misses+=("Compact ref: $title")
+    grep -Fq -- "$chapter_line" "$README" || readme_misses+=("Entry line: $chapter_line")
+    grep -Fq -- "$chapter_ref_line" "$README" || readme_misses+=("Chapter ref: $base")
+    grep -Fq -- "$compact_ref_line" "$README" || readme_misses+=("Compact ref: $title")
   else
     readme_misses+=("README missing: $README")
   fi

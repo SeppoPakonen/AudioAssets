@@ -1,0 +1,33 @@
+# Notes: Song 14
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Reduced abstract essay phrasing into concrete personal scenes.
+- Polished chorus grammar into a singable repeated device.
+- Aligned style prompt to the lyric’s severity and function.
+
+## Rewrite Source
+
+Option 1 from `1/14-rewrite-options.md`.
+
+## What Changed
+
+- Added specific imagery (letters, waiting room, receipts) to ground institutions.
+- Kept “Only…” chorus as the main hook engine.
+
+## Structure Preservation
+
+Maintained verse → pre → chorus, repeated.
+
+## Why This Should Score Better
+
+Improves Radio/Listener comprehension and emotional immediacy while retaining the distinctive rhetorical hook.
+
+## Remaining Risks
+
+Still heavy for youth radio; best suited for adult alt or album context.
+

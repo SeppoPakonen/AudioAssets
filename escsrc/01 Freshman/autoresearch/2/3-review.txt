@@ -1,0 +1,49 @@
+# Review: Song 3
+
+## Files Reviewed
+
+- Title: `3-title.txt`
+- Style: `3-style.txt`
+- Text: `3-text.txt`
+
+## Short Summary
+Still intentionally simple, but now has a clearer scene anchor (metro/last train) and less filler. Chorus is more quotable.
+
+## Title Review
+
+Title: **Velvet Trouble**
+
+Hooky and on-theme; works as a repeatable chorus title.
+
+## Style Review
+Added useful constraints (reduce filler, include a repeatable motif) which should help production match intent.
+
+## Lyrics Review
+Verses are less generic and contain more specific nightlife details. Chorus gained a slightly more conversational line ('say it quiet, then say it twice') that helps it feel less template.
+
+## Critical Listener Risks
+- Originality is better but still needs production identity to stand out
+- Anti-cringe: keep 'velvet' vibe stylish; avoid over-earnest delivery
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.4 |  |
+| Style Specificity | 8.2 |  |
+| Genre Credibility | 7.1 |  |
+| Radio Accessibility | 7.7 |  |
+| Hook / Repetition Potential | 8.1 |  |
+| Lyric Clarity | 7.8 |  |
+| Lyric Originality | 6.1 |  |
+| Emotional Impact | 6.5 |  |
+| Anti-Cringe Safety | 6.6 |  |
+| Multilingual Accessibility | 7.8 |  |
+| Native English Naturalness | 7.5 |  |
+| Overall Song Potential | 7.1 |  |
+
+## Main Problems to Fix
+- Bridge still modest; may be skippable if production already provides contrast
+
+## Improvement Directions
+- Consider either a stronger bridge image or cut bridge and go straight to final chorus

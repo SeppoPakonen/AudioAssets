@@ -1,0 +1,307 @@
+{
+  "folder": "3",
+  "reviewed_song_count": 13,
+  "songs": {
+    "1": {
+      "title": "Bass Line Calls",
+      "scores": {
+        "title_strength": 7.8,
+        "style_specificity": 8.6,
+        "genre_credibility": 7.5,
+        "radio_accessibility": 7.8,
+        "hook_repetition_potential": 8.5,
+        "lyric_clarity": 7.7,
+        "lyric_originality": 7.0,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 7.0,
+        "multilingual_accessibility": 7.8,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 7.8
+      },
+      "overall_score": 7.692,
+      "main_risks": [
+        "Still needs tasteful vocal attitude so chapel texture doesn't become cosplay",
+        "Production identity (grit) matters for credibility"
+      ]
+    },
+    "2": {
+      "title": "Heaven Has a Back Door",
+      "scores": {
+        "title_strength": 8.7,
+        "style_specificity": 8.4,
+        "genre_credibility": 7.7,
+        "radio_accessibility": 7.7,
+        "hook_repetition_potential": 8.7,
+        "lyric_clarity": 7.4,
+        "lyric_originality": 7.8,
+        "emotional_impact": 7.6,
+        "anti_cringe_safety": 6.6,
+        "multilingual_accessibility": 7.1,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 8.2
+      },
+      "overall_score": 7.792,
+      "main_risks": [
+        "Sacred language can tip into cringe if over-sung",
+        "A few metaphor lines still need clean diction for multilingual clarity"
+      ]
+    },
+    "3": {
+      "title": "Velvet Trouble",
+      "scores": {
+        "title_strength": 7.4,
+        "style_specificity": 8.2,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.7,
+        "hook_repetition_potential": 8.1,
+        "lyric_clarity": 7.8,
+        "lyric_originality": 6.4,
+        "emotional_impact": 6.7,
+        "anti_cringe_safety": 6.7,
+        "multilingual_accessibility": 7.8,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 7.4,
+      "main_risks": [
+        "Still relies on production texture for uniqueness",
+        "Keep 'velvet' delivery stylish, not earnest"
+      ]
+    },
+    "4": {
+      "title": "Neon Fever",
+      "scores": {
+        "title_strength": 7.9,
+        "style_specificity": 8.4,
+        "genre_credibility": 7.3,
+        "radio_accessibility": 7.5,
+        "hook_repetition_potential": 7.6,
+        "lyric_clarity": 7.3,
+        "lyric_originality": 6.8,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 6.7,
+        "multilingual_accessibility": 7.4,
+        "native_english_naturalness": 7.0,
+        "overall_song_potential": 7.5
+      },
+      "overall_score": 7.35,
+      "main_risks": [
+        "Can feel like a tagline without a strong topline melody",
+        "Needs one more unique image if iterating again"
+      ]
+    },
+    "5": {
+      "title": "Summer Comes (Neon Heat)",
+      "scores": {
+        "title_strength": 7.2,
+        "style_specificity": 8.0,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.9,
+        "hook_repetition_potential": 8.0,
+        "lyric_clarity": 7.8,
+        "lyric_originality": 6.2,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 7.2,
+        "multilingual_accessibility": 8.0,
+        "native_english_naturalness": 7.4,
+        "overall_song_potential": 7.6
+      },
+      "overall_score": 7.442,
+      "main_risks": [
+        "If production is too sunny, it becomes generic",
+        "Hook needs melodic identity"
+      ]
+    },
+    "6": {
+      "title": "Glow Under Pressure",
+      "scores": {
+        "title_strength": 7.9,
+        "style_specificity": 8.3,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.4,
+        "hook_repetition_potential": 7.8,
+        "lyric_clarity": 7.7,
+        "lyric_originality": 7.0,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 7.2,
+        "multilingual_accessibility": 7.8,
+        "native_english_naturalness": 7.4,
+        "overall_song_potential": 7.5
+      },
+      "overall_score": 7.533,
+      "main_risks": [
+        "Still needs a melodic lift to feel like a club anthem",
+        "Avoid making it sound like a motivational poster in delivery"
+      ]
+    },
+    "7": {
+      "title": "Saints Don’t Dance",
+      "scores": {
+        "title_strength": 7.4,
+        "style_specificity": 7.8,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 7.6,
+        "hook_repetition_potential": 8.2,
+        "lyric_clarity": 7.7,
+        "lyric_originality": 6.2,
+        "emotional_impact": 6.7,
+        "anti_cringe_safety": 6.8,
+        "multilingual_accessibility": 7.9,
+        "native_english_naturalness": 7.2,
+        "overall_song_potential": 7.3
+      },
+      "overall_score": 7.325,
+      "main_risks": [
+        "Still a chant track: production identity is decisive",
+        "Keep 'saints' concept as contrast, not cosplay"
+      ]
+    },
+    "8": {
+      "title": "Give Me The Green Light",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 7.7,
+        "genre_credibility": 6.9,
+        "radio_accessibility": 7.4,
+        "hook_repetition_potential": 8.0,
+        "lyric_clarity": 7.8,
+        "lyric_originality": 6.3,
+        "emotional_impact": 6.6,
+        "anti_cringe_safety": 7.2,
+        "multilingual_accessibility": 8.0,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 7.308,
+      "main_risks": [
+        "Title/hook is common; uniqueness must come from topline + one signature moment",
+        "Keep chorus from feeling like instructions via attitude/melody"
+      ]
+    },
+    "9": {
+      "title": "Sugar Under Streetlights",
+      "scores": {
+        "title_strength": 8.1,
+        "style_specificity": 7.7,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 8.0,
+        "hook_repetition_potential": 7.9,
+        "lyric_clarity": 8.2,
+        "lyric_originality": 6.4,
+        "emotional_impact": 6.7,
+        "anti_cringe_safety": 7.1,
+        "multilingual_accessibility": 8.6,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 7.8
+      },
+      "overall_score": 7.6,
+      "main_risks": [
+        "Repetition-heavy: needs melodic variation",
+        "Keep it from feeling like a loop by arranging dynamics"
+      ]
+    },
+    "10": {
+      "title": "Saints Don’t Stay Here",
+      "scores": {
+        "title_strength": 8.1,
+        "style_specificity": 8.2,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.3,
+        "hook_repetition_potential": 7.6,
+        "lyric_clarity": 7.8,
+        "lyric_originality": 6.9,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 6.9,
+        "multilingual_accessibility": 7.6,
+        "native_english_naturalness": 7.4,
+        "overall_song_potential": 7.5
+      },
+      "overall_score": 7.425,
+      "main_risks": [
+        "Still chant-forward; melody must carry identity",
+        "Don’t overplay the saints framing beyond the hook"
+      ]
+    },
+    "11": {
+      "title": "Café After Curfew",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 8.0,
+        "genre_credibility": 7.4,
+        "radio_accessibility": 7.5,
+        "hook_repetition_potential": 7.8,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 6.7,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 7.0,
+        "multilingual_accessibility": 7.8,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 7.6
+      },
+      "overall_score": 7.483,
+      "main_risks": [
+        "Arrangement must scale it so it doesn't feel too small for radio"
+      ]
+    },
+    "12": {
+      "title": "Say It Tonight",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 8.4,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 8.2,
+        "hook_repetition_potential": 8.4,
+        "lyric_clarity": 8.0,
+        "lyric_originality": 6.0,
+        "emotional_impact": 6.7,
+        "anti_cringe_safety": 6.9,
+        "multilingual_accessibility": 8.4,
+        "native_english_naturalness": 7.6,
+        "overall_song_potential": 7.6
+      },
+      "overall_score": 7.575,
+      "main_risks": [
+        "Still could feel generic without a signature topline",
+        "Avoid barky delivery so chorus doesn't feel like commands"
+      ]
+    },
+    "13": {
+      "title": "Stand Alone",
+      "scores": {
+        "title_strength": 6.4,
+        "style_specificity": 7.1,
+        "genre_credibility": 6.7,
+        "radio_accessibility": 6.9,
+        "hook_repetition_potential": 7.1,
+        "lyric_clarity": 7.4,
+        "lyric_originality": 6.2,
+        "emotional_impact": 6.4,
+        "anti_cringe_safety": 6.8,
+        "multilingual_accessibility": 7.4,
+        "native_english_naturalness": 7.2,
+        "overall_song_potential": 7.0
+      },
+      "overall_score": 6.883,
+      "main_risks": [
+        "Supportive theme can still read generic if production is too clean",
+        "Needs a stronger melodic hook on 'don't fold'"
+      ]
+    }
+  },
+  "category_averages": {
+    "title_strength": 7.623,
+    "style_specificity": 8.062,
+    "genre_credibility": 7.185,
+    "radio_accessibility": 7.608,
+    "hook_repetition_potential": 7.977,
+    "lyric_clarity": 7.708,
+    "lyric_originality": 6.608,
+    "emotional_impact": 6.877,
+    "anti_cringe_safety": 6.931,
+    "multilingual_accessibility": 7.815,
+    "native_english_naturalness": 7.446,
+    "overall_song_potential": 7.523
+  },
+  "folder_overall_score": 7.447,
+  "folder_summary": "Incremental improvement over the previous folder: more signature local detail, slightly lower cringe risk, and tighter phrasing, while keeping the same hook-first radio structures. Remaining gap is distinctiveness via topline/production."
+}

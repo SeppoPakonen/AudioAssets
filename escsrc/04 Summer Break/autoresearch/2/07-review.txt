@@ -1,0 +1,56 @@
+# Review: Song 7
+
+## Files Reviewed
+
+- Title: `07-title.txt`
+- Style: `07-style.txt`
+- Text: `07-text.txt`
+
+## Short Summary
+
+Usable draft with clear sections, but chorus delivery and idiomatic English still need tightening. Chorus rhyme is loose; consider tighter end-rhyme craft.
+
+## Title Review
+
+- Title is workable; consider whether it can be repeated as a hook without extra words.
+
+## Style Review
+
+- More actionable than the prior iteration if it includes concrete arrangement/hook instructions; still avoid vague adjective stacking.
+
+## Lyrics Review
+
+- Focus on: clearer chorus logline, less filler, more singable phrasing, and intentional end-rhyme (without repeating the exact same end word).
+
+## Critical Listener Risks
+
+- Native English listener: idiom/flow.
+- Low-friction listener: chorus payoff.
+- Lyricist / end-rhyme purist: rhyme craft + repetition variety.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.0 |  |
+| Style Specificity | 6.0 |  |
+| Genre Credibility | 6.0 |  |
+| Radio Accessibility | 6.0 |  |
+| Hook / Repetition Potential | 6.5 |  |
+| Lyric Clarity | 5.9 |  |
+| Lyric Originality | 5.9 |  |
+| Emotional Impact | 6.0 |  |
+| Anti-Cringe Safety | 6.3 |  |
+| Multilingual Accessibility | 6.6 |  |
+| Native English Naturalness | 5.6 |  |
+| Overall Song Potential | 6.2 |  |
+
+## Main Problems to Fix
+
+- Chorus hook and end-rhyme logic.
+- Remaining non-native phrasing.
+
+## Improvement Directions
+
+- Rewrite chorus around the title and a single emotional thesis.
+- Use rhyme families, not identical end words.

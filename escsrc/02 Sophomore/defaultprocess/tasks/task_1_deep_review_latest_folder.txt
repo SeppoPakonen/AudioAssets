@@ -1,0 +1,378 @@
+# Task 1: Deep Critical Review of the Latest Numbered Song Folder
+
+## Goal
+
+You are in a project directory containing numbered folders such as `1/`, `2/`, `3/`.
+
+Find the highest numeric folder. This is **Folder A**.
+
+Your job is to produce a **deep, line-aware, critical review** of every song in Folder A.
+
+This task is only for reviewing. Do not rewrite songs.
+
+The review must be thorough and essay-like. Do not rush into scoring.
+
+---
+
+## Core Principle
+
+The review must behave like a serious creative critic, not like a checklist.
+
+The main output is not the score table. The main output is the critical thinking that explains:
+
+- what works
+- what fails
+- why it fails
+- how different listener groups would hear it
+- which exact lines create problems
+- which exact lines have potential
+- what the next rewrite should preserve
+- what the next rewrite should attack hard
+
+The score table comes near the end, after the critique.
+
+---
+
+## Inputs
+
+### Root Markdown Files
+
+Read all `.md` files in the project root before reviewing.
+
+These files are the evaluation framework. They may include radio concept, listener criticality profiles, low-friction radio audience profile, native English listener profiles, critic group profiles, scoring rubrics, and previous human-preferred examples.
+
+If there are example `.md` files showing a preferred review/rewrite style, treat them as **gold standard style guidance**.
+
+### Folder A Song Files
+
+Each song is identified by numeric prefix.
+
+Expected files:
+
+- `<number>-title.txt`
+- `<number>-style.txt`
+- `<number>-text.txt`
+
+Examples:
+
+- `05-title.txt`
+- `05-style.txt`
+- `05-text.txt`
+
+The review output for each song must be:
+
+- `<number>-review.txt`
+
+At the end, create:
+
+- `review.json`
+
+---
+
+## Required Review Depth
+
+Each `<number>-review.txt` must be a substantial Markdown document.
+
+Do **not** write a short review like:
+
+> "Clear duet, some awkward phrasing, scores..."
+
+That is insufficient.
+
+For each song, aim for a serious critical review of roughly **1200–2500 words**, unless the source material is extremely short.
+
+If the folder has many songs and context becomes difficult, still prioritize depth per song over speed. A shallow review is a failed task.
+
+---
+
+## Per-Song Review Structure
+
+Use this structure unless a song demands a better one.
+
+```markdown
+# Deep Review: Song <number> — <title if available>
+
+## Files Reviewed
+
+- Title: `<number>-title.txt`
+- Style: `<number>-style.txt`
+- Text: `<number>-text.txt`
+
+## Executive Critical Summary
+
+Write 2–5 paragraphs.
+
+Explain the song's current identity, its strongest commercial possibility, and its main failure mode.
+
+This should be specific to the song. Do not use generic boilerplate.
+
+## Concept and Dramaturgy
+
+Analyze:
+- the situation or story
+- who is singing
+- what the emotional tension is
+- whether the song has a believable arc
+- whether the structure supports the story
+- whether the concept fits EuroPulse-style youth radio
+
+If it is a duet, analyze the male/female or singer/singer dynamic.
+
+## Title Review
+
+Analyze the title in detail:
+- memorability
+- hook potential
+- emotional clarity
+- searchability
+- singability
+- whether it sounds native in English
+- whether it is too generic or too clever
+- whether a better title is already hidden inside the chorus
+
+## Style Prompt Review
+
+Analyze the style file as a production/writing brief:
+- is it actionable?
+- is it too thin?
+- does it give enough genre direction?
+- does it specify mood, tempo, vocal behavior, production identity, and listener function?
+- does it avoid fake genre decoration?
+- does it help create a better song or only describe a generic one?
+
+Mention missing style information clearly.
+
+## Lyrics Review: Line-Level Critique
+
+This is the most important section.
+
+Quote or refer to specific lines and explain what happens.
+
+Evaluate:
+- naturalness of English
+- cringe risk
+- internal rhymes
+- end rhymes
+- alliteration
+- singability
+- syllable pressure
+- repetition
+- hook clarity
+- emotional directness
+- low-friction accessibility
+- native English plausibility
+- multilingual European clarity
+- double meanings, if relevant
+- consent and gender-dynamics risks
+- whether the lyric sounds human or translated/prompt-generated
+
+Do not merely say "awkward phrasing." Explain which phrase is awkward and why.
+
+Do not merely say "needs stronger hook." Explain what kind of hook the song is asking for.
+
+## Best Lines and Assets to Preserve
+
+List and explain the strongest lines, images, hooks, structure choices, or style ideas.
+
+For each one, explain why it should survive the rewrite.
+
+## Most Damaging Lines and Why They Fail
+
+List the weakest or riskiest lines.
+
+For each one, explain whether the issue is:
+- unnatural English
+- cringe
+- weak rhyme
+- unclear meaning
+- wrong tone
+- bad rhythm
+- too generic
+- too explicit
+- not explicit enough
+- too clever
+- too childish
+- not radio-usable
+
+## Listener Profile Stress Test
+
+Evaluate the song through relevant critic groups.
+
+Use only the groups that matter for this song, but usually include at least:
+
+### Low-Friction Mainstream Radio Listener
+Would the song be easy to understand and repeat?
+
+### Anti-Cringe Youth Listener
+Would a 15–25-year-old feel embarrassed by any line?
+
+### Multilingual European Listener
+Can the hook and emotional idea travel across language levels?
+
+### Native English Listener
+Does the English sound natural, or like translated/simulated English?
+
+### Genre Purist / Club-DJ Listener
+Does the style actually function musically, or only name genres?
+
+### Lyric-Focused Listener
+Is the writing simple in a strong way, or simple because it is empty?
+
+Add other listener profiles when useful.
+
+## Radio Potential
+
+Analyze whether the song can work on youth radio.
+
+Discuss:
+- first 10 seconds
+- chorus arrival
+- repeatable phrase
+- post-chorus or chant potential
+- whether the song has a clip-worthy moment
+- whether the station should play it, rewrite it, or reject it
+
+## Rewrite Strategy
+
+Give concrete direction for the next task.
+
+This must be derived from the critique above.
+
+Include:
+- what to preserve
+- what to remove
+- what to simplify
+- what to intensify
+- whether to keep structure and syllable count
+- whether to increase repetition
+- whether to add internal rhymes
+- whether to change the title
+- whether to make the lyric more innocent, more suggestive, darker, funnier, cleaner, etc.
+
+Do not write the full new song here.
+
+## Scores
+
+Only after all critical sections are complete, provide scores.
+
+Use decimal scores from 0.0 to 10.0.
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength |  |  |
+| Style Specificity |  |  |
+| Genre Credibility |  |  |
+| Radio Accessibility |  |  |
+| Hook / Repetition Potential |  |  |
+| Lyric Clarity |  |  |
+| Lyric Originality |  |  |
+| Emotional Impact |  |  |
+| Anti-Cringe Safety |  |  |
+| Multilingual Accessibility |  |  |
+| Native English Naturalness |  |  |
+| Rhyme / Sonic Wordplay |  |  |
+| Structure / Singability |  |  |
+| Overall Song Potential |  |  |
+
+## Final Verdict
+
+Give a clear verdict:
+
+- reject
+- rewrite heavily
+- rewrite moderately
+- nearly usable
+- strong candidate
+
+Explain why.
+```
+
+---
+
+## JSON Output
+
+After all song reviews are done, create `review.json` in Folder A.
+
+The JSON is secondary. The deep reviews are primary.
+
+Use this schema:
+
+```json
+{
+  "folder": "A_FOLDER_NAME",
+  "reviewed_song_count": 0,
+  "songs": {
+    "05": {
+      "title": "Title if available",
+      "overall_score": 0.0,
+      "verdict": "rewrite heavily",
+      "scores": {
+        "title_strength": 0.0,
+        "style_specificity": 0.0,
+        "genre_credibility": 0.0,
+        "radio_accessibility": 0.0,
+        "hook_repetition_potential": 0.0,
+        "lyric_clarity": 0.0,
+        "lyric_originality": 0.0,
+        "emotional_impact": 0.0,
+        "anti_cringe_safety": 0.0,
+        "multilingual_accessibility": 0.0,
+        "native_english_naturalness": 0.0,
+        "rhyme_sonic_wordplay": 0.0,
+        "structure_singability": 0.0,
+        "overall_song_potential": 0.0
+      },
+      "core_assets_to_preserve": [],
+      "main_failures_to_fix": [],
+      "recommended_rewrite_strategy": ""
+    }
+  },
+  "category_averages": {
+    "title_strength": 0.0,
+    "style_specificity": 0.0,
+    "genre_credibility": 0.0,
+    "radio_accessibility": 0.0,
+    "hook_repetition_potential": 0.0,
+    "lyric_clarity": 0.0,
+    "lyric_originality": 0.0,
+    "emotional_impact": 0.0,
+    "anti_cringe_safety": 0.0,
+    "multilingual_accessibility": 0.0,
+    "native_english_naturalness": 0.0,
+    "rhyme_sonic_wordplay": 0.0,
+    "structure_singability": 0.0,
+    "overall_song_potential": 0.0
+  },
+  "folder_overall_score": 0.0,
+  "folder_summary": "",
+  "folder_level_rewrite_priorities": []
+}
+```
+
+---
+
+## Scoring Rules
+
+Scores must follow from the written critique. Do not decide the score first and then justify it.
+
+Suggested interpretation:
+
+- `0.0–3.0`: major failure
+- `3.1–5.0`: weak
+- `5.1–7.0`: promising but flawed
+- `7.1–8.5`: strong
+- `8.6–10.0`: near release-level for the intended audience
+
+Use decimals when useful, e.g. `6.4`, `7.8`, `8.6`.
+
+---
+
+## Constraints
+
+- Do not create the next folder.
+- Do not rewrite any title/style/text files.
+- Do not make short checklist reviews.
+- Do not put scoring before criticism.
+- Do not ignore exact lines.
+- Do not modify original song files.
+- Use English in generated files.

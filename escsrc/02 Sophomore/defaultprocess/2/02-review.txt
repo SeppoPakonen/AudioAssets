@@ -1,0 +1,89 @@
+# Deep Review: Song 02 — Old Tune, New Day
+
+## Files Reviewed
+
+- Title: `02-title.txt`
+- Style: `02-style.txt`
+- Text: `02-text.txt`
+- Notes: `02-notes.txt`
+
+## Relationship to Previous Version
+
+This rewrite removes the discourse vocabulary and social-media commentary that dated Folder `1`. It shifts the lyric toward sensory nostalgia (gate lights, wristband memory, dawn) and makes the chorus more emotional and idiomatic.
+
+## Executive Critical Summary
+
+This version is significantly more replayable: it feels like a festival memory rather than a commentary post. The chorus is now the emotional headline and should land well on radio. The male rap verses are still slightly “list-y,” but they’re no longer polarizing.
+
+## Title Review
+
+“Old Tune, New Day” is more specific than “Old tune” and supports the “past→present” concept. It’s a mild improvement; slightly long, but fine.
+
+## Style Prompt Review
+
+The style is now clearer about the intended mood (festival-pop dawn glow) and verse density. Good alignment with lyric.
+
+## Lyrics Review: Line-Level Critique
+
+Intro is clean. The chorus lines:
+
+- “This old tune’s back—okay, one more play” is excellent.
+- “dance into day” remains a strong image.
+- “Turns one bad year into one good breath” is a strong emotional compression.
+
+Verses are vivid enough (gate lights, long line, cold drink). “new rules” is okay, but it’s generic; could be replaced with a more concrete change (new wristband color, new venue layout) if iterating.
+
+## What Improved
+
+- Removed polarizing/time-stamped words.
+- Chorus now contains real emotional payoff.
+- Overall tone is coherent and timeless.
+
+## What Got Worse or Stayed Weak
+
+- Verse language can still drift into generalities (“look at us”).
+
+## Best Lines and Assets to Preserve
+
+- Chorus first line.
+- “I slow down, just listen, just breathe / That hook hits once and I can’t leave.”
+
+## Most Damaging Lines and Why They Fail
+
+- None are “hard-fail” now; the remaining issue is mild genericness.
+
+## Listener Profile Stress Test
+
+Should perform well across low-friction, multilingual, and native-English listeners. Safer and less polarizing than Folder 1.
+
+## Radio Potential
+
+Strong candidate: hooky chorus + widely relatable nostalgia.
+
+## Next Rewrite Strategy
+
+Optional: add one more unique festival-detail line to make it unmistakably “this song.”
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 6.8 | Clear and thematic; slightly long. |
+| Style Specificity | 7.6 | Actionable and aligned. |
+| Genre Credibility | 7.2 | Fits festival EDM-pop well. |
+| Radio Accessibility | 7.8 | Chorus is easy; verses are manageable. |
+| Hook / Repetition Potential | 7.9 | Strong chorus hook line. |
+| Lyric Clarity | 7.2 | Clear intent and imagery. |
+| Lyric Originality | 6.5 | Familiar theme; good phrasing. |
+| Emotional Impact | 7.3 | Chorus lands emotionally. |
+| Anti-Cringe Safety | 7.5 | Removed discourse and awkward phrases. |
+| Multilingual Accessibility | 7.3 | Simple, clean chorus. |
+| Native English Naturalness | 7.0 | Mostly natural. |
+| Rhyme / Sonic Wordplay | 6.0 | Functional, not a main feature. |
+| Structure / Singability | 7.4 | Sings well. |
+| Overall Song Potential | 7.7 | Strong radio-ready shape. |
+
+## Final Verdict
+
+Rewrite succeeded; nearly usable.
+

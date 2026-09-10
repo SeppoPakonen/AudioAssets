@@ -1,0 +1,32 @@
+# Notes: Song 06
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Cleaned chorus clarity (removed unclear idiom like “chase my line”).
+- Reduced pasted slang tags while preserving internal rhyme density.
+- Aligned tone to intimate metaphor rather than meme-y closers.
+
+## Rewrite Source
+
+Option 1 from `1/06-rewrite-options.md`.
+
+## What Changed
+
+- Chorus now emphasizes emotional pull and healing; kept heist metaphor.
+
+## Structure Preservation
+
+Kept two short verses and repeating chorus.
+
+## Why This Should Score Better
+
+Improves Lyric Clarity and Radio Accessibility without losing originality.
+
+## Remaining Risks
+
+“for real” still appears once; can be removed if aiming for a more timeless tone.
+

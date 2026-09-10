@@ -1,0 +1,33 @@
+# Notes: Song 04
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Rebuilt the chorus into idiomatic, chantable English (removed “piles on the fray”).
+- Removed awkward wording (“female’s might”, “cat-logic”) and tone clashes.
+- Strengthened hook clarity around “ends up as prey.”
+
+## Rewrite Source
+
+Option 1 from `1/04-rewrite-options.md`.
+
+## What Changed
+
+- Chorus now contains concrete hook imagery (“hands on my throat / eyes on my face”).
+- Verses simplified to modern club-pop diction with clearer stakes.
+
+## Structure Preservation
+
+Kept intro, two verses, repeated chorus, and a bridge.
+
+## Why This Should Score Better
+
+Improves Radio Accessibility, Lyric Clarity, and Native English Naturalness while preserving concept identity.
+
+## Remaining Risks
+
+“Hands on my throat” is intense; may need a safer phrasing if targeting the most conservative radio contexts.
+

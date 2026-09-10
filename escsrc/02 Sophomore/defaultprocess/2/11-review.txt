@@ -1,0 +1,40 @@
+# Deep Review: Song 11 — Great Escape
+
+## Files Reviewed
+
+- Title: `11-title.txt`
+- Style: `11-style.txt`
+- Text: `11-text.txt`
+- Notes: `11-notes.txt`
+
+## Relationship to Previous Version
+
+Folder `2` cleans redundancy and commits to the escape premise consistently. The chorus remains the core hook and is now supported by verses that don’t undercut it.
+
+## Executive Critical Summary
+
+This is now a clean, radio-credible pop-rock breakup-escape track. The chorus is strong and repeatable. The verses are clearer and more direct. The main missing piece is a bridge/outro signature moment (ad-libs, final statement) for extra replay identity.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 7.2 | Strong and direct. |
+| Style Specificity | 7.6 | Good brief. |
+| Genre Credibility | 7.4 | Fits pop-rock lane. |
+| Radio Accessibility | 7.8 | Clean hook. |
+| Hook / Repetition Potential | 7.9 | Chorus repeats well. |
+| Lyric Clarity | 7.6 | Much clearer. |
+| Lyric Originality | 6.4 | Familiar theme. |
+| Emotional Impact | 7.2 | Stronger now. |
+| Anti-Cringe Safety | 7.2 | Clean. |
+| Multilingual Accessibility | 7.0 | Simple phrases. |
+| Native English Naturalness | 7.2 | Natural. |
+| Rhyme / Sonic Wordplay | 5.6 | Not central. |
+| Structure / Singability | 7.2 | Good; could add bridge. |
+| Overall Song Potential | 7.8 | Nearly usable. |
+
+## Final Verdict
+
+Rewrite succeeded; add a bridge/outro if producing a full single.
+

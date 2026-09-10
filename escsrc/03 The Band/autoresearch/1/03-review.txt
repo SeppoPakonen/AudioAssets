@@ -1,0 +1,52 @@
+# Review: Song 3
+
+## Files Reviewed
+
+- Title: `03-title.txt`
+- Style: `03-style.txt`
+- Text: `03-text.txt`
+
+## Short Summary
+Memorable dark comedy premise; slang dates it and the self-harm finale needs careful handling and framing.
+
+## Title Review
+Title: **Girlfriend from Canada**
+
+Specific and memorable; instantly tells a story.
+
+## Style Review
+Could be anchored as story-punk/garage rock with talk-sung verses and a shout chorus.
+
+## Lyrics Review
+Narrative is clear. Biggest issues: dated slang ('cap/yo/gon'') and a finale that lands as shock without reflection.
+
+## Critical Listener Risks
+- Safety: self-harm content; risk of shock-value without responsibility.
+- Anti-cringe: 'North Canada' / 'freaking Canada' reads goofy to some listeners.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.6 |  |
+| Style Specificity | 5.0 |  |
+| Genre Credibility | 6.5 |  |
+| Radio Accessibility | 5.6 |  |
+| Hook / Repetition Potential | 6.2 |  |
+| Lyric Clarity | 6.9 |  |
+| Lyric Originality | 7.0 |  |
+| Emotional Impact | 6.2 |  |
+| Anti-Cringe Safety | 5.4 |  |
+| Multilingual Accessibility | 6.4 |  |
+| Native English Naturalness | 6.0 |  |
+| Overall Song Potential | 6.1 |  |
+
+## Main Problems to Fix
+- Slang dates and distracts from story.
+- Final verse is intense without aftermath/meaning.
+- Chorus could be a punchier couplet.
+
+## Improvement Directions
+- Replace 'cap/yo/gon'' with timeless wording.
+- Add a short aftermath line that avoids glamorizing.
+- Tighten chorus to one killer repeatable couplet.

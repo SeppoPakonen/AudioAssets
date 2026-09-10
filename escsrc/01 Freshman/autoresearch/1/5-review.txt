@@ -1,0 +1,54 @@
+# Review: Song 5
+
+## Files Reviewed
+
+- Title: `5-title.txt`
+- Style: `5-style.txt`
+- Text: `5-text.txt`
+
+## Short Summary
+Big festival-ready chorus with clear repetition and a strong summer-night setting. Some 'good girls/bad feels right' framing may read dated or cringe depending on audience.
+
+## Title Review
+
+Title: **Summer Sinners Smile**
+
+`Summer Sinners Smile` has a nice rhythm but is slightly long and a bit abstract. Still memorable enough.
+
+## Style Review
+Solid and specific: BPM, duet, aesthetic boundaries, and mood. Clear 'party with shadow' intent.
+
+## Lyrics Review
+Chorus is singable and repeats well. Bridge provides useful scene progression (beach, towels, sunrise). Biggest weakness is reliance on moral framing (good/bad) that can feel juvenile or performative.
+
+## Critical Listener Risks
+- Anti-cringe: moral framing can read dated
+- Radio: title phrase is not a clear chorus hook
+- Youth: could be perceived as generic summer-party language
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.8 |  |
+| Style Specificity | 7.9 |  |
+| Genre Credibility | 7.1 |  |
+| Radio Accessibility | 7.7 |  |
+| Hook / Repetition Potential | 7.8 |  |
+| Lyric Clarity | 7.6 |  |
+| Lyric Originality | 5.8 |  |
+| Emotional Impact | 6.4 |  |
+| Anti-Cringe Safety | 5.7 |  |
+| Multilingual Accessibility | 7.8 |  |
+| Native English Naturalness | 7.1 |  |
+| Overall Song Potential | 7.1 |  |
+
+## Main Problems to Fix
+- Moral 'good/bad girl' framing risks cringe
+- Title doesn't appear as a strong repeated hook
+- Intro/outro 'naa-naa' is long on page; needs musical justification
+
+## Improvement Directions
+- Keep the scene-based bridge; swap moral framing for more specific playful details
+- Make the title phrase appear in the chorus or prechorus for branding
+- Shorten or vary intro/outro on a radio edit

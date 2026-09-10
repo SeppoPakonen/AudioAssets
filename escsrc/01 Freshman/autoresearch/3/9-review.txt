@@ -1,0 +1,50 @@
+# Review: Song 9
+## Files Reviewed
+
+- Title: `9-title.txt`
+- Style: `9-style.txt`
+- Text: `9-text.txt`
+
+## Short Summary
+Hook remains very accessible; one extra image line adds memorability without adding complexity.
+
+## Title Review
+
+Title: **Sugar Under Streetlights**
+
+## Style Review
+
+Style is usable and constraint-based; it reads like an actionable brief rather than a generic prompt.
+
+## Lyrics Review
+
+Lyrics generally preserve a radio-friendly structure with clear chorus repetition; iteration improvements mainly target specificity and anti-cringe safety.
+
+## Critical Listener Risks
+- Repetition-heavy: needs melodic variation
+- Keep it from feeling like a loop by arranging dynamics
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 8.1 |  |
+| Style Specificity | 7.7 |  |
+| Genre Credibility | 7.1 |  |
+| Radio Accessibility | 8.0 |  |
+| Hook Repetition Potential | 7.9 |  |
+| Lyric Clarity | 8.2 |  |
+| Lyric Originality | 6.4 |  |
+| Emotional Impact | 6.7 |  |
+| Anti Cringe Safety | 7.1 |  |
+| Multilingual Accessibility | 8.6 |  |
+| Native English Naturalness | 7.6 |  |
+| Overall Song Potential | 7.8 |  |
+
+## Main Problems to Fix
+
+- Most remaining risk is 'replaceability': needs a signature melodic/production moment to feel unique.
+
+## Improvement Directions
+
+- If iterating again, add 1 more unique object/place image and consider trimming any weakest bridge/verse line.

@@ -1,0 +1,54 @@
+# Review: Song 2
+
+## Files Reviewed
+
+- Title: `2-title.txt`
+- Style: `2-style.txt`
+- Text: `2-text.txt`
+
+## Short Summary
+Best concept/title in the folder. Strong repeated chorus and consistent sacred-nightclub world. Risk: lines can feel overwritten and 'poetry mode' rather than radio-speak.
+
+## Title Review
+
+Title: **Heaven Has a Back Door**
+
+`Heaven Has a Back Door` is vivid, memorable, and invites repetition. It sounds like a real track title rather than a prompt fragment.
+
+## Style Review
+Clear identity (trip-hop + ska + dark eurodance) and specific mood constraints (dangerous/devotional, not parody). Good radio instruction: chorus built for repetition.
+
+## Lyrics Review
+Chorus is concise and sticky. Verses have strong internal rhyme and imagery ("rosary rhythm", "amen across the skyline"), but some couplets are dense and may trip multilingual listeners. Bridge is chantable and ties theme together.
+
+## Critical Listener Risks
+- Multilingual clarity: some lines are metaphor-stacked and fast to process
+- Anti-cringe: 'unholy knees' can land as try-hard if performance is too serious
+- Genre purist: sacred aesthetics need tasteful restraint to avoid cosplay
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 8.7 |  |
+| Style Specificity | 8.1 |  |
+| Genre Credibility | 7.6 |  |
+| Radio Accessibility | 7.2 |  |
+| Hook / Repetition Potential | 8.6 |  |
+| Lyric Clarity | 6.6 |  |
+| Lyric Originality | 7.7 |  |
+| Emotional Impact | 7.4 |  |
+| Anti-Cringe Safety | 6.3 |  |
+| Multilingual Accessibility | 6.6 |  |
+| Native English Naturalness | 7.2 |  |
+| Overall Song Potential | 8.1 |  |
+
+## Main Problems to Fix
+- A few lines feel 'written' rather than spoken/sung naturally
+- Metaphor density may reduce instant accessibility
+- Needs a slightly simpler second-verse moment for contrast
+
+## Improvement Directions
+- Keep title/chorus; simplify 2-3 verse lines into more direct, singable phrasing
+- Retain one 'hero' poetic line per verse, but let the rest be cleaner
+- Make the bridge rhythmically punchy and short if targeting youth radio

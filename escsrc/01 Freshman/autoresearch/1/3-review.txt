@@ -1,0 +1,54 @@
+# Review: Song 3
+
+## Files Reviewed
+
+- Title: `3-title.txt`
+- Style: `3-style.txt`
+- Text: `3-text.txt`
+
+## Short Summary
+Functional club lyric with an easy title hook, but overall feels generic ('hot night/bright light') and relies heavily on filler interjections. Good baseline for radio structure.
+
+## Title Review
+
+Title: **Velvet Trouble**
+
+`Velvet Trouble` is catchy, easy to repeat, and fits the nightlife tone.
+
+## Style Review
+Very usable: BPM, texture, production references, and explicit exclusions (no gospel). It reads like a solid brief.
+
+## Lyrics Review
+Chorus is extremely straightforward and repeatable. Verses are mostly stock club imagery with limited specificity. The short bridge is fine but does not add a new emotional angle.
+
+## Critical Listener Risks
+- Listener 15-25: may perceive it as 'stock club lyric' without a twist
+- Native English: fine, but very template-y
+- Over-clean production risk if the track doesn't add texture
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.4 |  |
+| Style Specificity | 8.0 |  |
+| Genre Credibility | 7.0 |  |
+| Radio Accessibility | 7.6 |  |
+| Hook / Repetition Potential | 8.2 |  |
+| Lyric Clarity | 7.8 |  |
+| Lyric Originality | 4.7 |  |
+| Emotional Impact | 6.0 |  |
+| Anti-Cringe Safety | 6.3 |  |
+| Multilingual Accessibility | 7.8 |  |
+| Native English Naturalness | 7.3 |  |
+| Overall Song Potential | 6.7 |  |
+
+## Main Problems to Fix
+- Low originality; relies on clichés and 'oh-oh' padding
+- No distinctive image or narrative turn
+- Bridge doesn't justify its existence
+
+## Improvement Directions
+- Add one concrete, memorable motif (place/object/gesture) to anchor the song
+- Reduce filler interjections; replace with one short quote-line people can repeat
+- Give the bridge a new angle (regret, humor, danger) or cut it entirely

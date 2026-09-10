@@ -1,0 +1,51 @@
+# Review: Song 3
+
+## Files Reviewed
+
+- Title: `03-title.txt`
+- Style: `03-style.txt`
+- Text: `03-text.txt`
+
+## Short Summary
+Language is cleaner and the final section has more aftermath, reducing shock-only impact.
+
+## Title Review
+Title: **Girlfriend from Canada**
+
+Excellent.
+
+## Style Review
+Clear and responsible.
+
+## Lyrics Review
+Aftermath line helps. Still heavy-topic and niche, but more controlled.
+
+## Critical Listener Risks
+- Safety sensitivity remains; context matters.
+- Dark narrative limits radio rotation.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.6 |  |
+| Style Specificity | 7.3 |  |
+| Genre Credibility | 6.8 |  |
+| Radio Accessibility | 5.7 |  |
+| Hook / Repetition Potential | 6.7 |  |
+| Lyric Clarity | 7.3 |  |
+| Lyric Originality | 7.0 |  |
+| Emotional Impact | 6.5 |  |
+| Anti-Cringe Safety | 6.2 |  |
+| Multilingual Accessibility | 6.6 |  |
+| Native English Naturalness | 6.6 |  |
+| Overall Song Potential | 6.6 |  |
+
+## Main Problems to Fix
+- Still a high-risk topic.
+- Could add one final non-glamorizing line to close.
+
+## Improvement Directions
+- Add a short closing line after last chorus.
+- Keep delivery restrained (no celebratory tone).
+

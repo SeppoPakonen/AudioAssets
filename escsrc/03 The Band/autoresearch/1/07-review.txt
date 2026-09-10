@@ -1,0 +1,52 @@
+# Review: Song 7
+
+## Files Reviewed
+
+- Title: `07-title.txt`
+- Style: `07-style.txt`
+- Text: `07-text.txt`
+
+## Short Summary
+Sweet affectionate hook, but baby-talk phrases can read childish and some lines repeat awkwardly.
+
+## Title Review
+Title: **She**
+
+Very generic; doesn't sell the song's unique angle.
+
+## Style Review
+Needs genre anchor (tender pop-rock vs. comedic singalong) and vocal delivery notes.
+
+## Lyrics Review
+Sentiment is clear. Biggest weakness is anti-cringe: 'snuggle-buggle' / 'cuddle-buddy' are polarizing.
+
+## Critical Listener Risks
+- Anti-cringe: baby-talk can cause instant skip.
+- Native English: redundant phrasing ('again ... again') reads sloppy.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 5.2 |  |
+| Style Specificity | 5.0 |  |
+| Genre Credibility | 6.0 |  |
+| Radio Accessibility | 6.1 |  |
+| Hook / Repetition Potential | 6.8 |  |
+| Lyric Clarity | 6.8 |  |
+| Lyric Originality | 5.4 |  |
+| Emotional Impact | 6.4 |  |
+| Anti-Cringe Safety | 4.9 |  |
+| Multilingual Accessibility | 6.9 |  |
+| Native English Naturalness | 6.0 |  |
+| Overall Song Potential | 6.0 |  |
+
+## Main Problems to Fix
+- Baby-talk pet names feel dated/awkward.
+- Redundant wording in verses.
+- Bridge feels unfinished/abrupt.
+
+## Improvement Directions
+- Replace 1–2 pet names with fresher, more believable imagery.
+- Tighten repeated words; keep the cute tone without clutter.
+- Either finish bridge with a punch or remove it.

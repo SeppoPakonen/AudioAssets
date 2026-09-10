@@ -1,0 +1,1 @@
+Reduced dated slang and made the final verse less explicit while keeping the dark punchline; flagged self-harm sensitivity in style prompt.

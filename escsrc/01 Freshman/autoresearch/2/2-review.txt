@@ -1,0 +1,49 @@
+# Review: Song 2
+
+## Files Reviewed
+
+- Title: `2-title.txt`
+- Style: `2-style.txt`
+- Text: `2-text.txt`
+
+## Short Summary
+Concept and title remain excellent, with slightly cleaner and more singable verses than before. Still distinctive and radio-viable.
+
+## Title Review
+
+Title: **Heaven Has a Back Door**
+
+Very strong, memorable title; reads like a real release title and functions as a hook phrase.
+
+## Style Review
+Tighter and more actionable than before (tempo, chorus-first, pronounceability). Good guardrails against parody.
+
+## Lyrics Review
+Chorus is sticky and instantly understandable. Verses are clearer than folder 1 and keep one 'hero' image per section. Bridge remains chantable and thematic.
+
+## Critical Listener Risks
+- Anti-cringe: sacred language still needs controlled delivery
+- Multilingual: a few lines are still metaphor-rich, but much improved
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 8.7 |  |
+| Style Specificity | 8.4 |  |
+| Genre Credibility | 7.7 |  |
+| Radio Accessibility | 7.7 |  |
+| Hook / Repetition Potential | 8.7 |  |
+| Lyric Clarity | 7.4 |  |
+| Lyric Originality | 7.8 |  |
+| Emotional Impact | 7.6 |  |
+| Anti-Cringe Safety | 6.6 |  |
+| Multilingual Accessibility | 7.1 |  |
+| Native English Naturalness | 7.6 |  |
+| Overall Song Potential | 8.2 |  |
+
+## Main Problems to Fix
+- Still slightly 'poetic' in spots; careful phrasing needed for instant radio read
+
+## Improvement Directions
+- If optimizing further, simplify 1-2 lines in verse 2 while keeping the core concept

@@ -1,0 +1,51 @@
+# Review: Song 2
+
+## Files Reviewed
+
+- Title: `02-title.txt`
+- Style: `02-style.txt`
+- Text: `02-text.txt`
+
+## Short Summary
+Clean, natural chorus and tighter bridge; overall cohesion is better.
+
+## Title Review
+Title: **Come to Bed Now**
+
+Strong.
+
+## Style Review
+Specific and clear.
+
+## Lyrics Review
+Bridge last line is improved. Still slightly generic in the rap verse; could add one signature image.
+
+## Critical Listener Risks
+- Mixed-genre execution needs confident production.
+- Direct intimacy requires believable vocal delivery.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.2 |  |
+| Style Specificity | 7.6 |  |
+| Genre Credibility | 6.5 |  |
+| Radio Accessibility | 7.1 |  |
+| Hook / Repetition Potential | 7.4 |  |
+| Lyric Clarity | 6.9 |  |
+| Lyric Originality | 5.6 |  |
+| Emotional Impact | 6.9 |  |
+| Anti-Cringe Safety | 6.5 |  |
+| Multilingual Accessibility | 7.0 |  |
+| Native English Naturalness | 6.7 |  |
+| Overall Song Potential | 7.0 |  |
+
+## Main Problems to Fix
+- Rap verse lacks a unique detail.
+- Bridge still slightly generic.
+
+## Improvement Directions
+- Add one vivid image to rap verse.
+- Make bridge last two lines more personal.
+

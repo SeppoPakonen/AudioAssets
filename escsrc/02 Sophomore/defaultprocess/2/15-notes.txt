@@ -1,0 +1,33 @@
+# Notes: Song 15
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Removed non-idiomatic/awkward lines (“die of uncouth”, “taste it, sir”, unclear metaphors).
+- Kept the “Truth or Dare” chant as the hook engine and clarified the multilingual idea.
+- Fixed style mismatch by explicitly stating English lyric delivery.
+
+## Rewrite Source
+
+Option 1 from `1/15-rewrite-options.md`.
+
+## What Changed
+
+- Chorus is simpler and more mutually playful; reduced cringe/power-dynamic risk.
+- Bridge keeps time-pressure and adds a clear consent stop-line.
+
+## Structure Preservation
+
+Kept verse + chorus + repeated post-chorus + bridge.
+
+## Why This Should Score Better
+
+Improves Native English Naturalness, Anti-Cringe Safety, and Radio Accessibility while retaining hook repetition.
+
+## Remaining Risks
+
+“Tongues” hook is bold; could be softened if targeting more conservative stations.
+

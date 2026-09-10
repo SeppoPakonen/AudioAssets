@@ -1,0 +1,50 @@
+# Review: Song 4
+## Files Reviewed
+
+- Title: `4-title.txt`
+- Style: `4-style.txt`
+- Text: `4-text.txt`
+
+## Short Summary
+Solid and functional neon hook-pop; still slightly tagline-ish but clean and radio-usable.
+
+## Title Review
+
+Title: **Neon Fever**
+
+## Style Review
+
+Style is usable and constraint-based; it reads like an actionable brief rather than a generic prompt.
+
+## Lyrics Review
+
+Lyrics generally preserve a radio-friendly structure with clear chorus repetition; iteration improvements mainly target specificity and anti-cringe safety.
+
+## Critical Listener Risks
+- Can feel like a tagline without a strong topline melody
+- Needs one more unique image if iterating again
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.9 |  |
+| Style Specificity | 8.4 |  |
+| Genre Credibility | 7.3 |  |
+| Radio Accessibility | 7.5 |  |
+| Hook Repetition Potential | 7.6 |  |
+| Lyric Clarity | 7.3 |  |
+| Lyric Originality | 6.8 |  |
+| Emotional Impact | 6.8 |  |
+| Anti Cringe Safety | 6.7 |  |
+| Multilingual Accessibility | 7.4 |  |
+| Native English Naturalness | 7.0 |  |
+| Overall Song Potential | 7.5 |  |
+
+## Main Problems to Fix
+
+- Most remaining risk is 'replaceability': needs a signature melodic/production moment to feel unique.
+
+## Improvement Directions
+
+- If iterating again, add 1 more unique object/place image and consider trimming any weakest bridge/verse line.

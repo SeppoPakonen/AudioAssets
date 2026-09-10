@@ -1,0 +1,111 @@
+# Deep Review: Song 08 — Peepin' people
+
+## Files Reviewed
+
+- Title: `08-title.txt`
+- Style: `08-style.txt`
+- Text: `08-text.txt`
+
+## Executive Critical Summary
+
+This is a comedic-awkward “buying condoms” concept song with explicit bedroom content. The chorus hook “Peepin’ people make me shy / When I ask the clerk for condoms” is a strong, memorable concept hook: it’s specific, visual, and instantly understandable. As a novelty-ish country-pop duet, it could be a fun crowd-pleaser.
+
+The main failure mode is that the lyric goes far beyond cheeky double meaning into explicit, graphic description (“go deeper clean”, “climax tracks”). That makes it non-radio for mainstream youth stations and adds serious cringe risk. The song also confuses its tonal lane: it wants “apparently sweet but secretly naughty,” yet it states the sex act directly and repeatedly. The result is less “sly” and more “crude,” which shrinks audience.
+
+Rewrite goal: keep the condom-store awkwardness hook, but code the bedroom content into playful innuendo and keep explicit mechanics off the page. Make it flirt-funny, not pornographic.
+
+## Concept and Dramaturgy
+
+The concept is excellent: public embarrassment → private confidence. That’s a clean comedic arc:
+
+- Verse/intro: thinking about later, nervous in public.
+- Chorus: the embarrassment hook (condoms at the counter).
+- Verse: flirt/build-up.
+- Chorus: embarrassment returns (repeat hook).
+- Final chorus: empowered / laughing at it.
+
+Current lyric does that, but the explicit verse descriptions overwhelm the arc. The “public awkwardness” becomes a tiny garnish on top of graphic narration.
+
+## Title Review
+
+“Peepin’ people” is catchy, but slightly unclear without the chorus. Still, it has personality. It might be stronger as “Peepin’ People Make Me Shy” (more explicit hook), but the short title is fine if the chorus line repeats.
+
+## Style Prompt Review
+
+The style prompt says “Relaxed Texasian country pop… 130 BPM… male & female duo.” That’s actionable enough. What’s missing is the tonal constraint: it should explicitly say “cheeky but radio-safe,” because the current lyric isn’t.
+
+Also, 130 BPM “relaxed” is a mismatch; either call it “upbeat” or adjust BPM. (You can still feel relaxed at higher BPM, but the wording is odd.)
+
+## Lyrics Review: Line-Level Critique
+
+Intro contains a blunt sexual phrase:
+
+- “Groin-grind pressure I try to bide” is explicit and awkwardly phrased. It reads like forced alliteration rather than natural speech.
+
+Chorus is the song’s strongest asset:
+
+- The condom-counter image is funny and memorable.
+- “Kinda cringe, yeah just a tad / But now we’ve got cause” is okay, but “got cause” is unidiomatic. Could be “got a reason.”
+
+Verse 1 and 2 are where it becomes non-usable:
+
+- “Under your blanket we slide on / Roll it when it’s up and strong” is explicit. Even if it’s meant as humor, it will get flagged.
+- “Push a bit, go deeper clean” and “Climax tracks” are graphic. This is not “double meaning,” it’s direct description.
+
+The prechorus lines (“You can score and pour your chips”) are also unclear as metaphors; “score” and “chips” feel like gambling metaphors unrelated to the hook.
+
+Overall: the public-awkwardness hook is great, but the bedroom narration is too explicit and too clumsy to be funny-cute.
+
+## Best Lines and Assets to Preserve
+
+- The condom-counter chorus premise (keep; it’s the song).
+- The “peepin’ people make me shy” phrase (strong hook fragment).
+- The idea of the duo laughing about the awkwardness afterward (not fully developed yet).
+
+## Most Damaging Lines and Why They Fail
+
+- Any explicit mechanics lines (“roll it… up and strong”, “go deeper”, “climax”) (radio-ineligible).
+- “Groin-grind pressure” (cringe + awkward).
+- Metaphors that don’t connect (“score and pour your chips”) (unclear).
+
+## Listener Profile Stress Test
+
+- Low-Friction Mainstream Radio Listener: chorus is easy; explicit lines are a hard stop.
+- Anti-Cringe Youth Listener: may like the embarrassment humor, but will cringe at graphic phrasing.
+- Multilingual European Listener: condom-counter hook travels; explicit mechanics do not.
+- Native English Listener: will hear the explicit lines as awkward and juvenile, not sexy.
+
+## Radio Potential
+
+High concept potential, low current usability. With a rewrite that keeps it cheeky and coded, this could be a standout “fun” track. As-is: rewrite heavily.
+
+## Rewrite Strategy
+
+- Keep chorus premise; make it more chantable and idiomatic.
+- Remove explicit sex-act description; replace with suggestive, playful innuendo.
+- Make the duet dynamic stronger (one teasing, one embarrassed).
+- Keep the humor in public, not in anatomy.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 6.8 | Catchy and quirky; hook-supported. |
+| Style Specificity | 6.2 | Basic but workable; tonal constraints missing. |
+| Genre Credibility | 6.1 | Country-pop novelty lane is plausible. |
+| Radio Accessibility | 2.9 | Too explicit as written. |
+| Hook / Repetition Potential | 7.8 | Hook concept is strong and repeatable. |
+| Lyric Clarity | 6.2 | Story is clear; metaphors sometimes weird. |
+| Lyric Originality | 7.2 | Condom-counter hook is distinctive. |
+| Emotional Impact | 5.4 | More comedy than emotion; okay. |
+| Anti-Cringe Safety | 3.1 | Graphic phrasing raises cringe. |
+| Multilingual Accessibility | 5.8 | Hook travels; explicitness blocks. |
+| Native English Naturalness | 5.6 | Some awkward lines; chorus mostly fine. |
+| Rhyme / Sonic Wordplay | 5.9 | Some rhyme; could be tighter. |
+| Structure / Singability | 6.7 | Chorus sings; verses need cleanup. |
+| Overall Song Potential | 6.8 | Strong hook idea, but requires major rewrite for radio. |
+
+## Final Verdict
+
+Rewrite heavily. Preserve the condom-counter embarrassment hook, but rewrite everything explicit into playful, radio-safe double meaning.
+

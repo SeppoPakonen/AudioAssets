@@ -1,0 +1,33 @@
+# Notes: Song 13
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Removed unclear idioms (“blows zero”, “spark a little hero”).
+- Kept the chant hook but reframed the punchline to reduce PR risk while staying funny.
+- Increased verse punchline density and clarity.
+
+## Rewrite Source
+
+Option 1 from `1/13-rewrite-options.md`.
+
+## What Changed
+
+- Verses rewritten with clearer, more idiomatic jokes.
+- Chorus line adjusted to “half-buzzed” (still mischievous, less overt).
+
+## Structure Preservation
+
+Kept two verses + repeating chant chorus.
+
+## Why This Should Score Better
+
+Improves Lyric Clarity and Anti-Cringe Safety while preserving hook repetition.
+
+## Remaining Risks
+
+Still niche genre; needs strong performance/production to land as charming instead of small-time.
+

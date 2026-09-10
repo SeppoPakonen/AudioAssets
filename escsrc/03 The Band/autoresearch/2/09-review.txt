@@ -1,0 +1,52 @@
+# Review: Song 9
+
+## Files Reviewed
+
+- Title: `09-title.txt`
+- Style: `09-style.txt`
+- Text: `09-text.txt`
+
+## Short Summary
+Prechorus is simplified and more singable while keeping the aggressive hook; style prompt is more actionable.
+
+## Title Review
+Title: **Eat Shit**
+
+Still explicit and punchy.
+
+## Style Review
+Good: tempo and shout cadence guidance improves execution.
+
+## Lyrics Review
+Simpler prechorus helps a lot. Could still focus the target with one vivid detail.
+
+## Critical Listener Risks
+- Platform limitations due to explicit hook.
+- Aggressive tone can read cartoonish if the writing stays generic.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.0 |  |
+| Style Specificity | 7.1 |  |
+| Genre Credibility | 7.7 |  |
+| Radio Accessibility | 4.7 |  |
+| Hook / Repetition Potential | 7.3 |  |
+| Lyric Clarity | 6.4 |  |
+| Lyric Originality | 6.7 |  |
+| Emotional Impact | 7.5 |  |
+| Anti-Cringe Safety | 6.6 |  |
+| Multilingual Accessibility | 6.2 |  |
+| Native English Naturalness | 6.7 |  |
+| Overall Song Potential | 6.6 |  |
+
+## Main Problems to Fix
+- Still vague target.
+- Could use one more memorable image.
+- Outro is minimal.
+
+## Improvement Directions
+- Add one specific grievance line.
+- End with one final image line instead of just 'Stay away'.
+- Keep prechorus percussive but not tongue-twister.

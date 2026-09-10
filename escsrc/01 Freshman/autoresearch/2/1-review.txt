@@ -1,0 +1,52 @@
+# Review: Song 1
+
+## Files Reviewed
+
+- Title: `1-title.txt`
+- Style: `1-style.txt`
+- Text: `1-text.txt`
+
+## Short Summary
+Hook remains strong and now the verses have more concrete, credible scene detail. Overall feels less template-like and more 'alive'.
+
+## Title Review
+
+Title: **Bass Line Calls**
+
+Title is still short, singable, and matches the chorus hook perfectly.
+
+## Style Review
+Now includes useful structure/mix constraints (early hook/chorus, avoid sterile brightness) and reads like an actionable brief.
+
+## Lyrics Review
+Verses gained specific imagery (bouncer/wristband/tramlines) while keeping the clean chorus repetition. Bridge references 'choir sample' which helps keep the chapel vibe subtle and production-led.
+
+## Critical Listener Risks
+- Anti-cringe: 'beg for more' still needs tasteful delivery
+- Authenticity: chapel vibe should stay subtle; avoid over-the-top gospel theatrics
+- Radio: keep intro short so chorus arrives quickly
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.8 |  |
+| Style Specificity | 8.6 |  |
+| Genre Credibility | 7.5 |  |
+| Radio Accessibility | 7.7 |  |
+| Hook / Repetition Potential | 8.5 |  |
+| Lyric Clarity | 7.6 |  |
+| Lyric Originality | 6.8 |  |
+| Emotional Impact | 7.2 |  |
+| Anti-Cringe Safety | 6.7 |  |
+| Multilingual Accessibility | 7.7 |  |
+| Native English Naturalness | 7.5 |  |
+| Overall Song Potential | 7.7 |  |
+
+## Main Problems to Fix
+- A couple of lines still sit in familiar club-romance territory
+- Needs production texture to fully sell the trip-hop grit
+
+## Improvement Directions
+- Keep chorus; consider one more distinctive verse image for memorability
+- Let sound design carry most 'chapel' identity

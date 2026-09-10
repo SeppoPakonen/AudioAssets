@@ -1,0 +1,54 @@
+# Review: Song 9
+
+## Files Reviewed
+
+- Title: `9-title.txt`
+- Style: `9-style.txt`
+- Text: `9-text.txt`
+
+## Short Summary
+Very radio-clear and multilingual-friendly with strong rhythmic repetition. Main weakness is heavy reliance on 'good girl/bad girl' trope and filler reduplication.
+
+## Title Review
+
+Title: **Sugar Under Streetlights**
+
+`Sugar Under Streetlights` is vivid and singable; the title appears naturally in the lyric and functions as a hook.
+
+## Style Review
+Specific and aligned with the intended bounce and radio edit constraints.
+
+## Lyrics Review
+Verses are clear and scene-based, with lots of rhythmic repetition. Chorus is catchy and social. Weakness is trope language and some filler ('party-party').
+
+## Critical Listener Risks
+- Anti-cringe: 'good/bad girl' trope can read dated
+- Repetition sometimes feels like filler rather than hook
+- Needs one fresher image for native English listeners
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 8.0 |  |
+| Style Specificity | 7.6 |  |
+| Genre Credibility | 7.0 |  |
+| Radio Accessibility | 7.9 |  |
+| Hook / Repetition Potential | 7.7 |  |
+| Lyric Clarity | 8.2 |  |
+| Lyric Originality | 5.6 |  |
+| Emotional Impact | 6.2 |  |
+| Anti-Cringe Safety | 5.4 |  |
+| Multilingual Accessibility | 8.5 |  |
+| Native English Naturalness | 7.2 |  |
+| Overall Song Potential | 7.3 |  |
+
+## Main Problems to Fix
+- Overuse of 'good/bad girl' trope
+- Some repetition reads like filler
+- Chorus could be tighter
+
+## Improvement Directions
+- Replace moral framing with more modern, specific after-hours language
+- Keep one reduplication device, but reduce overall frequency
+- Tighten chorus to one killer line + one support line

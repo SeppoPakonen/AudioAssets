@@ -1,0 +1,7 @@
+description "TOON test package";
+
+uses
+	Core;
+
+file
+	main.cpp;

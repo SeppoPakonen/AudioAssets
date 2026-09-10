@@ -1,0 +1,23 @@
+# Notes: Song 10
+
+## Source
+Improved from Folder A song `10`.
+
+## Main Review Problems Addressed
+- No vocal chorus hook (instrumental-only chorus).
+- Title/theme mismatch with lyric content.
+
+## What Changed
+- Title: kept (strong).
+- Style: added explicit rule that chorus must be vocal and title-repeating.
+- Lyrics: kept the same chorus concept but tightened one key line ('near' -> 'here') and added a specific stairwell detail to reduce genericness.
+
+## Why This Should Score Better
+- Major improvement in Radio Accessibility and Hook / Repetition Potential.
+- Better genre/brief alignment.
+
+## Structure Preservation
+Kept the core verse concept but inserted a proper prechorus/chorus structure.
+
+## Remaining Risks
+- Chorus is chanty; needs melodic identity so it doesn’t feel like pure slogan.

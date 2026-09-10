@@ -1,0 +1,51 @@
+# Review: Song 7
+
+## Files Reviewed
+
+- Title: `07-title.txt`
+- Style: `07-style.txt`
+- Text: `07-text.txt`
+
+## Short Summary
+Bridge is now complete and the song closes properly; biggest remaining issue is the generic title.
+
+## Title Review
+Title: **She**
+
+Still too generic.
+
+## Style Review
+Good.
+
+## Lyrics Review
+Finishing the bridge is a meaningful improvement. Pet names are less cringe; still a few phrases feel teen-cute.
+
+## Critical Listener Risks
+- Title discoverability.
+- Cute tone can polarize.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 5.2 |  |
+| Style Specificity | 7.0 |  |
+| Genre Credibility | 6.3 |  |
+| Radio Accessibility | 6.5 |  |
+| Hook / Repetition Potential | 6.9 |  |
+| Lyric Clarity | 7.0 |  |
+| Lyric Originality | 5.4 |  |
+| Emotional Impact | 6.6 |  |
+| Anti-Cringe Safety | 6.0 |  |
+| Multilingual Accessibility | 7.0 |  |
+| Native English Naturalness | 6.6 |  |
+| Overall Song Potential | 6.5 |  |
+
+## Main Problems to Fix
+- Title is generic.
+- Some baby-ish phrasing remains.
+
+## Improvement Directions
+- Retitle from a hook phrase.
+- Swap one pet-name line for a concrete image.
+

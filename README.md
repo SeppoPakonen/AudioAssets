@@ -14,6 +14,9 @@ Songs are sorted to folders based on their original composition year. They show 
 
 
 ## Instructions
+### Build
+```build.exe -m MSVS26x64 --source-roots ".;../ai-upp" -j12 LyricsEditor```
+
 ### File extensions:
 - .tg files can be opened with TuxGuitar
 

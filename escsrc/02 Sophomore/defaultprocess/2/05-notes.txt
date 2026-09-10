@@ -1,0 +1,33 @@
+# Notes: Song 05
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Removed placeholder/non-idiomatic lines (“my everything stuff”, “no real how”, “kissy feel”).
+- Calibrated sweet-but-sly tone without blunt explicitness.
+- Increased low-friction repetition and simplified chorus language.
+
+## Rewrite Source
+
+Option 1 from `1/05-rewrite-options.md`.
+
+## What Changed
+
+- Chorus rebuilt into tight repeated “tonight” hook lines.
+- Kept duet push-pull and added a simple “stay that way” tag.
+
+## Structure Preservation
+
+Preserved duet framing and repeated chorus with a short bridge.
+
+## Why This Should Score Better
+
+Big gains in Native English Naturalness, Anti-Cringe Safety, and Radio Accessibility while keeping hook strength.
+
+## Remaining Risks
+
+Still somewhat generic; could add one unique city/detail image to make it more ownable.
+

@@ -1,0 +1,54 @@
+# Review: Song 12
+
+## Files Reviewed
+
+- Title: `12-title.txt`
+- Style: `12-style.txt`
+- Text: `12-text.txt`
+
+## Short Summary
+Very radio-friendly chant chorus and clear rhythmic verses. But it leans on generic commands and 'good/bad girl' trope, which can feel dated or cringe.
+
+## Title Review
+
+Title: **Say It Tonight**
+
+`Say It Tonight` is strong as a repeated hook and matches the chorus.
+
+## Style Review
+Highly actionable and aligned with the intended sound. Good constraints (tempo range, chorus chant).
+
+## Lyrics Review
+Chorus is maximally repeatable, almost slogan-level. Verses have some bite ("white shirt, bad grin") but mostly familiar nightlife cues. Needs one unique detail and less placeholder pairing ("wrong turn, right turn").
+
+## Critical Listener Risks
+- Anti-cringe: 'bad girl, good girl' feels dated
+- Generic party energy: lots of verbs, little story
+- Hook risks feeling like a prompt list
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.5 |  |
+| Style Specificity | 8.4 |  |
+| Genre Credibility | 7.0 |  |
+| Radio Accessibility | 8.2 |  |
+| Hook / Repetition Potential | 8.6 |  |
+| Lyric Clarity | 7.9 |  |
+| Lyric Originality | 4.8 |  |
+| Emotional Impact | 6.0 |  |
+| Anti-Cringe Safety | 5.5 |  |
+| Multilingual Accessibility | 8.3 |  |
+| Native English Naturalness | 6.9 |  |
+| Overall Song Potential | 7.2 |  |
+
+## Main Problems to Fix
+- Hook is strong but content is generic
+- Dated trope language
+- Needs one distinct image/turn
+
+## Improvement Directions
+- Keep chorus skeleton; rewrite 2-3 chorus lines to be less placeholder-like
+- Replace 'good/bad girl' with more modern, specific language
+- Add a micro-story beat in verse 2

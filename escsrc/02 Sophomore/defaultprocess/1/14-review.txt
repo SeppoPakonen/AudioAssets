@@ -1,0 +1,110 @@
+# Deep Review: Song 14 — Late
+
+## Files Reviewed
+
+- Title: `14-title.txt`
+- Style: `14-style.txt`
+- Text: `14-text.txt`
+
+## Executive Critical Summary
+
+This is a serious social-realism folk-rock song about being “late” to life: money, health bureaucracy, legal systems, and social judgment. The chorus is a strong rhetorical device (“Only papers… Only easy tales… Only grease… Only pretexts…”). It has a distinctive, bitter tone.
+
+The main failure mode is that it’s conceptually heavy for youth radio. The language is also unusually formal and abstract for a “driving folk-rock” track, which can reduce singability and emotional connection. If the intended lane is “adult alternative / protest folk-rock,” this can work; if the intent is mainstream youth radio, it needs more personal imagery and less systemic abstraction.
+
+Rewrite goal: decide the lane. If it stays adult alt, keep the rhetoric but simplify phrasing. If it aims at youth radio, keep one core theme (“late to life”) but express it through personal scenes and shorter lines.
+
+## Concept and Dramaturgy
+
+The verses cover:
+
+- Late to life (money/health).
+- Late to family (kids/energy).
+
+The prechoruses introduce institutions (doctor/judge). The chorus is a repeated “Only…” indictment of bureaucracy and narrative control.
+
+This is coherent, but it’s more essay-like than song-like. The chorus works as a chant, but the verses need a few more “I” moments (one hospital hallway scene, one letter in hand, etc.) to become emotionally cinematic.
+
+## Title Review
+
+“Late” is excellent: short, universal, and thematically loaded. Keep it.
+
+## Style Prompt Review
+
+The style prompt is generic folk-rock with female vocalist. It doesn’t capture the song’s severity. It should mention the lyrical tone (bitter, resigned, righteous) and whether the track should feel intimate or anthemic.
+
+## Lyrics Review: Line-Level Critique
+
+Verse 1 is strong conceptually but a bit formal:
+
+- “Late to life, I’m stuck at the starting square” is a good opener.
+- “Out of order, folks ferry me anywhere” is awkward; “ferry” as verb is okay, but the meaning is unclear.
+- “Health comes apart, and no one hears the crash” is a strong metaphor.
+
+Pre-chorus 1:
+
+- “years can pass ’fore they catch a clue” is good.
+
+Chorus:
+
+- “Only papers protect money’s might” is strong and memorable.
+- “Only easy tales get told as right” is good.
+- “Only grease the gears…” is slightly awkward grammar (“Only grease…” needs a subject). It’s close, but worth polishing.
+- “Only pretexts make even you seem clean” is biting; good.
+
+Verse 2 and pre-chorus 2 introduce “judge” and “review my file,” which fits the bureaucracy theme, but again, it’s abstract and can feel like a legal letter rather than a song.
+
+Bridge is poetically compressed (“hopeless biz… self-made law…”). It’s interesting but might be too dense to sing cleanly.
+
+## Best Lines and Assets to Preserve
+
+- Title concept “Late to life” (strong).
+- Chorus “Only papers…” structure (distinctive rhetorical hook).
+- “Health comes apart, and no one hears the crash” (strong line).
+
+## Most Damaging Lines and Why They Fail
+
+- “folks ferry me anywhere” (unclear).
+- Grammar roughness in chorus line 3 (“Only grease…”) (needs polish).
+- Over-abstract institutional language without concrete scenes (reduces emotional immediacy).
+
+## Listener Profile Stress Test
+
+- Low-Friction Mainstream Radio Listener: likely too heavy/abstract; may skip.
+- Anti-Cringe Youth Listener: may respect seriousness; may also feel preached at if not grounded.
+- Multilingual European Listener: repeated “Only…” chorus is easy; abstract words like “pretexts” are harder.
+- Native English Listener: will accept the rhetoric if polished; will flag grammar roughness.
+
+## Radio Potential
+
+Niche (adult alt). For youth radio, low unless simplified and grounded. As an album deep cut, it can be strong.
+
+## Rewrite Strategy
+
+- Decide lane. If youth: add concrete scenes and simpler words; keep chorus as a chant.
+- Polish chorus grammar for effortless singability.
+- Replace unclear verbs (“ferry”) and compress institutional references into images (letters, waiting rooms).
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 8.0 | Strong, minimal, thematic. |
+| Style Specificity | 5.8 | Generic; doesn’t match lyric severity. |
+| Genre Credibility | 6.7 | Folk-rock can carry protest lyric; needs voice alignment. |
+| Radio Accessibility | 4.9 | Heavy, abstract themes. |
+| Hook / Repetition Potential | 7.0 | “Only…” chorus structure is memorable. |
+| Lyric Clarity | 6.5 | Message clear; some lines unclear/abstract. |
+| Lyric Originality | 7.0 | Uncommon topic for this folder; distinct. |
+| Emotional Impact | 6.8 | Can hit harder with concrete scenes. |
+| Anti-Cringe Safety | 6.6 | Serious tone is fine; risk is “essay lyric.” |
+| Multilingual Accessibility | 5.4 | Repetition helps; vocabulary is heavy. |
+| Native English Naturalness | 6.2 | Mostly natural; some grammar polish needed. |
+| Rhyme / Sonic Wordplay | 5.7 | Not rhyme-driven; rhetorical repetition carries. |
+| Structure / Singability | 6.2 | Chorus sings; verses/bridge are mouth-heavy. |
+| Overall Song Potential | 6.8 | Strong concept; needs lane decision and polish. |
+
+## Final Verdict
+
+Rewrite moderately. Keep the “Late” concept and the “Only…” chorus hook, but polish language and decide whether this is adult alt or simplified youth-facing protest-pop.
+

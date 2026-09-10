@@ -1,0 +1,52 @@
+# Review: Song 2
+
+## Files Reviewed
+
+- Title: `02-title.txt`
+- Style: `02-style.txt`
+- Text: `02-text.txt`
+
+## Short Summary
+Chorus English is fixed and the rap/bridge is simpler; overall feels more natural and singable.
+
+## Title Review
+Title: **Come to Bed Now**
+
+Still strong and direct.
+
+## Style Review
+Now specific and useful: BPM, roles, and production choices are clear.
+
+## Lyrics Review
+Big improvement: removed the worst unidiomatic phrasing. Rap is still slightly generic; could add one unique image.
+
+## Critical Listener Risks
+- Anti-cringe: intimacy lines need confident performance to avoid sounding blunt.
+- Genre purity: mixed pop-rock + rap needs tight cohesion.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.2 |  |
+| Style Specificity | 7.6 |  |
+| Genre Credibility | 6.4 |  |
+| Radio Accessibility | 7.1 |  |
+| Hook / Repetition Potential | 7.4 |  |
+| Lyric Clarity | 6.8 |  |
+| Lyric Originality | 5.6 |  |
+| Emotional Impact | 6.8 |  |
+| Anti-Cringe Safety | 6.4 |  |
+| Multilingual Accessibility | 7.0 |  |
+| Native English Naturalness | 6.6 |  |
+| Overall Song Potential | 6.9 |  |
+
+## Main Problems to Fix
+- Rap verse remains a bit generic.
+- Bridge ends on a vague phrase ('Not only things').
+- Could use a clearer prechorus lift.
+
+## Improvement Directions
+- Add one vivid image in the rap verse.
+- Rewrite last bridge line into a clearer emotional statement.
+- Style/arrangement: define the prechorus tension rise.

@@ -1,0 +1,49 @@
+# Review: Song 13
+
+## Files Reviewed
+
+- Title: `13-title.txt`
+- Style: `13-style.txt`
+- Text: `13-text.txt`
+
+## Short Summary
+Large improvement: removed forced hyphenation and the confusing 'work at home' line, added a clearer chorus thesis. Still needs a more distinctive lyrical twist to stand out.
+
+## Title Review
+
+Title: **Stand Alone (Don’t Fold)**
+
+Better than 'What's up' alone, but still slightly generic. The parenthetical could be dropped if you want a cleaner title.
+
+## Style Review
+Now concrete (tempo, theme, constraints) and less US-rap-coded, which helps match the EuroPulse context.
+
+## Lyrics Review
+Chorus is clearer and repeatable. Verses are more natural English and less preachy. Bridge is acceptable but still a bit generalized.
+
+## Critical Listener Risks
+- Risk of generic 'confidence advice' tone if production is too clean
+- Needs one memorable image or local detail
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.0 |  |
+| Style Specificity | 7.1 |  |
+| Genre Credibility | 6.6 |  |
+| Radio Accessibility | 6.8 |  |
+| Hook / Repetition Potential | 7.0 |  |
+| Lyric Clarity | 7.3 |  |
+| Lyric Originality | 5.9 |  |
+| Emotional Impact | 6.3 |  |
+| Anti-Cringe Safety | 6.7 |  |
+| Multilingual Accessibility | 7.4 |  |
+| Native English Naturalness | 7.1 |  |
+| Overall Song Potential | 6.8 |  |
+
+## Main Problems to Fix
+- Could use a stronger, more unique chorus hook phrase (beyond 'don't fold')
+
+## Improvement Directions
+- Add one vivid, specific image in verse 1 and one twist line in the bridge

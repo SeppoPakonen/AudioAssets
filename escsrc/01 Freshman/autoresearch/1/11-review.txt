@@ -1,0 +1,54 @@
+# Review: Song 11
+
+## Files Reviewed
+
+- Title: `11-title.txt`
+- Style: `11-style.txt`
+- Text: `11-text.txt`
+
+## Short Summary
+Best 'small song' in the folder: intimate, believable, and low-cringe. It is short, so it needs either a second hook variation or a bridge to feel complete.
+
+## Title Review
+
+Title: **Café After Curfew**
+
+`Café After Curfew` is evocative and matches the lyric world. Slightly niche, but memorable.
+
+## Style Review
+Clear and cohesive: tempo/mood/instrumentation match the lyric.
+
+## Lyrics Review
+Very clean, singable lines with simple repetition. It lands as a believable 'after hours' moment. Biggest weakness is brevity: only two verses and choruses; no extra lift.
+
+## Critical Listener Risks
+- Radio: may feel unfinished without a bridge or final twist
+- Title not used as a lyric hook
+- Needs one standout image line
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.8 |  |
+| Style Specificity | 7.5 |  |
+| Genre Credibility | 7.1 |  |
+| Radio Accessibility | 7.2 |  |
+| Hook / Repetition Potential | 7.0 |  |
+| Lyric Clarity | 8.1 |  |
+| Lyric Originality | 6.4 |  |
+| Emotional Impact | 7.0 |  |
+| Anti-Cringe Safety | 8.2 |  |
+| Multilingual Accessibility | 7.9 |  |
+| Native English Naturalness | 7.8 |  |
+| Overall Song Potential | 7.4 |  |
+
+## Main Problems to Fix
+- Too short / no bridge
+- Could use one signature image
+- Title isn't echoed in the lyric
+
+## Improvement Directions
+- Add a short bridge or a second chorus variation
+- Insert one vivid sensory detail to anchor the scene
+- Repeat the title phrase once in chorus/outro

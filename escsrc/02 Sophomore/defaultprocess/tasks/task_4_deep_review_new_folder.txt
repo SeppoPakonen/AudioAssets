@@ -1,0 +1,135 @@
+# Task 4: Deep Review of the Newly Improved Folder
+
+## Goal
+
+After Task 3 creates a new improved folder, review that new latest folder deeply.
+
+This task is similar to Task 1, but it must also pay attention to whether the rewrite actually improved the song.
+
+Find the highest numeric folder. This is **Folder A**.
+
+Review every song in Folder A.
+
+Create:
+
+- `<number>-review.txt`
+- `review.json`
+
+---
+
+## Inputs
+
+Read:
+
+- all root `.md` files
+- Folder A title/style/text files
+- Folder A notes files, if present
+
+Also find the previous numeric folder if it exists.
+
+If previous folder contains earlier reviews, notes, or rewrite options, use them for context.
+
+---
+
+## Review Requirements
+
+Use the same depth standard as Task 1.
+
+Do not write short reviews.
+
+The review must answer:
+
+- Is this version actually better?
+- Did it solve the earlier critical problems?
+- Did it create new problems?
+- Is the score increase earned?
+- Did the rewrite become too safe?
+- Did it preserve the original song's useful identity?
+- Does it now sound closer to a real radio candidate?
+
+---
+
+## Required Per-Song Sections
+
+Use this structure:
+
+```markdown
+# Deep Review: Song <number> — <title if available>
+
+## Files Reviewed
+
+## Relationship to Previous Version
+
+If previous version exists, summarize what appears to have changed.
+
+## Executive Critical Summary
+
+## Title Review
+
+## Style Prompt Review
+
+## Lyrics Review: Line-Level Critique
+
+## What Improved
+
+## What Got Worse or Stayed Weak
+
+## Best Lines and Assets to Preserve
+
+## Most Damaging Lines and Why They Fail
+
+## Listener Profile Stress Test
+
+## Radio Potential
+
+## Next Rewrite Strategy
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength |  |  |
+| Style Specificity |  |  |
+| Genre Credibility |  |  |
+| Radio Accessibility |  |  |
+| Hook / Repetition Potential |  |  |
+| Lyric Clarity |  |  |
+| Lyric Originality |  |  |
+| Emotional Impact |  |  |
+| Anti-Cringe Safety |  |  |
+| Multilingual Accessibility |  |  |
+| Native English Naturalness |  |  |
+| Rhyme / Sonic Wordplay |  |  |
+| Structure / Singability |  |  |
+| Overall Song Potential |  |  |
+
+## Final Verdict
+```
+
+---
+
+## JSON Output
+
+Create `review.json` using the same schema as Task 1.
+
+If previous folder `review.json` exists, include a comparison section:
+
+```json
+"comparison_to_previous_folder": {
+  "previous_folder": "N",
+  "previous_overall_score": 0.0,
+  "current_overall_score": 0.0,
+  "change": 0.0,
+  "summary": ""
+}
+```
+
+---
+
+## Constraints
+
+- Do not rewrite songs.
+- Do not create the next folder.
+- Do not make shallow reviews.
+- Do not score before critique.
+- Use English.

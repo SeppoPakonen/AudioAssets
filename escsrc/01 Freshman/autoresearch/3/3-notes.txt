@@ -1,0 +1,25 @@
+# Notes: Song 3
+
+## Source
+Improved from Folder A song `3`.
+
+## Main Review Problems Addressed
+- Felt generic ('hot night/bright light') and used too much filler.
+- Bridge added little.
+
+## What Changed
+- Title: kept (works as hook).
+- Style: added explicit rule to reduce filler ad-libs and to include a repeatable motif.
+- Lyrics: sharpened the scene with a signature object detail (velvet rope on wrist, lipstick-circled metro map) while keeping the same verse/chorus cadence.
+- Chorus: made the first line slightly more distinctive without changing the hook concept.
+- Bridge: replaced the weakest lines with a tighter, more tactile image.
+
+## Why This Should Score Better
+- Higher Lyric Originality and Emotional Impact due to stronger scene specificity.
+- Improved Native English Naturalness by removing some prompty phrasing.
+
+## Structure Preservation
+Preserved verse/pre/chorus pattern with a short bridge.
+
+## Remaining Risks
+- Still intentionally simple; needs production texture to avoid sounding too clean.

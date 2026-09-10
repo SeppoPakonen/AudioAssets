@@ -1,0 +1,50 @@
+# Review: Song 10
+## Files Reviewed
+
+- Title: `10-title.txt`
+- Style: `10-style.txt`
+- Text: `10-text.txt`
+
+## Short Summary
+Chorus is clearer (“here” not “near”), and the stairwell detail gives it a more lived-in after-hours feel.
+
+## Title Review
+
+Title: **Saints Don’t Stay Here**
+
+## Style Review
+
+Style is usable and constraint-based; it reads like an actionable brief rather than a generic prompt.
+
+## Lyrics Review
+
+Lyrics generally preserve a radio-friendly structure with clear chorus repetition; iteration improvements mainly target specificity and anti-cringe safety.
+
+## Critical Listener Risks
+- Still chant-forward; melody must carry identity
+- Don’t overplay the saints framing beyond the hook
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 8.1 |  |
+| Style Specificity | 8.2 |  |
+| Genre Credibility | 7.0 |  |
+| Radio Accessibility | 7.3 |  |
+| Hook Repetition Potential | 7.6 |  |
+| Lyric Clarity | 7.8 |  |
+| Lyric Originality | 6.9 |  |
+| Emotional Impact | 6.8 |  |
+| Anti Cringe Safety | 6.9 |  |
+| Multilingual Accessibility | 7.6 |  |
+| Native English Naturalness | 7.4 |  |
+| Overall Song Potential | 7.5 |  |
+
+## Main Problems to Fix
+
+- Most remaining risk is 'replaceability': needs a signature melodic/production moment to feel unique.
+
+## Improvement Directions
+
+- If iterating again, add 1 more unique object/place image and consider trimming any weakest bridge/verse line.

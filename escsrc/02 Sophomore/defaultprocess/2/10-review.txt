@@ -1,0 +1,63 @@
+# Deep Review: Song 10 — Nothing Lights Up
+
+## Files Reviewed
+
+- Title: `10-title.txt`
+- Style: `10-style.txt`
+- Text: `10-text.txt`
+- Notes: `10-notes.txt`
+
+## Relationship to Previous Version
+
+Folder `2` replaces the incomplete title and removes unclear, harsh self-insult stacking. It keeps the lonely phone/app atmosphere and turns the chorus into a clean hook phrase.
+
+## Executive Critical Summary
+
+This is now emotionally safer and more relatable. The chorus is repeatable and idiomatic. The song still sits in a bleak space without a turning point, which can reduce replay on radio, but as an album cut it’s strong.
+
+## Title Review
+
+Much stronger and hook-derived.
+
+## Style Prompt Review
+
+Aligned and actionable.
+
+## Lyrics Review: Line-Level Critique
+
+Intro is tight and modern. Verse 1 is simple and effective. Chorus is strong; the repeated “right now” is good for emphasis, but could be varied once for lift.
+
+Verse 2’s “typed one bio, then I hid from the light” is a strong, modern specific line.
+
+## What Improved
+
+- Clarity and listener comfort.
+- Hookability via title/chorus alignment.
+
+## What Stayed Weak
+
+- Lacks a small “try again” turn for replay optimism.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 7.4 | Hookable. |
+| Style Specificity | 7.0 | Clear. |
+| Genre Credibility | 7.0 | Fits unplugged sad-pop. |
+| Radio Accessibility | 7.0 | Clear and simple. |
+| Hook / Repetition Potential | 7.2 | Strong chorus phrase. |
+| Lyric Clarity | 7.6 | Very clear. |
+| Lyric Originality | 6.2 | Familiar topic; good details. |
+| Emotional Impact | 7.6 | Honest sadness. |
+| Anti-Cringe Safety | 7.4 | Much safer. |
+| Multilingual Accessibility | 7.0 | Simple. |
+| Native English Naturalness | 7.3 | Natural. |
+| Rhyme / Sonic Wordplay | 5.7 | Not central. |
+| Structure / Singability | 7.2 | Sings well. |
+| Overall Song Potential | 7.6 | Strong with optional lift addition. |
+
+## Final Verdict
+
+Rewrite succeeded; strong album cut.
+
