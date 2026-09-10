@@ -2,3 +2,4 @@ tmp/**
 bin/**
 .kilo/**
 **/undo_*/
+*.kate-swp
