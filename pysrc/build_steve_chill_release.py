@@ -157,21 +157,31 @@ def main() -> int:
     seen_titles = set()
     for wav, playlist_path, playlist, track, (start, end), index, doc in plans:
         title = track.get("title", f"Track {index}")
+        album_number, _ = wav_key(wav)
+        album_dirs = [p for p in (args.audio_assets / "escsrc").iterdir()
+                      if p.is_dir() and p.name.startswith(f"{album_number:02d} ")
+                      and not p.name.lower().endswith(" trash") and not p.name.startswith(".")]
+        if len(album_dirs) != 1:
+            raise RuntimeError(f"Expected one album directory for {wav.name}: {album_dirs}")
+        album_name = album_dirs[0].name
         base_name = f"Steve Chill - {safe_name(title)}.mp3"
         output_name = release_name(track, wav, index, base_name in duplicate_bases)
         if output_name in seen_titles:
             raise RuntimeError(f"Duplicate release filename: {output_name}")
         seen_titles.add(output_name)
-        mp3 = audio_dir / output_name
-        temp_wav = tmp_dir / f"{index:03d} - {safe_name(title)}.wav"
+        mp3 = audio_dir / album_name / output_name
+        lyric_file = lyrics_dir / album_name / f"{safe_name(title)}.md"
+        mp3.parent.mkdir(parents=True, exist_ok=True)
+        lyric_file.parent.mkdir(parents=True, exist_ok=True)
+        temp_wav = tmp_dir / f"{wav.stem}-{index:03d} - {safe_name(title)}.wav"
         subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", str(start), "-to", str(end),
                         "-i", str(wav), "-ar", "44100", "-ac", "2", "-c:a", "pcm_s16le", str(temp_wav)], check=True)
         subprocess.run(["lame", "--silent", "-V0", "--resample", "44.1", str(temp_wav), str(mp3)], check=True)
         lyric = lyrics_from_md(doc)
-        lyric_file = lyrics_dir / f"{safe_name(title)}.md"
         lyric_file.write_text(doc.read_text(encoding="utf-8") if doc else f"# {title}\n\n## Lyrics (EN)\n\n```\n{lyric}\n```\n", encoding="utf-8")
-        release_tracks.append({"title": title, "audio": f"audio/{mp3.name}", "lyrics": f"lyrics/{lyric_file.name}",
-                               "url": track.get("url", ""), "playlist": playlist.get("title", ""), "style": track.get("genre", "")})
+        release_tracks.append({"title": title, "album": album_name, "audio": f"audio/{album_name}/{mp3.name}",
+                               "lyrics": f"lyrics/{album_name}/{lyric_file.name}", "url": track.get("url", ""),
+                               "playlist": playlist.get("title", ""), "style": track.get("genre", "")})
     (metadata_dir / "tracks.json").write_text(json.dumps(release_tracks, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (args.output / "index.html").write_text(make_html(release_tracks), encoding="utf-8")
     print(f"Release written to {args.output}")
@@ -180,7 +190,12 @@ def main() -> int:
 
 def make_html(tracks: list[dict]) -> str:
     cards = []
+    current_album = None
     for track in tracks:
+        album = track["album"]
+        if album != current_album:
+            cards.append(f'<h1>{html.escape(album)}</h1>')
+            current_album = album
         title = html.escape(track["title"])
         audio = html.escape(track["audio"])
         lyrics = html.escape(track["lyrics"])
