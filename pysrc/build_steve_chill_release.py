@@ -24,6 +24,13 @@ def safe_name(value: str) -> str:
     return re.sub(r"[^A-Za-z0-9._ -]+", "_", value).strip(" .")
 
 
+def release_name(track: dict, wav: Path, index: int, duplicate: bool) -> str:
+    name = f"Steve Chill - {safe_name(track.get('title', 'Track'))}"
+    if duplicate:
+        name += f" ({wav.stem}-{index:03d})"
+    return name + ".mp3"
+
+
 def wav_key(path: Path) -> tuple[int, int]:
     match = re.match(r"SC(\d+)v(\d+)\.wav$", path.name, re.I)
     if not match:
@@ -105,8 +112,12 @@ def main() -> int:
     parser.add_argument("--noise", default="-50dB")
     parser.add_argument("--silence", type=float, default=1.5)
     parser.add_argument("--apply", action="store_true")
+    parser.add_argument("--clean", action="store_true")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
+    if args.apply and args.clean:
+        for name in ("audio", "lyrics", "metadata"):
+            shutil.rmtree(args.output / name, ignore_errors=True)
     docs = read_song_docs(args.audio_assets)
     plans = []
     errors = []
@@ -129,25 +140,33 @@ def main() -> int:
     if errors:
         print(f"Unresolved WAV/playlist mappings: {len(errors)}")
         return 2
+    base_names = [f"Steve Chill - {safe_name(track.get('title', f'Track {index}'))}.mp3"
+                  for _, _, _, track, _, index, _ in plans]
+    duplicate_bases = {name for name in base_names if base_names.count(name) > 1}
     if not args.apply:
         print("Dry run only; use --apply to create the release.")
         return 0
     audio_dir = args.output / "audio"
     lyrics_dir = args.output / "lyrics"
     metadata_dir = args.output / "metadata"
+    tmp_dir = args.music / "tmp" / "Steve Chill - All Demos 2026-09"
     for directory in (audio_dir, lyrics_dir, metadata_dir):
         directory.mkdir(parents=True, exist_ok=True)
+    tmp_dir.mkdir(parents=True, exist_ok=True)
     release_tracks = []
     seen_titles = set()
     for wav, playlist_path, playlist, track, (start, end), index, doc in plans:
         title = track.get("title", f"Track {index}")
-        output_name = f"Steve Chill - {safe_name(title)}.mp3"
+        base_name = f"Steve Chill - {safe_name(title)}.mp3"
+        output_name = release_name(track, wav, index, base_name in duplicate_bases)
         if output_name in seen_titles:
             raise RuntimeError(f"Duplicate release filename: {output_name}")
         seen_titles.add(output_name)
         mp3 = audio_dir / output_name
+        temp_wav = tmp_dir / f"{index:03d} - {safe_name(title)}.wav"
         subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", str(start), "-to", str(end),
-                        "-i", str(wav), "-ar", "44100", "-codec:a", "libmp3lame", "-q:a", "0", str(mp3)], check=True)
+                        "-i", str(wav), "-ar", "44100", "-ac", "2", "-c:a", "pcm_s16le", str(temp_wav)], check=True)
+        subprocess.run(["lame", "--silent", "-V0", "--resample", "44.1", str(temp_wav), str(mp3)], check=True)
         lyric = lyrics_from_md(doc)
         lyric_file = lyrics_dir / f"{safe_name(title)}.md"
         lyric_file.write_text(doc.read_text(encoding="utf-8") if doc else f"# {title}\n\n## Lyrics (EN)\n\n```\n{lyric}\n```\n", encoding="utf-8")
@@ -166,8 +185,16 @@ def make_html(tracks: list[dict]) -> str:
         audio = html.escape(track["audio"])
         lyrics = html.escape(track["lyrics"])
         cards.append(f'<article><h2>{title}</h2><audio controls preload="none" src="{audio}"></audio>'
-                     f'<p><a href="{lyrics}">Lyrics and metadata</a></p></article>')
-    return "<!doctype html>\n<html lang=\"en\"><meta charset=\"utf-8\"><title>Steve Chill - All Demos 2026-09</title>\n" + "\n".join(cards) + "\n</html>\n"
+                     f'<details><summary>Lyrics and metadata</summary><pre data-source="{lyrics}">Loading...</pre></details></article>')
+    script = """<script>
+for (const pre of document.querySelectorAll('pre[data-source]')) {
+  fetch(pre.dataset.source).then(r => r.text()).then(text => {
+    const blocks = [...text.matchAll(/## Lyrics(?: \\d+)?[\\s\\S]*?```([\\s\\S]*?)```/g)];
+    pre.textContent = blocks.map(m => m[1].trim()).join('\\n\\n');
+  }).catch(error => { pre.textContent = String(error); });
+}
+</script>"""
+    return "<!doctype html>\n<html lang=\"en\"><meta charset=\"utf-8\"><title>Steve Chill - All Demos 2026-09</title>\n" + "\n".join(cards) + script + "\n</html>\n"
 
 
 if __name__ == "__main__":
