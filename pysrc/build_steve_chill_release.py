@@ -11,6 +11,9 @@ import shutil
 import subprocess
 from pathlib import Path
 
+def is_excluded_track(track: dict) -> bool:
+    return track.get("title", "").lower().startswith("vakiotallennus")
+
 
 def norm(value: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", value.lower().replace("’", "'"))
@@ -116,7 +119,7 @@ def main() -> int:
             print(f"ERROR: {error}")
             continue
         segments = silence_segments(wav, args.noise, args.silence)
-        tracks = playlist["tracks"]
+        tracks = [track for track in playlist["tracks"] if not is_excluded_track(track)]
         print(f"{wav.name}: {len(segments)} segments, {len(tracks)} playlist tracks")
         if len(segments) != len(tracks):
             print(f"  WARNING: using {min(len(segments), len(tracks))}; extra/missing items are not guessed")
