@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2008 radio-ready eurodance / trip-hop / ska / goodnight trance, C Major, 128 BPM, No square waves, no saw waves: use clean sine leads, FM-sine plucks, glassy FM arps, bell-like tones, smooth metallic harmonics, Four-on-floor kick, crisp snare/claps, sharp hats, smoky trip-hop breaks, light ska offbeat bounce, warm sidechained FM bass, Space echoes, shimmer trails, airy pads, gentle trance gates, risers, soft downlifters, Female rapping close in verses, wide catchy chorus, Bright, starry, glossy, slightly nostalgic, calming but danceable, with 2008 radio-club polish
 ```
 
 ### Lyrics

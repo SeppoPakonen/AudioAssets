@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Reggae
+2008 dark acoustic eurodance trip hop ska reggae alt pop c major 120 bpm more organic than electronic but still polished and club aware acoustic guitar Reggae, Ska, Rock, Pop Rock stabs muted rhythmic strums hand percussion crisp dry snare clap smoky trip hop breakbeats warm upright electric bass with sidechain like pulse sine fm synths only as subtle space shimmer bell tones and soft cosmic echoes female lead close and controlled in verses wider catchy chorus with doubles and male adlibs dub delay flickers dry tight mix minimal reverb sleek sly sensual nocturnal radio ready elegant on top and earthy underneath
 ```
 
 ### Lyrics

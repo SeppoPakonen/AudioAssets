@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2011 dark Eurodance / trip-hop / ska-reggae alt-EDM, G Major, 120 BPM, Sleek, sly, nocturnal, polished, Bossa/electronic lounge remains secondary as smooth rhythmic DNA, Nylon-string jazz chords become syncopated offbeat guitar chops and melodic pluck motifs, Fretless root-fifth bass becomes warm sidechained mono bass with subtle slides, Shaker and clave become crisp hats, woodblock ticks, clipped claps, smoky breakbeats, soft four-on-floor kick, Call-response between guitar motif and filtered pad swells, Add glossy plucks, dark trance pads, dub-delay flickers, Female lead close in verses, wide catchy chorus
 ```
 
 ### Lyrics

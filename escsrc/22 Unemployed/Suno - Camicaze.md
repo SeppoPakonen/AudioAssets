@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Cinematic Piano Ballad
+2019 dark cinematic piano ballad / classical-pop / soft Eurodance, G Major, 128 BPM feel, Male lead vocal: close, warm, controlled in verses, wide emotional chorus with soft doubles, Piano leads: driving 16th-note arpeggio pattern replaces acoustic strumming; clean guitar lead becomes delicate piano/violin counterline with light delay-like echo, Partial classical layer: tender cellos, solo strings, soft harp flourishes, Synth bass gives gentle steady pulse, Drums are very soft: light kick, brushed snare, subtle hats, Alternates melodic piano-led sections and fuller orchestral lifts, Polished, romantic, bittersweet, radio-ready
 ```
 
 ### Lyrics

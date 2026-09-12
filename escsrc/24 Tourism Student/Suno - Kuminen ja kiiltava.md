@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2020 radio-ready civic campaign anthem / trip-hop / ska-reggae / folk-pop game soundtrack, G Major, 110 BPM, 4/4, Hopeful, playful, stage-ready, mutta ei lastenlaulumainen, Bright plucked acoustic guitar plays syncopated rhythmic patterns with percussive strums between chord changes, Recorder/wooden flute carries staccato call-response melody with trills, grace notes, and catchy high-register hooks, Tambourine accents offbeats; add crisp snare/clap, soft kick, light hats, subtle smoky break texture, Warm rounded bass supports roots, Gentle dub-delay flickers and shimmer pads lift transitions, Polished, memorable, optimistic, human, radio-clean
 ```
 
 ### Lyrics

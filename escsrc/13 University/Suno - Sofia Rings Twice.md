@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2010 dark Eurodance / trip-hop / cyber-trance / brostep alt-EDM, E Major, 128 BPM, 4/4, No acoustic instruments, Pop-rock remains only as energy: palm-muted riff becomes rhythmic synth/guitar stabs; power chords become wide saw-pad hits, Punchy four-on-floor kick, crisp snare/clap, 16th hats, smoky breaks, sidechained synth bass, gated trance pads, sawtooth lead hook, filtered arps, white-noise risers, snare rolls, Light brostep: wobble fills, growl answers, brief half-time drop moments, male vocal close and mysterious, wide dramatic chorus, Dry glossy cyber-noir mix
 ```
 
 ### Lyrics
@@ -78,4 +78,5 @@ I’m on the line by two rings still
 [Outro, male singing]
 Sofia rings
 Steve stays Chill
+
 ```

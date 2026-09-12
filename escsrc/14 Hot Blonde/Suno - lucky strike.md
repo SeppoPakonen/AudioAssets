@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2011 dark Eurodance / trip-hop / electro-funk alt-EDM, E minor, 110 BPM, Funk-rock remains secondary as groove DNA, Syncopated slap bass becomes the melodic lead, with thumb pops, ghost notes, and edgy sidechained sub support, Wah guitar becomes filtered rhythmic synth/guitar scratches and staccato chops, Tight dry kick, crisp snare, sharp hats, clipped claps, smoky trip-hop breaks, Bright organ stabs, glossy pluck hooks, gated pads, risers, downlifters, subtle wobble fills, Dry minimal-reverb mix, tight low end, sleek, sly, rhythmic, club-ready
 ```
 
 ### Lyrics

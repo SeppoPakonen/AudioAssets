@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2026 radio-ready eurodance / trip-hop / ska, E minor, 120 BPM, Primary style is sleek club-pop with dusty trip-hop swing and light ska offbeat bounce; hard rock remains secondary, Four-on-floor kick, dry punchy snare, tight hats, clipped claps, warm distorted-style synth bass following riff roots, syncopated low-register chug translated into gritty synth/guitar-like stabs, higher-register double-stop accents as short rave hooks, Repeating four-bar phrase with drum-fill variation every eighth bar, Airy pads, dark arps, subtle breakbeats, polished dry mix, minimal reverb, Heavy but danceable, modern, sly, club-ready
 ```
 
 ### Lyrics

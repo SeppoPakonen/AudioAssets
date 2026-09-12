@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/e3df0124-2c28-4251-863e-71ec22a7f971
 - Playlist: Steve Chill - 10 v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:52
 
 ### Production/Style
 
 ```
-Folk-Rock
+1974 studio-dry folk-rock groove with tight syncopation, raw close-miked steel acoustic guitar, and punchy electric bass locked to a lean kick pattern, Minimal overdubs, no harmonies, no sweetening, no polish—just dry room tone, woody strums, and slightly forward midrange for an immediate, unvarnished feel
 ```
 
 ### Lyrics
@@ -122,4 +122,5 @@ Afterhours angels
 Your halo made me whole
 Afterhours angels
 Love / took / hold
+
 ```

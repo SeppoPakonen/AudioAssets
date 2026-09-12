@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2026 radio-ready eurodance / trip-hop / ska, 120 BPM, 4/4, Primary style is sleek club-pop with dusty trip-hop swing and light ska offbeat bounce; bossa nova remains secondary, Four-on-floor kick, crisp dry snare/clap, shaker, woodblock ticks, warm sub bass using root-fifth movement, Syncopated nylon-guitar feel translated into muted synth/guitar stabs and plucked melodic phrases, Call-and-response between rhythm stabs and bright lead hook, Airy pads, soft arps, subtle breaks, dry polished mix, minimal reverb, Smooth, sunny, elegant, danceable, modern
 ```
 
 ### Lyrics

@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/cccb568f-e7bf-4676-a17d-e9303be1d964
 - Playlist: Steve Chill - 29 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 4:29
 
 ### Production/Style
 
 ```
-Roots Rock
+Texas roots rock at 104 BPM, driven by syncopated electric bass and tight room-free kick-snare; steel-string chokes, lightly overdriven Telecaster fills, close conversational male lead with restrained doubles, dry tape saturation and brief spring accents
 ```
 
 ### Lyrics

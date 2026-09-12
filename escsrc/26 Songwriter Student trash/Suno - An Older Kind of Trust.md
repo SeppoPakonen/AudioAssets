@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-1974 Relaxed Minimal Folk-Soul / Acoustic Hip-Hop / RnB
+1974 relaxed minimal folk-soul / acoustic hip-hop / RnB
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk
+Acoustic folk instrumental, Two acoustic guitars perform a complex fingerstyle arrangement, One guitar provides a steady alternating bass line in quarter notes while the other plays syncopated melodic lines and hammer-on ornaments, The piece features percussive body taps on the guitar soundboard, The tempo is 110 BPM in 4/4 time, The arrangement uses open-string drones and frequent slides between chords, The production is dry with minimal reverb, emphasizing the natural resonance of the acoustic instruments, Male vocalist
 ```
 
 ### Lyrics

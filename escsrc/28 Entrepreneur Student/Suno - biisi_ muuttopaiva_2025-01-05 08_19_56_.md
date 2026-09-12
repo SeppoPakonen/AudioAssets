@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / melancholic acoustic duet, 105 BPM, 4/4, Vintage analog studio feel, dry and intimate, Human whistling carries a syncopated folk-inflected melody with slides, trills, and breathy fragility, doubled by fingerpicked steel-string acoustic guitar, Lead guitar uses steady alternating thumb bass, high-string melodic flourishes, hammer-ons, pull-offs, and subtle slides, Second acoustic guitar provides rhythmic accompaniment with percussive palm mutes on the backbeat and warm chord support, No drums, no bass, no extra layers, Natural room tone, string squeaks, human timing, quietly radio-ready
 ```
 
 ### Lyrics

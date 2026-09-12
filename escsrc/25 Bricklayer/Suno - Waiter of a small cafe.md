@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2022 radio-ready trip-hop / ska-reggae / R&B-funk acoustic alt-pop, C Major, 140 BPM, 4/4, Bright, clean, hook-first production with dry close mix, No chiptune, no synthetic leads, Fast melodic DNA becomes acoustic lead motifs: mandolin, nylon-string guitar, flute, or accordion playing rapid arpeggiated runs, trills, vibrato-like ornaments, and pitch-slide-style grace notes, Rhythm section uses offbeat acoustic guitar chops, muted funk strums, warm electric or upright bass driving fast chord-root motion, punchy acoustic drums, crisp snare, sharp hats, handclaps, shaker, and subtle smoky breakbeat feel, Male lead optional: close soulful verses, wide catchy chorus with doubles and agile adlibs, Polished, organic, energetic, radio-ready
 ```
 
 ### Lyrics

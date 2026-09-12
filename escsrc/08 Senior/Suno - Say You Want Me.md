@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Reggae
+2008 dark acoustic eurodance trip hop ska reggae alt pop 140 bpm 4 4 organic reinterpretation of chiptune acoustic guitar Reggae, Ska, Rock, Pop Rock stabs and fast plucked motifs replace square leads warm driving bass replaces pulse bass crisp dry snare clap and tight kick replace noise channel percussion upper melody uses syncopated rapid arps vibrato like ornaments and chromatic passing tones played by plucked acoustic string textures simple triadic progressions smoky trip hop breaks dub delay flickers hand percussion subtle sine fm shimmer only as space female lead close in verses wider catchy chorus dry tight mix minimal reverb sly nocturnal radio ready
 ```
 
 ### Lyrics

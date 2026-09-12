@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Hard EDM
+2020 hard EDM / slav-style parody techno / industrial hardbass, E minor, 150 BPM, 4/4, Aggressive, comic-serious, oversized, stadium-ridiculous in the right way, Hard four-on-floor kick, distorted donk bass, gritty reese sub, sharp gated snare/clap, metallic percussion, machine-like hats, Repetitive two-note riff becomes brutal rave-stab hook with syncopated industrial guitar-style distortion, High resonant lead plays staccato descending melody, deliberately catchy and slightly absurd, Add siren risers, hard mutes, shout chants, crowd call-response, vodka-fueled workout energy without naming brands, Female or male hype vocal: short shouted phrases, deadpan attitude, big gang chorus, Dry loud mix, dirty edges, hard, funny, menacing, dancefloor-ready
 ```
 
 ### Lyrics

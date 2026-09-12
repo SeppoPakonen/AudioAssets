@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2026 radio-ready eurodance / trip-hop / ska, G Major, 128 BPM, Primary style is sleek club-pop with dusty trip-hop swing and light ska offbeat bounce; pop-rock remains secondary, Four-on-floor kick, crisp snare, tight eighth-note hats, clipped claps, warm pumping sub bass, airy synth pads, bright arps, piano-house stabs, melodic synth lead bridge, Electric guitar only as subtle clean palm-muted verse texture and light power-chord chorus accent, not dominant, Linear arrangement, strong hook-first chorus, polished dry mix with short controlled ambience, Bright, energetic, melodic, modern, slightly sly
 ```
 
 ### Lyrics

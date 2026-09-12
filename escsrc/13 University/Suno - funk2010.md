@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2010 German Eurodance / dream trance, C Major, 120 BPM, 4/4, Bossa jazz remains secondary as groove and harmony, Nylon-string guitar plays syncopated jazz chords and soft melodic fills, Upright-style bass keeps two-beat motion with chromatic passing tones, Brushes, rimshot on 4, steady hi-hat pulse, shaker 16ths, soft four-on-floor kick, crisp claps, Add gentle gated pads, sine/FM trance lead, hands-up arps, smooth risers, warm chorus lift, Dry clean mix, minimal reverb, nostalgic, sunny, elegant, danceable
 ```
 
 ### Lyrics

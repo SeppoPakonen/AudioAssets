@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk
+Acoustic folk instrumental featuring solo fingerstyle acoustic guitar, The performance utilizes a combination of percussive body hits on the guitar soundboard, alternating bass patterns, and melodic hammer-ons and pull-offs, The tempo is 105 BPM in the key of G Major, The guitar tone is bright and intimate with close-mic positioning, capturing the sound of fingers sliding across the strings, The arrangement alternates between steady eighth-note thumb patterns and syncopated melodic flourishes
 ```
 
 ### Lyrics

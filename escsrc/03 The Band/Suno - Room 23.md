@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/4687106a-26c4-47d8-b134-479de0f4d61d
 - Playlist: Steve Chill - 3 - v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:26
 
 ### Production/Style
 
 ```
-Studio-Rock
+1974 dry studio-rock groove with tight syncopation, wiry electric bass, steel-string acoustic guitar accents, and Texas vocal dialect phrasing, Low baritone male lead vocal, dark and close-miked, with a relaxed chest-register delivery and very little upper-register push, Punchy backbeat, close-miked snare, dry room tone, crisp pick attack, and subtle tape saturation, Lean, head-nod pulse with understated swagger, restrained dynamics, and an emotional peak held at half volume rather than belted
 ```
 
 ### Lyrics

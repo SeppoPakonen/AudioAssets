@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2014 sad cinematic Eurodance / trip-hop / smooth jazz surf-pop, G Major, 145 BPM, 4/4, Surf rock remains as bright hook DNA, but mood is filmic and bittersweet, Twangy staccato guitar melody becomes mournful piano/pluck hook with light spring-like shimmer, Rhythmic guitar stabs become muted EP/piano chops, Rounded bass becomes warm sidechained mono bass following kick, Tight kick, crisp snare, active hats, crash-style cinematic accents, soft claps, smoky breaks, Add tender piano, distant strings, sax-like synth lead, dark pads, Repetitive upbeat hook, glossy, emotional, fast but heartbroken
 ```
 
 ### Lyrics

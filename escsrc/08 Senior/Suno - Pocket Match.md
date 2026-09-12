@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Reggae
+2008 dark acoustic eurodance trip hop ska reggae alt pop c major 160 bpm 4 4 organic reinterpretation of chiptune fast acoustic string plucks replace square leads mandolin banjo style picking creates rapid arps and bright counter melodies warm short decay bass replaces pulse accompaniment crisp dry snare clap and tight kick replace noise bursts lead line is fast syncopated with vibrato like ornaments pitch slide style acoustic bends and timbral variation from muted vs open plucks smoky trip hop breaks reggae Reggae, Ska, Rock, Pop Rock stabs dub delay flickers subtle sine fm shimmer dry tight mix minimal reverb nocturnal energetic radio ready
 ```
 
 ### Lyrics

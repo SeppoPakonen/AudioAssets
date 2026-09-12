@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Electronic Trip-Hop
+2022 radio-ready electronic trip-hop / ska-reggae / Slavic melancholic eurodance, 92 BPM, 4/4, No R&B-funk, no jazz, Slow, nocturnal, bittersweet, cold but catchy, Deep rounded sub bass pulses under a tight slow kick, crisp snare/clap, sharp hats, and smoky trip-hop break groove, Offbeat ska-reggae guitar chops stay minimal and dry, like small cuts of rhythm, Lead hook: melancholic Slavic-style minor melody on glossy FM pluck / accordion-like synth, with sighing bends and simple memorable phrasing, Cold shimmer pads, choir-like background layers, dub-delay flickers, wide chorus lift, Male lead vocal: close, low, emotional verses; broad bittersweet chorus with doubles and restrained harmonies, Polished, dramatic, radio-ready
 ```
 
 ### Lyrics

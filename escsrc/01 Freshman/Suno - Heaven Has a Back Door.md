@@ -2,6 +2,23 @@
 
 ## Version 1
 - Source: Suno
+- URL: https://suno.com/song/46a163e6-9af2-4aa4-b5a1-0c54e34a2254
+- Playlist: Steve Chill - 1 - v2 by @oulupoko | Suno
+- Date:
+- Duration:
+
+### Production/Style
+
+```
+Quiet 1974 studio-dry studio rock groove at a hushed tempo, with syncopated electric bass, muted snare taps, brushed rim clicks, and understated acoustic upright piano carrying the pulse, Dry room mics, no reverb wash, intimate Texas vocal dialect in close harmony, sparse arrangement, restrained tension throughout
+```
+
+### Lyrics
+See Lyrics 1.
+
+
+## Version 2
+- Source: Suno
 - URL: https://suno.com/song/6dda2017-b3c3-40db-adac-05b118714525
 - Playlist: Steve Chill - 1 by @oulupoko | Suno
 - Date: May 3
@@ -10,7 +27,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+90s trip-hop meets ska-pop and dark eurodance: smoky breakbeats, skanking offbeat guitar, subby dub bass, ghostly organ stabs, brass hooks, neon-club atmosphere, seductive sacred imagery, nocturnal vocals, half-whispered verses and an anthemic chant chorus, Mood: dangerous, devotional, stylish, cinematic, danceable, slightly blasphemous but never parody, Think altar lights, velvet sin, prayer-call hooks, midnight redemption, and a chorus built for radio repetition
 ```
 
 ### Lyrics

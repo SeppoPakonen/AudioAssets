@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Brostep
+2026 radio-ready brostep / dubstep / trip-hop / dry EDM, 120 BPM, tight dry mix, no reverb, no delay, no echo, Bright intimate female lead vocal, close-mic, fragile but confident, almost in the listener’s ear, Punchy live drums blended with dusty breakbeats, dry snare, crisp claps, shuffled hats, firm four-on-the-floor kick, deep controlled bass guitar and pumping sub, Choppy clean electric guitar, palm-muted verse riffs, clipped piano-house stabs, short bright arps, dry pluck hooks, restrained supersaw accents used like punctuation, never wash, Verse sparse and tense; chorus wider through doubles, harmonies, bass lift and eurodance lead hook, not ambience, Slightly off-grid groove, back-leaning snare, bittersweet major/minor lift, Glossy but bone-dry, flirtatious, sunlit, lean, hook-first, with pop-rock bite, trip-hop pocket and eurodance sparkle
 ```
 
 ### Lyrics

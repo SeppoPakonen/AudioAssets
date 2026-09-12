@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Cinematic EDM (Orchestral EDM)
+2012 cinematic spy-theme Eurodance / orchestral EDM, G minor, 128 BPM, Very different from straight club style: big orchestra dominates, with dark Bond-like elegance, danger, and glamour, Full strings, tremolo violins, dramatic brass stabs, timpani hits, harp glissandi, cinematic percussion, grand piano accents, EDM stays underneath: punchy four-on-floor kick, tight mono sub bass, crisp claps, risers, downlifters, subtle sidechain, Add spy-noir chord turns, minor-major tension, sweeping chorus lift, seductive female lead, huge dramatic hook, Polished, glossy, expensive, theatrical, nightclub-meets-film-trailer energy
 ```
 
 ### Lyrics

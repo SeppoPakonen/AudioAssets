@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Romantic Orchestral Pop
+2020 radio-ready romantic orchestral pop / cinematic soft rock, G Major, 128 BPM, 4/4, Warm, polished, hopeful, easy to sing along, Piano and clean guitars share the main four-bar hook: gentle verse pulses, bright chorus strums, soft delayed lead lines, Warm bass follows the kick with steady root motion, Drums are present but smooth: punchy soft kick, crisp snare/clap, gentle hats, tasteful cymbal lifts, Lush strings, subtle brass swells, shimmer pads, and piano arpeggios give film-score romance without losing pop clarity, male lead vocal close in verses, wide heartfelt chorus with doubles and harmonies, Radio-clean, emotional, uplifting, memorable
 ```
 
 ### Lyrics

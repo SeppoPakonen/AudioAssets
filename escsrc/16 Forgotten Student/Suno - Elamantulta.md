@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Cinematic Synth-Pop
+2013 cinematic romantic synth-pop / orchestral EDM, C Major, 120 BPM, Elegant British art-pop polish meets sunny 60s-style vocal harmony warmth, Smooth male lead, airy stacked backing vocals, bittersweet major-key optimism, clean melodic hooks, Bright synth chords, celesta/FM-bell lead, grand piano stabs, warm sidechained sub, soft four-on-floor kick, gated snare, crisp hats, Lush strings, tender cellos, harp glissandi, soft brass swells, glowing pads, smooth risers, Pizzicato/piano eighth-note pulse replaces guitar rhythm, Romantic, coastal, futuristic, glossy, nostalgic, uplifting
 ```
 
 ### Lyrics

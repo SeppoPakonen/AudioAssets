@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2008 dark Eurodance / trip-hop / ska-reggae alt-pop, G Major, 128 BPM, Pop-rock remains secondary as bright upbeat guitar energy, Clean palm-muted eighth-note guitar patterns in verses, overdriven power-chord hits in transitions and choruses, Staccato synth lead becomes glossy pluck hook with piano stabs and ska-horn answers, Driving eighth-note bass follows kick with warm sidechain, Punchy kick, crisp snare/clap on 2 and 4, steady hats, smoky trip-hop breaks, muted offbeat guitar chops, dub-delay flickers, risers, downlifters, Female lead close in verses, wide catchy chorus, Dry glossy mix, sleek, sly, danceable
 ```
 
 ### Lyrics
@@ -76,4 +76,5 @@ You move my way
 Come play
 Don’t say
 One more wrong right way
+
 ```

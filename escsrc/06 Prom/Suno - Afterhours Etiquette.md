@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Glitch Dubstep/Brostep
+2026 radio-ready hybrid: 50% glitch dubstep/brostep, 50% eurodance / trip-hop / ska, G Major, 120 BPM, 4/4, Main accompaniment is acoustic guitar, heavily glitched: chopped strums, stutters, reverse slices, granular edits, pitch jumps, rhythmic gating, percussive clicks, Verses use very fast English rap with a monotone rap-sung cadence, independent from the main melody, no sung verse topline, Chorus opens into simple singalong hook, Four-on-floor kick blended with half-time brostep drops, tight dry snare, crisp claps, wobble bass, growls, chopped vocal FX, subtle breaks, light ska offbeat stabs, Dry polished mix, minimal reverb, sharp transients, catchy, aggressive but mainstream
 ```
 
 ### Lyrics

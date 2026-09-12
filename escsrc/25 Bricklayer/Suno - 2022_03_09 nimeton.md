@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / acoustic hip-hop whistling instrumental, 112 BPM, 4/4, Vintage dry room feel, sparse and close, Solo human whistle carries a bright syncopated folk melody with wide interval jumps, frequent trills, clean non-vibrato tone, and occasional breathy attacks, Handclaps hit beats 2 and 4 like a dry backbeat; sharp finger snaps add tight hip-hop-style subdivision and swing, No guitar, no bass, no drums, no extra layers, Minimalist, tactile, loopable, warm, human, quietly radio-ready
 ```
 
 ### Lyrics

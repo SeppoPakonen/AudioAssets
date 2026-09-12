@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/4ee0dd77-a684-4884-b931-b79af701248d
 - Playlist: Steve Chill 8 - v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:34
 
 ### Production/Style
 
 ```
-Rock
+Studio-dry 1974 rock groove with tight syncopation, punchy electric bass locked to the kick, and percussive steel acoustic guitar chanks, Half-volume emotional peak keeps the arrangement restrained but tense, with raw Texas-dialect lead vocals front and center, close-miked drums, minimal room tone, and a rough analog tape edge
 ```
 
 ### Lyrics

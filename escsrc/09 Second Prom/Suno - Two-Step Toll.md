@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2008 romantic Eurodance rap / trip-hop rap / reggae trance rap, G Major, 115 BPM, 4/4, Primary vocals are fast soft rap, about 7 syllables per beat/bar unit, very tight rhythmic delivery, no singing in verses, Male verses are close-mic whisper-rap, short clipped syllables, no long held notes, no drawn-out vowels, Keep the flow rapid, percussive, and even, like early-2000s double-time rap, but quiet and romantic, Chorus is a short rap-chant hook, still clipped and rhythmic, not belted, Female answer lines are quiet spoken-rap whispers, Bright syncopated piano, warm bass, shaker, tambourine, crisp snare/clap, gentle kick, smoky trip-hop breaks, trance pads, polished nostalgic 2008 radio mix
 ```
 
 ### Lyrics

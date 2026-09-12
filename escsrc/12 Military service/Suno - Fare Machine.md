@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2008 dark Eurodance / trip-hop / ska-reggae alt-pop, 120 BPM, 4/4, Bossa-jazz remains secondary as harmonic color, Nylon-string guitar plays syncopated offbeat patterns with major 7th, minor 9th, and dominant 13th chords, Clean chorus guitar adds melodic counterlines, Warm melodic bass uses root-fifth movement, Shaker, woodblock clave-like pulse, subtle kick, crisp snare/clap, smoky trip-hop breaks, muted offbeat guitar chops, dub-delay flickers, Add piano stabs, glossy plucks, soft pads, risers, Female lead close in verses, wide catchy chorus, Dry polished mix with small room guitar ambience
 ```
 
 ### Lyrics
@@ -102,4 +102,5 @@ Ankles / shake
 Ticket is / humming / under the / stairs
 I / penny-dance / back / paying with / air
 Fare
+
 ```

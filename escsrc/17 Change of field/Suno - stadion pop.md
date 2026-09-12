@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2014 sad cinematic Eurodance / trip-hop / smooth jazz synth-pop, C Major, 120 BPM, Retro-futuristic synth-pop remains as minimalist loop DNA, Repeating 16th-note arpeggio becomes mournful glassy synth/piano motif, Deep analog bass becomes warm sidechained mono sub with steady eighths, Crisp snare on 2 and 4, tight kick, soft claps, smoky breakbeats, gentle hats, Sustained pads become distant cinematic strings and dark harmonic haze, Add tender piano chords, mournful sax-like synth lead, subtle brass swells, Female lead close and fragile, wide emotional chorus, Glossy, nocturnal, heartbroken, elegant
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Funk
+Joyful 1974 studio-dry groove at half volume built around a single drip-like click motif, with razor-tight syncopated drums, punchy electric bass, and biting clean-to-crunch guitar riffs locking into a tense pocket, Staccato string ensemble accents, close-mic room tone, minimal reverb, raw transients, and sudden dynamic hits for a heartfelt, high-precision performance
 ```
 
 ### Lyrics

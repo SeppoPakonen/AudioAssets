@@ -2,6 +2,23 @@
 
 ## Version 1
 - Source: Suno
+- URL: https://suno.com/song/3b719cf8-07ef-4ae7-9b25-7fbd3e202e63
+- Playlist: Steve Chill - 1 - v2 by @oulupoko | Suno
+- Date:
+- Duration:
+
+### Production/Style
+
+```
+1974 studio-dry studio-rock groove with tight syncopation, punchy electric bass, and barrelhouse acoustic upright piano driving a lean backbeat, Clean, close-mic Texas vocal dialect sits front and center, with dry room ambience, muted rhythm guitar chops, and a raw live-take feel that sounds easy but is tightly arranged
+```
+
+### Lyrics
+See Lyrics 1.
+
+
+## Version 2
+- Source: Suno
 - URL: https://suno.com/song/3c298d00-8a18-4b17-bb62-f391bcc7155b
 - Playlist: Steve Chill - 1 by @oulupoko | Suno
 - Date: May 3
@@ -10,7 +27,7 @@
 ### Production/Style
 
 ```
-Eurodance-Pop
+Fast 2026 eurodance-pop with trip-hop grit, ska/reggae bounce: 132–136 BPM, four-on-the-floor kick under dusty breakbeat loops, skanking offbeat guitar, deep dubby sub-bass, reggae organ stabs, chopped choir pads, sensual lead vocal, short ragga hype ad-libs, dark verses, bright euphoric chorus, sacred-pop tension, neon chapel club atmosphere
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Acoustic EDM
+2022 radio-ready acoustic EDM / trip-hop / R&B-funk folk-blues alt-pop, E Major with bluesy flat thirds and sevenths, 90 BPM, 4/4, Dry, close-mic, organic, hook-first, Single steel-string acoustic guitar remains the core: alternating thumb bass, syncopated high-string melodies, short repetitive motifs, hammer-ons, pull-offs, slides, string snap, and wooden body resonance, Brief pauses keep the instructional/practice-room intimacy, but the phrases are shaped like memorable pop hooks, No heavy drums; groove comes from thumb pulse and percussive string attack, Tiny dub-delay flickers, faint sub support, soft shimmer shadows, Male lead optional: intimate, soulful, understated
 ```
 
 ### Lyrics

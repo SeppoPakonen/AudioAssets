@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2020 melancholic dark trip-hop / ska-reggae / eurodance / surf-pop alt-rock, G minor, 140 BPM, 4/4, Upbeat drive, shadowy emotional core, Clean spring-reverb guitar plays rhythmic syncopated surf riffs with darker chord turns and tight offbeat chops, Second bright twang guitar adds melodic lead lines, minor-key bends, and bittersweet call-response hooks, Warm centered bass follows kick with steady eighth-note pulse, Crisp snare/clap, punchy kick, prominent eighth hats, rhythmic breaks, subtle smoky trip-hop layers, Cold shimmer pads, dub-delay flickers, polished chorus lift, Female lead optional: close vulnerable verses, wide bittersweet chorus, Radio-ready, energetic, nocturnal
 ```
 
 ### Lyrics

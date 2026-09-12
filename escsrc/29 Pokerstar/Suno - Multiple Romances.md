@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/3be011f5-f868-4aed-b0d1-07d957e7d7d6
 - Playlist: Steve Chill - 29 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:04
 
 ### Production/Style
 
 ```
-Folk-Rock
+1974 studio-dry folk-rock groove with tight syncopation, percussive steel acoustic strums, punchy electric bass, and a wiry tenor saxophone line cutting through the mix, Raw close-miked drums, dry room ambience, gritty guitar solo, and a tense, slightly provocative mid-tempo pulse with warm tape saturation
 ```
 
 ### Lyrics

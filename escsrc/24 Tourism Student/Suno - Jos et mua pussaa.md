@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Latin Pop
+2020 radio-ready civic campaign anthem / Latin pop / reggaeton-dancehall alt-pop with female lead, C Major, 140 BPM, 4/4, No game-pop, no chiptune, no 8-bit, Bright pluck/flute-style hook carries rapid melodic runs and light vibrato ornaments, Driving eighth-note sub-bass locks tightly to the kick, Crisp snare/clap, tight kick, light hats, subtle dembow-style bounce, polished percussion lift, Female vocalist: close, sincere verses; powerful, uplifting chorus with doubles, harmonies, and crowd-friendly call-response, Shimmer pads, dub-delay flickers, rising transitions, Hopeful, memorable, stage-ready, radio-clean
 ```
 
 ### Lyrics

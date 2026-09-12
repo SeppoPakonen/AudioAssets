@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2020 radio-ready trip-hop / ska-reggae / eurodance / bossa-lounge alt-pop, G Major, 120 BPM, 4/4, Bright, clean, hook-first production with dry close mix, Nylon-string guitar plays syncopated jazz chords, thumb-plucked walking bass motion, and light melodic fills, Clean electric guitar adds chorus/reverb lead answers, Shaker and woodblock become tight rhythmic pulse with crisp snare/clap, soft punchy kick, subtle smoky trip-hop breaks, Warm rounded bass reinforces roots and offbeat accents, Add gentle dub-delay flickers, shimmer pads, polished chorus lift, Female lead optional: close intimate verses, wide catchy chorus, Elegant, sunny, radio-ready
 ```
 
 ### Lyrics

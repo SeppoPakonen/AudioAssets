@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Cinematic Eurodance
+2013 cinematic romantic Eurodance / orchestral EDM, G Major, 120 BPM, Indie synth-pop remains only as bright melodic DNA, Palm-muted guitar rhythm becomes gentle piano/pluck eighth-note motif, Square-wave synth lead becomes soft FM-bell / celesta-style hook with light reverb shimmer, Deep rounded synth bass follows kick with warm sidechain, Soft four-on-floor kick, crisp clap/snare, dry punchy percussion, smooth risers, Lush strings, soaring violins, tender cellos, harp glissandi, grand piano arps, gated pads, Alternates rhythmic motif sections and synth-led melodic lifts, Glossy, warm, romantic, uplifting
 ```
 
 ### Lyrics

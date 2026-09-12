@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Acoustic EDM
+2022 radio-ready acoustic EDM / trip-hop / ska-reggae / R&B-funk electro alt-pop, C Major, 128 BPM, 4/4, Bright, clean, hook-first production with dry close mix, Main rhythmic instrument is acoustic nylon-string guitar: tight syncopated strums, percussive muted chops, offbeat accents, and steady pulse replacing the usual synth rhythm layer, Bright staccato synth lead plays repetitive melodic hook, Thick rounded synth bass locks to soft four-on-floor kick with R&B-funk pocket, Crisp snare/clap, shimmering hats, subtle smoky break layers, Layered synth pads lift transitions, Male lead optional: close soulful verses, wide catchy chorus, Polished acoustic-electronic hybrid, radio-ready
 ```
 
 ### Lyrics

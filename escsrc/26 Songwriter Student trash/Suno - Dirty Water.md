@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 relaxed minimal folk-soul / acoustic hip-hop folk-blues instrumental, G Major, 110 BPM, 4/4, Warm, dry, intimate, and loopable, Single steel-string acoustic guitar carries the full groove: steady alternating thumb bass on the lower strings, syncopated high-string melody, hammer-ons, pull-offs, bluesy slides, occasional double-stops, and bright plucked attack, Dynamics stay consistent, focused on the rhythmic push-pull between thumbed bass and melody, Minimal reverb, natural dry room tone, tactile string noise, human, quietly radio-ready
 ```
 
 ### Lyrics

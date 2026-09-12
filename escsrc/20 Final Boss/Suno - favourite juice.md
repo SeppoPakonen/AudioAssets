@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Cinematic Synth-Pop
+2016 sad cinematic synth-pop / smooth jazz / orchestral ballad, C Major, No drums, no beat, no fixed rhythm, Free-time, rubato, improvisation-like performance, Retro-futuristic synth DNA becomes sparse staccato FM chords, soft glassy pads, and occasional 16th-note-like flourishes without steady pulse, Bass becomes rare warm mono root tones, not rhythmic, Soaring lead synth becomes mournful portamento line with light hall reverb, Add soft EP chords, tender piano, distant strings, cello swells, dark pads, expressive pauses, Clean compressed mix, intimate, floating, heartbroken, cinematic
 ```
 
 ### Lyrics

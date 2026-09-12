@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2014 sad cinematic Eurodance / trip-hop / smooth jazz synth-pop, C Major, 140 BPM, Chiptune remains only as melodic DNA, not pure 8-bit, Square leads become mournful FM-pluck/piano hooks with rapid arps, vibrato shimmer, and soft pitch bends, Pulse counter-melody becomes sax-like synth or celesta answer line, Triangle bass becomes warm sidechained mono bass playing staccato eighths, Noise percussion becomes tight kick, crisp snare/clap, hats, smoky breaks, Rapid arps create chord illusion, Add tender piano, distant strings, dark pads, soft brass swells, Glossy, bittersweet, cinematic, fast but heartbroken
 ```
 
 ### Lyrics

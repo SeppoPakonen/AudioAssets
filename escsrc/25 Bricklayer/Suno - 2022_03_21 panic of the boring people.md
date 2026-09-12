@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / a cappella whistling instrumental, 110 BPM, 4/4, Vintage analog room feel, dry and intimate, Single male whistle carries the full arrangement: clear breathy folk-style melody, two-octave range, frequent trills, gentle vibrato, pitch slides, staccato rhythmic articulations, and legato melodic transitions, Call-and-response structure happens between short whistled phrases, like one performer answering himself across the room, No instruments, no drums, no bass, no extra layers, Minimal room reverb, human breath noise, sparse, warm, quietly radio-ready
 ```
 
 ### Lyrics

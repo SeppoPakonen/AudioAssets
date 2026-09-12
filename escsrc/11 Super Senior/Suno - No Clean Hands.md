@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2026 radio-ready eurodance / trip-hop / ska, G Major, 145 BPM, 4/4, Primary style is sleek club-pop with dusty trip-hop swing and light ska offbeat bounce; indie pop / surf rock remains secondary, Verses: fast rap or agile R&B vocal only, rhythmic and speech-like, no slow melodic singing, Chorus: skilled R&B singing with smooth runs, harmonies, strong hook, Four-on-floor kick, tight dry snare, crisp claps, eighth-note hats, subtle breaks, melodic walking sub-bass, Twangy surf-guitar riff becomes bright pluck/synth hook; offbeat guitar stabs become ska-style stabs, Minimal reverb, dry polished mix, upbeat, sunny, modern
 ```
 
 ### Lyrics
@@ -74,4 +74,5 @@ No / clean / hands / here
 
 [Outro, duet]
 Love stays here.
+
 ```

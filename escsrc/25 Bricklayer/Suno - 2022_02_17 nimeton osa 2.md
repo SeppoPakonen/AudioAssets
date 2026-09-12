@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / acoustic hip-hop folk-rock instrumental, 110 BPM, 4/4, Vintage dry room feel, sparse and loopable, Acoustic guitar drives open-chord strumming with rhythmic downstrokes, muted accents, bright pick attack, and woody resonance, Clean electric guitar answers with melodic lead lines, arpeggios, light reverb, subtle slides, and high-register hooks, Warm rounded electric bass follows the acoustic progression with simple root motion and small syncopated pushes, Add restrained breakbeat feel through muted guitar clicks and palm taps: soft kick-like thumps, dry snare-like slaps, faint ghost motion, Warm, tactile, quietly radio-ready
 ```
 
 ### Lyrics

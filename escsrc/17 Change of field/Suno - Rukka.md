@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2014 sad cinematic Eurodance / trip-hop / smooth jazz alt-EDM, G Major, 120 BPM, Melancholic film-score mood leads: tender piano chords, mournful sax-like synth lead, soft strings, distant pads, subtle brass swells, bittersweet jazz extensions, Club pulse stays underneath: gentle four-on-floor kick, clipped soft claps, tight hats, smoky breakbeats, warm sidechained mono bass, Offbeat chops become muted piano/EP stabs, Female lead close, fragile, emotional in verses; wide chorus with harmonies and vocoder shadows, Glossy but intimate mix, elegant, nocturnal, heartbroken, cinematic
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Pop
+Male cinematic spy-theme song, 2008 Bond-inspired dark pop with eurodance/triphop pulse, Grand orchestral strings, sweeping violins, dramatic cellos, brass stabs, timpani hits, ticking percussion, deep sub bass, restrained four-on-floor kick, ska-reggae offbeat guitar used subtly, Smooth male vocal, breathy verses, big dramatic chorus, dangerous romantic tension, elegant but dirty undertone, Slow-burn intro, rising string ostinato, explosive chorus, final orchestral lift, Classic spy glamour, shadowy seduction, no modern slang
 ```
 
 ### Lyrics
@@ -80,4 +80,5 @@ The last / door stays / open here
 Hush...
 One turn...
 Still open.
+
 ```

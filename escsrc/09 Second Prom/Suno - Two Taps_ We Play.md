@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2008 romantic acoustic Eurodance / trip-hop / reggae-flavored trance, G Major, 110 BPM, 4/4, Male/female duet but follow lyrics for genres, tender but cheeky, Offbeat piano chops, melodic piano hooks, rounded bass locked to kick, crisp clap/snare, active hats, smoky trip-hop breaks, romantic trance pads, shimmer trails, soft risers, polished nostalgic 2008 mix, Danceable, intimate, zero-sum romance: win, lose, pay, take, stay, play, Guitar/pop-rock only secondary texture, no guitar or horn leads
 ```
 
 ### Lyrics

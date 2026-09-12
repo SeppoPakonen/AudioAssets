@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2020 radio-ready trip-hop / ska-reggae / eurodance / indie-pop alt-pop, G Major, 124 BPM, 4/4, Bright, clean, hook-first production with dry close mix, Clean slightly compressed electric guitar plays syncopated repetitive melodic hook with wide stereo shimmer, Secondary guitar adds tight offbeat staccato chords, Rounded warm bass follows kick with steady punch, Crisp snare/clap, tight hats, punchy kick, subtle smoky trip-hop break layers, Add gentle dub-delay flickers, shimmer pads, bright pluck accents, polished chorus lift, Female lead optional: close sincere verses, wide catchy chorus with doubles, Balanced mix, centered rhythm section, radio-ready
 ```
 
 ### Lyrics

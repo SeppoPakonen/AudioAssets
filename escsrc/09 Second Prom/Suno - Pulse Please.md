@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+Male rap verses, hook doubles, Eurodance/EDM pulse with triphop shade and ska-reggae bounce, Late-night couple apology, streetlights, keys, door-chain, last bus, taxi outside, Simple 2008 club language, repeated chants, playful dirty-clean subtext, catchy radio chorus, No, ‑brass, ‑horns, ‑sax, ‑acousti instruments
 ```
 
 ### Lyrics

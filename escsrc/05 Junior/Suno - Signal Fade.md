@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2026 radio-ready eurodance / trip-hop / ska, minor key, 105 BPM, Primary style is sleek club-pop with dusty trip-hop swing and light ska offbeat bounce; Finnish pop-rap remains secondary, Male Finnish rap vocal: mellow, smoky, tobacco-worn, clear and expressive, Female vocal adds soft harmonies and memorable chorus lead, No guitar, Arpeggiated piano, atmospheric pads, warm sub bass, strong dry snare, drum-machine hip-hop groove, gentle four-on-floor pulse, bright arps, subtle vocal chops, Verse-chorus structure, instrumental break, outro, Clean mostly dry mix with short controlled vocal reverb, Melancholic but hopeful, simple hook, polished night-drive feel
 ```
 
 ### Lyrics

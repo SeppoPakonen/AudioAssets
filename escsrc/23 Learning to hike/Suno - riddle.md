@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Alternative Rock
+2020 alternative rock band with ska horn section, G Major, 130 BPM, 4/4, Core sound is real band, not EDM, Surf/garage DNA stays strong: clean bright mid-heavy guitar plays syncopated arpeggiated riff with light spring reverb; second guitar adds rhythmic stabs and melodic counterpoint, Electric bass drives steady eighth-note roots, Real drums: tight snare, prominent eighth-note hats, kick emphasizing beats 1 and 3, Ska horns add short trumpet/trombone/sax stabs, call-response answers, and chorus punches without dominating, Dry polished band mix, energetic, bright, slightly gritty, brass swagger
 ```
 
 ### Lyrics

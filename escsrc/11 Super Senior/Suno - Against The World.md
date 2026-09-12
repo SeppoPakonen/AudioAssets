@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2008 dark Eurodance / trip-hop / ska-reggae alt-pop, E Major, 128 BPM, 4/4, Dance groove first, pop-rock second, Clean palm-muted eighth-note guitar in verses, muted offbeat ska chops, open strummed chorus chords, melodic light-overdrive guitar hook with short delay, Warm driving bass locked to kick pulse, Punchy kick, tight dry snare, clipped claps, bright hats, smoky trip-hop breaks, dub-delay flickers, Organ/string-style backing instead of pads, Male lead in verse 1, female lead in verse 2, close dry verses, wide doubled chorus with male/female call-response and adlibs, Glossy dry mix, sly, catchy, kinetic, radio-ready
 ```
 
 ### Lyrics
@@ -66,4 +66,5 @@ Claps or dues till the daylight
 Who am I to say who pays, and where the price is due
 From my breath or my bones
 You would take yours too
+
 ```

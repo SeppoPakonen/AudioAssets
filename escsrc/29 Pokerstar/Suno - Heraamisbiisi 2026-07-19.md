@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk
+1974 studio-dry folk arrangement with close-mic’d acoustic guitar in crisp fingerstyle, round upright bass, and tight brushed drums, Minimal room tone, no reverb, natural tape warmth, mono-centered vocals, subtle tambourine accents, and a restrained live-in-the-room texture with warm analog saturation
 ```
 
 ### Lyrics

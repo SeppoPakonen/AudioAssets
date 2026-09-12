@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip Hop
+2026 radio ready trip hop ska reggae euro house crossover 124 bpm g major bright clean hook first production with a dry close mix intimate female lead confident and catchy offbeat ska reggae guitar chops muted Reggae, Ska, Rock, Pop Rock rhythm subtle dub delay flickers and smoky trip hop breakbeat layers under a steady four on floor pulse bass is deep rounded syncopated locking with kick and Reggae, Ska, Rock, Pop Rock accents crisp drums tight snare busy hats light percussion bright piano stabs airy pads melodic plucks restrained rave lift minimal reverb sharp transients clear vocals polished chorus lift instant singalong energy
 ```
 
 ### Lyrics

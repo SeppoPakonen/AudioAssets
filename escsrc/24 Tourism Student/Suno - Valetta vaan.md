@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Latin Pop
+2020 radio-ready civic campaign anthem / Latin pop / reggaeton-dancehall / surf-pop alt-pop with male lead, G Major, 145 BPM, No game-pop, no chiptune, no 8-bit, Bright slightly overdriven spring-reverb guitar plays repetitive syncopated lead hook; second guitar adds tight offbeat rhythmic stabs, Walking eighth-note bass locks with kick and keeps forward motion, Crisp snare/clap, dry punchy kick, prominent hats, subtle dembow-style bounce, polished percussion lift, male vocalist: close sincere verses, powerful uplifting chorus with doubles, harmonies, crowd-friendly call-response, Shimmer pads, dub-delay flickers, rising transitions, Hopeful, energetic, stage-ready, radio-clean
 ```
 
 ### Lyrics

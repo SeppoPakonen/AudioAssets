@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2010 dark Eurodance / trip-hop / cyber-trance / brostep alt-EDM, C minor, 135 BPM, No acoustic instruments, Cyber-noir mood: green code, warehouse lights, elegant danger, Punchy four-on-floor kick, crisp clap/snare, breakbeat layers, warm sidechained synth bass, gated trance pads, glossy pluck hooks, piano-style synth stabs, filtered arps, acid-like sequences, metallic hits, risers, downlifters, dub-delay flickers, Add light brostep: wobble fills, growl bass answers, half-time drop moments, glitchy bass cuts, Female vocal close and mysterious in verses, wide dramatic chorus, Dry glossy mix, dark, cinematic, seductive, high-tech
 ```
 
 ### Lyrics
@@ -59,4 +59,5 @@ Now
 [Chorus, male singing]
 Crack, drop the game
 Back, say my name
+
 ```

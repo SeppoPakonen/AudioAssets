@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/9c75f5e4-b6b4-4da8-86b2-6753dc940dca
 - Playlist: Steve Chill - 4 - v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 4:24
 
 ### Production/Style
 
 ```
-1982 Studio-Dry Studio-Rock Groove With Tight Syncopation
+1982 studio-dry studio-rock groove with tight syncopation, punchy electric bass, acoustic upright piano, and tenor sax hooks, Clean close-mic drums, dry room ambience, muted guitar comping, and restrained spring reverb, Emotional peak stays at half volume with controlled dynamic lift, letting the chorus feel intimate and steady
 ```
 
 ### Lyrics

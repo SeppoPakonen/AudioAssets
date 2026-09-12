@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2008 dark Eurodance / trip-hop / ska-reggae alt-pop, C Major, 140 BPM, 4/4, Chiptune idea reworked into live/acoustic colors: ska horns carry the syncopated ascending lead, rapid vibrato, pitch-slide-like bends, and bit-crushed-style tight articulation, Acoustic guitar offbeat chops, mandolin/banjo eighth-note arps, walking upright/electric bass, crisp snare/clap, tight kick, hand percussion, smoky breakbeats, dub-delay flickers, Trumpet, trombone, sax answer the lead with staccato counterlines, Female lead close in verses, wide chorus with doubles, Dry club-gloss mix, sleek, sly, energetic
 ```
 
 ### Lyrics

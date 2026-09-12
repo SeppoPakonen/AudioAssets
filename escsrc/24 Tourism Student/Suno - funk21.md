@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Latin Pop
+2020 radio-ready civic campaign anthem / Latin pop / reggaeton-dancehall alt-pop, G minor, 95 BPM, Hopeful but slightly dramatic, polished, stage-ready, broad-appeal walk-on energy, Syncopated dembow groove with deep rounded kick, crisp snare, dry upfront drums, subtle clipped claps, Bright plucked acoustic guitar plays repetitive four-bar melodic loop with light reverb, Sub-bass follows kick with warm low-end weight, Occasional synth stabs, woodblock accents, soft shimmer pads, gentle dub-delay flickers, and rising transitions, Female lead optional: sincere close verses, expansive catchy chorus with doubles and crowd-friendly call-response, Clean, confident, memorable, optimistic, radio-ready
 ```
 
 ### Lyrics

@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/d2cc0fef-3d03-4ed2-a453-bc5003b2c74f
 - Playlist: Steve Chill - 9 v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 4:13
 
 ### Production/Style
 
 ```
-Folk-Rock
+1974 studio-dry folk-rock groove at a laid-back mid-tempo with tight syncopation, muted electric bass locked to the kick, and crisp steel-string acoustic strums driving the pocket, Dry close-mic’d male Texas vocal, roomless snare, restrained tom fills, slight tape saturation, and a raw, uncluttered mix with punchy transients
 ```
 
 ### Lyrics

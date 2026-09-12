@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Funk
+1974 studio-dry funk-pop arrangement built from one looping sound motif: a drip, hum, or click, sampled and turned into a tight rhythmic pulse, Syncopated electric guitar chops, articulate bass, crisp live drums with tight snare crack, and a refined string ensemble add high-skill interplay, minimal reverb, close-miked warmth, and punchy analog texture
 ```
 
 ### Lyrics

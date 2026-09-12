@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Space Trance
+2008 radio-ready space trance / eurodance / trip-hop / ska, C Major, 140 BPM, No square waves, no saw waves: use pure sine leads, FM-sine plucks, glassy sine arps, bell-like tones, smooth metallic harmonics, Syncopated staccato sine hook with rapid arps and soft chromatic passing tones, Driving eighth-note FM bass with warm sidechain, Four-on-floor kick, crisp claps/snare, sharp hats, smoky trip-hop breaks, light ska offbeat bounce, Space echoes, shimmer trails, airy cosmic pads, gentle trance gates, risers, soft downlifters, I-IV-V pop clarity, starry goodnight mood, calming but fast, glossy 2008 radio-club polish
 ```
 
 ### Lyrics

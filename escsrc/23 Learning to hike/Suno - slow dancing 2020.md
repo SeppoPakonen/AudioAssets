@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Afrobeat
+2020 romantic afrobeat / alternative rock band with gentle ska horn section, G minor, 110 BPM, Real band, dry close-mic’d, sensitive and warm, Syncopated electric bass keeps a soft two-bar groove, Clean guitar plays muted offbeat chords with delicate touch; second guitar adds tender melodic fills, Real drums stay restrained: soft kick, crisp but gentle snare, light hats, Shakers and woodblocks create subtle polyrhythm, Ska horns are softer: mellow trumpet, trombone, sax swells, short romantic answers, no aggressive stabs, Optional intimate vocal: fragile verses, warm chorus harmonies, Smooth, romantic, bittersweet, human
 ```
 
 ### Lyrics

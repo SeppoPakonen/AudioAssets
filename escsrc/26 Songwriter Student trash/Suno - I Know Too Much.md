@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / melancholic acoustic alt-pop, G Major, 105 BPM, 4/4, Vintage analog studio feel, dry and intimate, Single steel-string acoustic guitar is the whole rhythm section: percussive fingerstyle, thumb-slapped backbeats on 2 and 4, alternating bass motion, muted strums, hammer-ons, pull-offs, string squeaks, and resonant body thuds, Male baritone vocal: close, conversational, rhythmic, slightly weary, following the syncopated guitar pocket, No extra layers unless very subtle: maybe faint room tone only, Sparse, human, melancholic, warm, quietly radio-ready
 ```
 
 ### Lyrics

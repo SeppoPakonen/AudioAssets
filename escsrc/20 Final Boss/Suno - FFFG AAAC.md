@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Cinematic Pop
+2016 sad cinematic pop / smooth jazz / orchestral ballad, G Major, No drums, no beat, no fixed rhythm, Free-time, rubato, improvisation-like performance, Pop-rock DNA becomes sparse clean electric-guitar fragments with slight chorus, answering tender piano and soft EP chords, Bass becomes rare warm cello or soft mono root tones, not rhythmic, Synth pad becomes distant strings and dark harmonic haze, No kick, no snare, no hats, no rhythmic loops, Expressive pauses, mournful lead line, subtle swells, intimate close mix, heartbroken but luminous, like a romantic film scene after the damage is already done
 ```
 
 ### Lyrics

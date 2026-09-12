@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Indie Dance
+Female vocal-led 2026 radio-ready indie dance / surf pop, 128 BPM, G Major, Bright jangly electric guitars with clean reverb-surf tone, tight palm-muted verse groove, wide open chorus strums, catchy melodic lead hook, Live punchy drums, crisp snare, driving hi-hats, energetic kick, light tambourine/shaker accents, Bass locked to kick with steady eighth-note pulse, Add subtle club-pop low end, sidechain lift in chorus, and playful gang-vocal “na-na” hooks, Dry, close, sharp-transient mix with sunny coastal energy, flirtatious late-night club mood, sweet-but-naughty attitude, catchy chantable chorus, youthful 15–25 appeal, Minimal reverb, strong radio punch, clean arrangement, instant hook focus, Instrumental is very different than verse and chorus, Verses and chorus are similar
 ```
 
 ### Lyrics

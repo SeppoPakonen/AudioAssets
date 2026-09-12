@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2010 dark Eurodance / trip-hop / cyber-trance / brostep alt-EDM, C Major, 120 BPM, 4/4, No acoustic instruments, Bossa nova remains only as rhythmic DNA: syncopated chord pulse, upbeat rimshot feel, shaker-like 16th hats, and walking root-motion bass idea, Main sound is electronic: punchy four-on-floor kick, crisp clap/snare, smoky breaks, warm sidechained synth bass, gated trance pads, glossy pluck hooks, piano-style synth stabs, filtered arps, risers, snare rolls, Light brostep: wobble fills, growl answers, brief half-time drops, Female vocal close and mysterious, wide dramatic chorus, Dry glossy cyber-noir mix
 ```
 
 ### Lyrics
@@ -101,4 +101,5 @@ Sole taps.
 Bass rolls.
 Breath folds.
 Whistle.
+
 ```

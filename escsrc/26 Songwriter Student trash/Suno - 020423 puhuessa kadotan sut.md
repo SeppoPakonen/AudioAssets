@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 relaxed minimal folk-soul / acoustic hip-hop folk ballad, 84 BPM, 4/4, Warm, dry, intimate, and sparse, Solo steel-string acoustic guitar carries the pulse with steady alternating thumb bass, soft fingerpicked chords, melodic flourishes, hammer-ons, and gentle string noise, Low baritone male vocal is close, conversational, and unpolished, moving between simple sung phrases and quiet melodic humming, Hip-hop feel stays subtle in the guitar’s thumb pulse and muted string clicks, not added drums, Minimal room tone, human, tender, quietly radio-ready
 ```
 
 ### Lyrics

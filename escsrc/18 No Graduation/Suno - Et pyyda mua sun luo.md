@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2014 sad cinematic Eurodance / trip-hop / smooth jazz indie-funk, G Major, 115 BPM, 4/4, Indie-funk remains as groove DNA, but mood is filmic and bittersweet, Muted guitar chords become soft EP/piano chops with occasional melodic fills, Syncopated funk bass becomes warm sidechained mono bass driving the harmony, Crisp snare, soft kick, tight hats, subtle claps, smoky breaks, Bright percussive synth melody becomes mournful FM-pluck/piano motif, Add tender piano, distant strings, sax-like synth lead, soft brass swells, dark pads, Glossy, nocturnal, elegant, heartbroken, gently danceable
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Alternative Rock
+2020 alternative rock band with ska horn section, C Major, 160 BPM, 4/4, Core sound is real band, not EDM, Chiptune only as melodic DNA: square-wave lead becomes fast bright lead-guitar runs with slight vibrato, rapid arps, and scalar bursts, Pulse counter-melody becomes trumpet/trombone/sax call-response stabs and syncopated horn answers, Triangle bass becomes constant eighth-note electric bass following chords, Noise percussion becomes real drums: tight kick, sharp snare backbeat, driving hats, Frequent lead-vs-horn exchanges, dry polished band mix, energetic, bright, brass swagger
 ```
 
 ### Lyrics

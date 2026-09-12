@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2008 dark Eurodance / trip-hop / ska-reggae alt-pop, G Major, 115 BPM, 4/4, Male lead close in verses, wider catchy chorus with doubles and male adlibs, Indie-funk as secondary groove color, Mostly live/acoustic with club polish: muted guitar chops, ska horns, sustained organ/pad backing, crisp snare, tight hats, clipped claps, smoky trip-hop breaks, dub-delay flickers, Melodic funk bass with syncopated eighth-note runs, Dry club-gloss mix, sleek, sly, sensual, danceable
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / acoustic hip-hop instrumental, G Major, 110 BPM, 4/4, Vintage dry close-mic acoustic identity, sparse and loopable, Fingerstyle steel-string guitar leads with steady alternating thumb bass, syncopated melody lines, chord fragments, bright natural attack, audible squeaks, and percussive body taps, Second acoustic guitar stays subtle: arpeggiated chord support, open-string resonance, warm harmonic glue, Restrained breakbeat feel is implied only through guitar-body taps and string attack, not added percussion, No drums, no bass, no vocals, no extra layers, Warm, tactile, human, quietly radio-ready
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+Dark Eurodance / trip-hop / dubstep alt-EDM, C minor, 140 BPM, No orchestral instruments, no ska horns, no brass, Hard four-on-floor kick, clipped claps, crisp snare, noise-channel percussion, smoky breakbeats, deep sidechained sub bass, pulse-wave 16th bass runs, square-wave staccato descending hook, triangle arps, metallic plucks, rave hits, Replace ska/horn accents with high dubstep wobbles, formant wubs, sharp talking-bass stabs, and rhythmic growl chops, Strong 90s CD-glitch: skips, micro-stutters, buffer repeats, hard mutes, chopped syllables, scratch cuts, pitch slides, gated fragments, Female lead close in verses, big chorus with vocoder layers, Dry club mix, minimal reverb
 ```
 
 ### Lyrics
@@ -81,4 +81,5 @@ Soft / bad night
 one / more / red light
 backseat replay
 backseat replay
+
 ```

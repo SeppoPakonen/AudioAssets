@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Alternative Rock
+2020 alternative rock band with ska horn section, E Major, 128 BPM, 4/4, Core sound is real band, not EDM, Bright driving guitars dominate: clean arpeggios in verses, overdriven power chords in choruses and transitions, Sawtooth synth hook becomes brass/guitar motif: trumpet, trombone, sax, and lead guitar double the recurring melody with slight slide/portamento feel, Bass follows kick with steady eighth-note pulse, Real drums: crisp snare, active hats, punchy kick, Ska horns add stabs, call-response answers, chorus punches, Dry polished band mix, energetic, bright, brass swagger
 ```
 
 ### Lyrics

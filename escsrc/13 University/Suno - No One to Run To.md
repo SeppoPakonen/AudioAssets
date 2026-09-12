@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-French House
+2026 radio-ready French house / future house / eurodance / trip-hop / ska, over 60% electronic EDM, G minor, 126 BPM, 4/4, Filtered French house groove, punchy short kick, crisp backbeat clap, shuffled 16th hats, subtle dusty breaks, light ska offbeat bounce, Syncopated FM-style metallic bassline, warm pumping sub, rhythmic staccato synth stabs, sidechained disco-house chords, bright pluck hooks, layered saw pads, Pitch-shifted gated vocal chop acts as melodic hook, Verses: fast rap or agile R&B vocal, speech-like, no slow singing, Chorus: skilled R&B singing, harmonies, instant hook, White-noise risers, downlifters, dry polished mix, minimal reverb
 ```
 
 ### Lyrics

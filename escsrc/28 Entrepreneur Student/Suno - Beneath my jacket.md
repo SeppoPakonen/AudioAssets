@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2026 radio-ready eurodance / trip-hop / ska, C Major, 105 BPM, Rhodes-style synth chords with jazzy warmth, soft bell attack, light tremolo, Dusty trip-hop breaks with swung eighth feel, muffled kick, crisp dry snare, gentle four-on-floor pulse and ska offbeat stabs, Warm round sub bass follows chord roots, Bright mallet/synth-glass motif as crystalline hook, Subtle vinyl crackle, room noise, airy pads, soft sweeps, call-response vocal chops, Repetitive cyclical groove, dry clean mix, minimal reverb, playful but sleek, laid-back study-beat soul with Eurodance lift
 ```
 
 ### Lyrics

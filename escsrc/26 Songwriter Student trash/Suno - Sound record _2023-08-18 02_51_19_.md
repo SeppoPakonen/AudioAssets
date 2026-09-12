@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Acoustic EDM
+2022 radio-ready acoustic EDM / trip-hop / R&B-funk folk-fingerstyle alt-pop, G Major, 115 BPM, 4/4, Close-mic, organic, hook-first, Solo acoustic guitar is the full rhythmic engine: alternating thumb bass, syncopated high-string melodies, open-string drones, hammer-ons, pull-offs, slides, string squeaks, and resonant body tone, Percussive guitar-body slaps create the backbeat; no heavy drums, Tiny dub-delay flickers, faint sub support, soft shimmer shadows, Polished but human, intimate, rhythmic, quietly catchy
 ```
 
 ### Lyrics

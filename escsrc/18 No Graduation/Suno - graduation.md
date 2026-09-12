@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+Eurodance, trip-hop, ska-pop
 ```
 
 ### Lyrics

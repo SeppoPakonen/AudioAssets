@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2022 radio-ready trip-hop / R&B-funk / indie-pop alt-pop, G Major, 120 BPM, Bright, clean, hook-first, dry close mix, Rhythmic acoustic guitar drives steady 16th-note strumming with tight percussive accents, Clean electric guitar adds melodic lead lines with light chorus and short delay, Synth bass gives rounded low-end presence, locked to punchy kick with subtle R&B-funk pocket, Straightforward drum kit: crisp snare, tight hats, dry kick, light swung feel, Subtle synth pad adds harmonic depth; smoky trip-hop texture and tiny dub-delay flickers sit underneath, Female lead optional: close soulful verses, smooth catchy chorus with harmonies and agile adlibs, Polished, warm, radio-ready
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2026 radio-ready eurodance / trip-hop / ska duet, G Major, 110 BPM, 4/4, Female lead: bright, teasing, close-mic pop vocal with sly smile, clean diction, catchy repeated hooks, Male reply: lower, smooth, slightly dangerous talk-sing phrases, dry and intimate, Plucked synth-guitar motifs with fingerstyle feel: alternating bass pulse, syncopated top-line flicks, slide/hammer-on ornaments, Dusty trip-hop breakbeats, soft four-on-floor kick, crisp dry snare, tight hats, light ska offbeat stabs, warm round sub bass, Airy pads, bright arps, subtle room texture, minimal reverb, sharp percussive transients, Call-and-response verses, shared chorus, playful flirty tension, seemingly polite but cheeky and mischievous, Organic folk phrasing with sleek Eurodance lift, sunny club-radio polish, repetitive chantable chorus, youthful 2026 pop attitude
 ```
 
 ### Lyrics

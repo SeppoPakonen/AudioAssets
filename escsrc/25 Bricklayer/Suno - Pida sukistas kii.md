@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2022 radio-ready trip-hop / ska-reggae / eurodance / R&B-funk alt-pop, C Major with bittersweet tension, 120 BPM, 4/4, Bright, clean, hook-first production with dry close mix, Chiptune removed as pure style; only fast melodic hook DNA remains, Glossy FM/pluck hook plays syncopated theme with rapid arps, pitch-slide ornaments, and vibrato shimmer, Offbeat ska-reggae guitar chops, muted funk scratches, tight staccato rhythm guitar, subtle dub-delay flickers, Deep rounded bass blends R&B-funk syncopation with eurodance low-end pulse, locked to kick and offbeat accents, Crisp snare/clap, tight kick, sharp hats, smoky trip-hop break layers, Female lead close, soulful, agile; wide catchy chorus with harmonies, adlibs, and polished doubles
 ```
 
 ### Lyrics

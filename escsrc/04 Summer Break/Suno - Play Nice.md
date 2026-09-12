@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/ceb3b5f0-3adb-43c6-8cd8-c0128163d047
 - Playlist: Steve Chill - 4 - v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 4:04
 
 ### Production/Style
 
 ```
-Studio-Rock
+1974 studio-dry studio-rock groove with tight syncopation, punchy electric bass, acoustic upright piano, and close-miked drums with dead room ambience, Texas vocal dialect leads a swaggering call-and-response chorus built for crowd chants, rough male lead with female backing harmonies, handclaps, short plate reverb, and a raw bar-band edge
 ```
 
 ### Lyrics
@@ -21,7 +21,7 @@ See Lyrics 1.
 - Source: Suno
 - URL: https://suno.com/song/5655c4ed-14b8-4157-b6fb-1df7fec1ccfe
 - Playlist: Steve Chill - 4 - v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 4:04
 
 ### Production/Style

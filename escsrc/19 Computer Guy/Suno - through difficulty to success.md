@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2014 sad cinematic Eurodance / trip-hop / smooth jazz bossa-pop, C Major, 120 BPM, Bossa nova remains as rhythmic DNA, but mood is filmic and bittersweet, Nylon-string chord pulse becomes muted piano/EP chops with gentle syncopation, Melodic guitar phrases become mournful FM-pluck or sax-like synth answers, Root-fifth bass becomes warm sidechained mono bass with soft jazzy motion, Shaker, woodblock clave, and soft kick become tight hats, percussive ticks, gentle four-on-floor pulse, soft claps, smoky breaks, Call-response hook, distant strings, tender piano, dark pads, glossy emotional mix
 ```
 
 ### Lyrics

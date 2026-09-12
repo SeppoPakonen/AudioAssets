@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2026 radio-ready eurodance / trip-hop / ska with chiptune synth-pop edge, 128 BPM, C Major, Square-wave lead plays a syncopated rising hook, layered with bright arps and 8-bit accents, Buzzy saw bass drives steady eighths with pumping sub, Four-on-floor kick, crisp claps, gated snare, dusty trip-hop breaks, and light ska offbeat stabs, White-noise sweeps, short rave lifts, airy pads, and call-response vocal chops, Dry, clean mix with minimal reverb, sharp digital transients, playful but sleek mood, instant singalong chorus
 ```
 
 ### Lyrics

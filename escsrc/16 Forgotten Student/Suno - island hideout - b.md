@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2012 dark Eurodance / ska-reggae / hardcore alt-EDM, 115 BPM, 4/4, Straightforward club drive, no trip-hop, Indie-funk remains as groove DNA, Muted guitar scratches become sharp synthetic offbeat chops and staccato filter stabs, Warm funk bass becomes syncopated 16th-note mono synth bass with deep sub, pop accents, and tight kick lock, Hard four-on-floor kick, crisp snare/clap, tight hats, snare rolls, rave hits, risers, downlifters, aggressive sidechain, Bright percussive synth hook enters transitions; fuller sections add layered gated pads and glossy plucks, Dry loud polished mix, sleek, catchy
 ```
 
 ### Lyrics

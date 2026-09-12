@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2008 dark Eurodance / trip-hop / ska-reggae alt-pop, G Major, 135 BPM, Female lead with close smoky verses and wide catchy chorus, Bright staccato ska horns, muted offbeat guitar, warm eighth-note bass, punchy kick, sharp snare, open offbeat hats, clipped claps, dub-delay flickers, smoky trip-hop breaks, Bubblegum hook color secondary, Organ pads and soft strings under chorus, Add low cellos in verse two, subtle violin ostinato before each chorus, brass-and-string swell in final chorus, Light spy-theme tension, dry glossy mix, sly and danceable, Dark string outro foreshadows the next cinematic orchestral track
 ```
 
 ### Lyrics
@@ -91,4 +91,5 @@ Bags zip, hips slip, I walk home
 Phone purrs, door stirs, you hum low
 Bed creaks, breath leaks, I turn stone
 Keys say last, I leave alone
+
 ```

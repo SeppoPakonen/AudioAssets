@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/a6eaf31a-1647-4bc2-b2fa-3151b9c1fbc5
 - Playlist: Steve Chill - 3 - v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:35
 
 ### Production/Style
 
 ```
-Studio-Pop
+1998 studio-dry studio-pop at a danceable midtempo groove, built on punchy late-90s synth bass, glossy late-90s synth plucks, and a smooth late-90s lead hook, Tight four-on-the-floor kick, crisp clap, airy pads, stereo vocal layers, and clean, close-miked female vocals with subtle plate reverb, late-90s lead synth, ‑real horns, ‑real sax
 ```
 
 ### Lyrics

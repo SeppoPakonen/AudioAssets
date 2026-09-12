@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Reggaeton
+Dark orchestral reggaeton / EDM-pop hybrid with female vocals, G minor, 100 BPM, 75% classical orchestra: tremolo strings, pizzicato pulses, cinematic cellos, violins, violas, brass swells, woodwind shadows, harp glissandi, grand piano stabs, 25% EDM rhythm: punchy dembow kick, crisp snare on 3 and 4, syncopated staccato synth bass, warm sub groove, Bright plucked synth riff plays repetitive four-bar minor motif, Atmospheric pads, white-noise risers, percussive fills, 90s CD-glitch edits: skips, stutters, buffer repeats, hard mutes, chopped syllables, Sensual, dark, cinematic, polished, no religious tone
 ```
 
 ### Lyrics

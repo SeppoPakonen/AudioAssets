@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Minimal Folk-Soul
+1974 radio-ready minimal folk-soul / melancholic experimental acoustic instrumental, minor key, 110 BPM, Vintage analog room feel, sparse and tactile, Kantele carries the main motif: repetitive syncopated plucked notes, dampened attacks, fragile minor-key melody, and hypnotic folk pulse, Metallic bell/plate accents strike offbeats with bright resonant decay, Wooden clacks and muffled thuds add dry percussive punctuation, never becoming a full drum groove, Natural room reverb, audible hand noise, organic timing, Intermittent Finnish background conversation stays low and incidental, like field-recorded atmosphere, Strange, intimate, melancholic, quietly radio-ready
 ```
 
 ### Lyrics

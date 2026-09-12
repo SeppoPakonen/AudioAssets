@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Hip-Hop
+2011 dark hip-hop / trip-hop / electro-funk alt-EDM, C Major, 85 BPM, Hip-hop is primary: laid-back head-nod groove, dry thumping kick on 1 and 3, crisp snare on 2 and 4, steady closed hats, subtle swing, smoky break texture, Clean chorus guitar loops a four-bar jazz chord progression, Deep sub-heavy bass follows chord roots with warm punch and slight edge, Vinyl crackle, dusty room noise, soft organ stabs, mellow FM plucks, minimal pads, Eurodance/EDM only as low-key polish: tight low end, light sidechain, clean transients, Dry mix, nocturnal, smooth, sly
 ```
 
 ### Lyrics
@@ -66,4 +66,5 @@ Kaupunkiin vei
 kuuma kesä tie.
 Tuoksuja tuo
 olut ja tupakka.
+
 ```

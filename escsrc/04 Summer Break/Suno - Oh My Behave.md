@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/d42ee593-e13f-479a-91be-31834e8a112e
 - Playlist: Steve Chill - 4 - v3 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:59
 
 ### Production/Style
 
 ```
-Studio Rock
+1982 studio-dry studio rock with a bass-driven, danceable groove at midtempo, Tight electric bass leads the syncopation, muted slightly overdriven guitar chops lock with a dry kick and snare, while fingerstyle acoustic guitar adds percussive string slaps in the intro and verses, Baritone male vocals stay close-mic’d, raw, and unadorned; no harmonies, no sweetening, no polish
 ```
 
 ### Lyrics

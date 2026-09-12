@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2020 melancholic dark trip-hop / ska-reggae / eurodance / pop-rock instrumental, G minor, 128 BPM, 4/4, Bright commercial shell, shadowy emotional core, Clean palm-muted guitar plays restrained root-note eighths with tight offbeat accents, Second electric guitar carries a melodic lead riff with slides, vibrato, and bittersweet minor-key bends, Rounded sub-heavy synth bass follows the syncopated kick with steady low-end weight, Tight dry snare/clap, punchy kick, consistent eighth hats, subtle smoky trip-hop break layers, Cold shimmer pad sustains harmony, with dub-delay flickers and polished chorus lift, Instrumental, radio-ready, energetic, nocturnal
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Cinematic Piano Ballad
+2019 dark cinematic piano ballad / classical-pop / soft Eurodance, C Major, 140 BPM feel, Chiptune remains only as melodic DNA, not 8-bit, Piano leads: looping A-B melody, rapid arpeggio flourishes, staccato phrases, and simple memorable hook, Pulse bass becomes warm minimal mono bass following eighth-note roots, White-noise percussion becomes very soft brushed snare/clicks and gentle low kick, or nearly absent, Partial classical layer: tender cellos, solo strings, harp-like flourishes, Male lead optional: close, warm, emotional, Polished, romantic, bittersweet, radio-ready
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2014 dark Eurodance / trip-hop / ska-reggae alt-EDM with smooth jazz flavor, G Major, 120 BPM, Sleek, sly, polished, club-ready, Smooth jazz becomes the main color layer: silky electric piano chords, warm sax-like synth lead, soft jazzy extensions, brushed ghost-snare feel, Still driven by four-on-floor kick, clipped claps, tight hats, smoky breaks, elastic sidechain, Funk scratches become muted offbeat chops and staccato filter stabs, Slap bass becomes round mono synth bass with octave pops and deep sub, Female lead close in verses, wide chorus with doubles, vocoder layers, Dry glossy mix, sensual, late-night, elegant
 ```
 
 ### Lyrics

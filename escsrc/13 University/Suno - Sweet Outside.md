@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-90s House
+2026 mainstream-compatible 90s house / trip-hop / eurodance with British EDM edge, 120 BPM, radio-ready, nostalgic but current, Bright female lead vocal: fragile yet confident, intimate, no belting, Four-on-the-floor kick, crisp house claps, shuffled hats, dusty trip-hop breakbeats, early-90s groove with slightly off-grid, back-leaning snare, Massive car-bass low end, superbass synth, deep pumping sub, piano-house stabs, bright arps, airy pads, pluck accents, restrained supersaw lift, Bittersweet Slavic melancholy with major/minor contrast, Verse: sparse beat, intimate vocal, Pre: rising pads, snare lift, Chorus: wide singalong topline, stacked harmonies, euphoric release with bright synth lead hook, After 2nd chorus: synth solo over driving Eurodance-house beat, Glossy, clean mix; smiling through tears
 ```
 
 ### Lyrics

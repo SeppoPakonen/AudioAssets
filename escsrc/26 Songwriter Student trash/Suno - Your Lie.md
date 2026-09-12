@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk
+Acoustic folk instrumental featuring a solo steel-string acoustic guitar, The performance utilizes a percussive fingerstyle technique, incorporating rhythmic body slaps on the guitar soundboard to simulate a snare and kick drum effect, The arrangement consists of a recurring melodic motif played on the higher strings while maintaining a steady alternating bass line, The guitar is tuned to an open tuning, likely Open D or DADGAD, and features frequent use of natural harmonics and percussive string muting, The tempo is approximately 115 BPM in 4/4 time, The recording has a dry, intimate room acoustic with minimal artificial reverb
 ```
 
 ### Lyrics

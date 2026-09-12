@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Pop
+2008 Bond-inspired cinematic dark pop, G Major, 140 BPM, 4/4, Spy-theme orchestra over eurodance/trip-hop rhythm, Sweeping violins, tense string ostinato, low cellos, dramatic brass hits, timpani rolls, ticking hi-hats, deep bass pulse, restrained dance kick, sharp backbeat snare, clipped claps, dub-delay flickers, Subtle ska-reggae offbeat guitar and clean twang guitar as secondary texture, Close breathy female verses, huge elegant chorus with layered doubles and smooth male adlibs, Dangerous romance, black-tie tension, sleek dirty glamour, slow-burn intro, explosive chorus, final strings-and-brass rise
 ```
 
 ### Lyrics
@@ -67,4 +67,5 @@ Cold hands, high aim
 We go down in perfect flame
 
 [Outro]
+
 ```

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Pop
+Male cinematic spy-theme song, 2008 Bond-inspired dark pop with eurodance/triphop pulse, Grand orchestral strings, sweeping violins, dramatic cellos, brass stabs, timpani hits, ticking percussion, deep sub bass, restrained four-on-floor kick, ska-reggae offbeat guitar used subtly, Smooth male vocal, breathy verses, big dramatic chorus, dangerous romantic tension, elegant but dirty undertone, Slow-burn intro, rising string ostinato, explosive chorus, final orchestral lift, Classic spy glamour, shadowy seduction, no modern slang
 ```
 
 ### Lyrics
@@ -21,8 +21,8 @@ See Lyrics 1.
 - Source: Suno
 - URL: https://suno.com/song/53fbb657-f8f5-4f28-b172-021e9529ea4b
 - Playlist: Steve Chill - 10 v2 by @oulupoko | Suno
-- Date: 
-- Duration: 
+- Date:
+- Duration:
 
 ### Production/Style
 

@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/cd9d0b43-4b75-4fe1-9dcf-6edaf3908a33
 - Playlist: Steve Chill - 10 v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 4:03
 
 ### Production/Style
 
 ```
-Folk-Rock
+1974 studio-dry folk-rock groove at a steady mid-tempo with tight syncopation, electric bass locked to the kick, and steel acoustic guitar carrying sharp, percussive strums, Close-miked drums, dry snare crack, minimal room ambience, and tense harmonic pushes create a raw, uneasy edge with sparse backing vocals and restrained analog warmth
 ```
 
 ### Lyrics

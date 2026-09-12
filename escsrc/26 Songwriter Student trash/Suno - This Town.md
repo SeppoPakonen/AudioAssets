@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Acoustic EDM
+2022 radio-ready acoustic EDM/trip-hop/R&B-funk folk-pop in G major at 110 BPM, 4/4, Bright close-mic steel-string guitar drives the hook with alternating thumb bass, syncopated fingerpicked lead, open-string riffing, hammer-ons, slides, muted chops, and body slaps on 2 and 4, Tiny dub-delay flickers, faint sub support, soft pad layers, intimate dry male vocal
 ```
 
 ### Lyrics

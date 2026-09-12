@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+Positive major-key Eurodance / trip-hop / dubstep ballad, G Major, 100 BPM, 4/4, Slower, warm, melodic, uplifting, No acoustic bossa texture, no brass, Soft four-on-floor pulse, brushed-style dry snare/rim clicks, shaker 16ths, smoky breakbeats, warm sidechained sub bass, Nylon-guitar comping becomes gentle plucked synth/guitar stabs; flute lead becomes airy legato synth lead with light vibrato, High dubstep wobbles replace horn-like accents, soft formant wubs, clean growl chops, 90s CD-glitch: subtle skips, micro-stutters, buffer repeats, gated fragments, Female lead close and emotional, chorus big but tender, Dry polished mix, minimal reverb
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Minimal Folk-Soul
+1974 radio-ready minimal folk-soul / melancholic toy-piano pop instrumental, C Major, 120 BPM, 4/4, Vintage analog studio feel, dry and intimate, Toy piano carries the main theme with bright percussive attack, slightly fragile tuning, and simple memorable motifs, Clean electric guitar provides rhythmic chord support with direct, dry tone, Melodic bass follows chord movement with occasional syncopation, Drum kit stays minimal: soft kick, crisp dry snare, light hats, steady backbeat, No synth pads, no extra polish, Sparse, tactile, human, faintly odd, quietly radio-ready
 ```
 
 ### Lyrics

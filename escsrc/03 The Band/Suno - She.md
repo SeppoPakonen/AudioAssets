@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/98800be5-8cee-436f-9a4d-c456ac9040e2
 - Playlist: Steve Chill - 3 - v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 4:34
 
 ### Production/Style
 
 ```
-1982 Studio-Dry Studio-Pop Groove With Syncopated
+1982 studio-dry studio-pop groove with syncopated, stumbling-then-steady drum machine programming, tight kick/snare, and crisp hand percussion, 80s synth bass, percussive synth pluck keyboard, and glassy analog pad carry the hook; dry close-mic vocals, gated snare, subtle chorus, and punchy sidechain keep it bright, quirky, and retro
 ```
 
 ### Lyrics

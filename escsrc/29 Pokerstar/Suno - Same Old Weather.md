@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/6f7c4ff8-8de7-47aa-9b93-cfa37fb39c62
 - Playlist: Steve Chill - 29 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:57
 
 ### Production/Style
 
 ```
-Studio-Rock
+Studio-rock with a dry 1974 roots-rock refinement at 96 BPM: syncopated electric bass, tight kick-snare and clipped hi-hat, steel-string doubling muted electric stabs, restrained close male English vocal, sparse harmony, tape warmth, plate reverb and purposeful space
 ```
 
 ### Lyrics

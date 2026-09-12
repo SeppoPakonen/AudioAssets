@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Pop
+2026 dark pop eurodance with trip hop drag and dub ska lift 120 bpm major key low male lead fast singing dry rap polished bass pressure Reggae, Ska, Rock, Pop Rock chops clipped breaks rave piano flashes glossy plucks sly doubles and a chorus that smiles in public while misbehaving in private
 ```
 
 ### Lyrics

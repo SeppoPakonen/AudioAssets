@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2020 radio-ready trip-hop / ska-reggae / eurodance / synth-pop alt-pop, C Major, 140 BPM, 4/4, Bright, clean, hook-first production with dry close mix, Chiptune remains only as melodic DNA, not pure 8-bit, Square lead becomes bright pluck/guitar hook with rapid trills, scalar runs, vibrato shimmer, and pitch-slide ornaments, Pulse bass becomes deep rounded syncopated eighth-note bass locked to kick and offbeat accents, Noise percussion becomes crisp snare/clap on 2 and 4, punchy kick, sharp hats, smoky trip-hop breaks, Triangle arps become shimmering synth/piano arps, Female lead optional, wide catchy chorus
 ```
 
 ### Lyrics

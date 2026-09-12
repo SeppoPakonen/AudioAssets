@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+Late-90s / early-2000s German Eurodance / dream trance, G Major, 115 BPM, Indie-bossa remains secondary as rhythmic color, Clean syncopated jazz-guitar chords with light chorus, warm rounded melodic bass, rimshot-style snare, steady shaker eighths, soft four-on-floor kick, crisp claps, gentle hats, Bright mono synth counter-melody becomes soft sine/FM trance lead, Add gated pads, hands-up arps, rave stabs, smooth risers, euphoric but relaxed chorus lift, Alternates between guitar-driven groove and synth-led melodic sections, No heavy guitar, Glossy nostalgic club mix, warm, melodic, sunny
 ```
 
 ### Lyrics

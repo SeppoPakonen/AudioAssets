@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Glam Rock
+2019 guitar-forward glam-rock / R&B / bossa-reggae alt-pop, G Major, 120 BPM, No electronic instruments, Bossa rhythm becomes clean nylon/acoustic guitar offbeat comping with syncopated chords and melodic single-note lead lines, Overdrive guitar adds gritty glam riffs, bends, and sharp fills; clean guitar supports tight chops, Upright/electric bass follows root-fifth motion with warm groove, Real drums, shaker, woodblock clave, punchy snare, rolling hats, Ska horns only rare accent hits, R&B shine: high vocal runs, falsetto adlibs, stacked harmonies, Female lead close and sly, wide chorus, gang shouts, Dry polished mix, dirty edges
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-1974 Relaxed Minimal Folk-Soul / Electric Blues Instrumental
+1974 relaxed minimal folk-soul / electric blues instrumental
 ```
 
 ### Lyrics

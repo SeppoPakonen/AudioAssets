@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2008 dark Eurodance / trip-hop / ska-reggae alt-pop, C Major, 120 BPM, Male lead vocal: close, smoky, slightly sly verses; wide doubled chorus with catchy pop-EDM lift, Bright piano stabs, glossy synth plucks, warm sidechained bass, soft supersaw pads, filtered arps, rave-hit accents, risers, downlifters, Punchy kick, crisp snare/clap, clipped hats, smoky trip-hop breaks, Ska horns play short call-response hooks, Muted offbeat guitar chops, dub-delay flickers, Sleek, sensual, naughty by implication, radio-ready, Strong internal rhymes, end rhymes, physical/audio imagery, recurring deadbolt hook
 ```
 
 ### Lyrics
@@ -77,4 +77,5 @@ Deadbolt kicking
 Bedframe ticking
 Sweet mouths slipping
 Good boy quitting
+
 ```

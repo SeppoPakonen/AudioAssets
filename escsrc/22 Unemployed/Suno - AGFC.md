@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2019 dark Eurodance / trip-hop / ska-reggae alt-EDM, G Major, 124 BPM, 2/4 feel, Sleek, sly, polished, club-ready, Polka remains only as melodic DNA, Accordion lead becomes glossy FM/pluck hook with rapid runs, trills, and high-register ornaments, Oom-pah rhythm becomes pulsing mono synth bass alternating root-fifth with synthetic offbeat stabs, Hard four-on-floor kick, clipped claps, crisp snare, tight hats, smoky breakbeats, elastic sidechain, Call-response between lead flourishes and rhythmic backing, Female lead close in verses, wide chorus with doubles, vocoder layers, chopped responses, Dry club-gloss mix
 ```
 
 ### Lyrics

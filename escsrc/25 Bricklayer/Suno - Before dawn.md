@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2022 radio-ready trip-hop / ska-reggae / eurodance / R&B-funk pop-rock, G Major, 128 BPM, 4/4, Bright, clean, hook-first production with dry close mix, Pop-rock remains as rhythmic DNA: clean palm-muted guitar drives restrained verse eighths; choruses open into wide strummed guitar layers and polished overdubs, Picked bass becomes deep rounded R&B-funk/eurodance bass, locked tightly to prominent kick, Tight dry snare, crisp clap, sharp hats, subtle smoky trip-hop breaks, Offbeat guitar chops, muted funk scratches, dub-delay flickers, Poly synth pads add sustained shimmer and chorus lift, Female lead close, soulful verses; wide catchy chorus with harmonies and adlibs
 ```
 
 ### Lyrics

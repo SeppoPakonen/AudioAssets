@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Indie-Pop
+2020 romantic indie-pop / afrobeat / alt-rock, G Major, 120 BPM, 4/4, Sensitive, warm, spacious but tight, Clean electric guitar plays palm-muted root-note eighths, then opens into bright jangly chord progressions, Second guitar adds short staccato lead counterlines with light overdrive and subtle chorus, Driving eighth-note bass follows kick, rounded and warm, Real drums: soft steady kick, tight dry snare, consistent hats with open accents, Subtle shaker/woodblock polyrhythm adds movement; rare mellow ska-horn answers stay in the background, Optional intimate vocal: fragile verses, warm chorus harmonies, Clean close mix, bittersweet, human, quietly uplifting
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance-Pop
+**2026 radio-ready eurodance-pop with punk-ska bite, reggae bounce and dark club tension, 136 BPM, C Major, 4/4, Fast, punchy, playful, stylish, cinematic, Driving four-on-the-floor kick, tight live-feel punk-ska drums, skanking offbeat guitar, gritty upstroke riffs, deep sidechain sub-bass, reggae organ stabs, brass hook hits, bright arps, short whistle-synth motif, Verse: sharp rhythmic female vocal, close and confident, teasing but commanding, Pre: rising organ, snare lift, gang shouts, short ragga hype ad-libs, Chorus: euphoric eurodance singalong with stacked harmonies, nursery-rhyme hook, call-response chants, big bass lift, hands-up release, Mood: rebellious, sunny, dangerous, cheeky, nocturnal, danceable, Dry close mix, sharp transients, punchy low end, modern loudness, No soft indie vocals, no parody, no long breakdown, **
 ```
 
 ### Lyrics

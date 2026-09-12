@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2010 German Eurodance / dream trance, G Major, 130 BPM, Surf-indie remains secondary as motif DNA, Clean reverb guitar riff becomes bright sine/FM pluck hook with staccato syncopation, Palm-muted counter-guitar becomes gated trance chord pulses, Picked bass becomes driving eighth-note synth bass with warm sub, Soft four-on-floor kick, crisp clap/snare, steady hats, open-hat accents, gated pads, hands-up arps, smooth risers, euphoric chorus lift, Repetitive interlocking two-chord motif, dry clean nostalgic club mix, melodic, bright, dreamy
 ```
 
 ### Lyrics

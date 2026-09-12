@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2012 dark Eurodance / trip-hop / ska-reggae alt-EDM, E Major, 128 BPM, Sleek, playful, sly, polished, J-pop/Shibuya-kei remains as bright harmonic DNA, Syncopated funk guitar becomes synthetic offbeat chops and staccato pluck chords, Busy slap bass becomes thick mono synth bass with pop accents, slides, deep sub, and tight sidechain, Punchy four-on-floor kick, crisp snare/clap, tight hats, smoky breakbeats, snare rolls, Digital piano, glossy plucks, bright pads, filtered arps, rave hits, High female vocal: energetic, teasing, close verses, wide catchy chorus with doubles and vocoder layers, Wide stereo, dry club-gloss mix
 ```
 
 ### Lyrics

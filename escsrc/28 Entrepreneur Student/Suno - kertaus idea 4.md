@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / melancholic acoustic slide-blues instrumental, E Major, 92 BPM, 4/4, Vintage analog studio feel, dry and intimate, Two acoustic guitars carry everything: rhythm guitar plays percussive syncopated fingerstyle ostinato with thumb-slapped bass notes on beats 2 and 4, muted string snaps, and woody body resonance, Slide guitar answers with bluesy glass/metal-slide lead lines, wide vibrato, glissandos, microtonal bends, and aching call-response phrases, No drums, no bass, no extra layers, Sparse, tactile, human, warm, quietly radio-ready
 ```
 
 ### Lyrics

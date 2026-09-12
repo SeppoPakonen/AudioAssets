@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Cinematic Synth-Pop
+2013 cinematic romantic synth-pop / orchestral EDM, C Major, 120 BPM, 80s digital-synth DNA, but warmer and more filmic, Bright poly synth melody becomes celesta/FM-bell hook with syncopated sparkle, Saw bass becomes warm sidechained sub with gentle eighth-note drive, FM offbeat stabs become pizzicato strings, piano hits, and glossy pluck accents, Punchy kick, gated snare, crisp 16th hats, compressed drum bus, short plate shimmer, Smooth male lead optional, airy stacked harmonies, bittersweet optimism, Lush strings, harp glissandi, brass swells, glowing pads, romantic coastal end-credits energy
 ```
 
 ### Lyrics

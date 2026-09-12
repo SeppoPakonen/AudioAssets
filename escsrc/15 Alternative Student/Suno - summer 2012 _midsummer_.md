@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2012 dark Eurodance / ska-reggae / hardcore alt-EDM, G Major, 120 BPM, Straightforward club drive, no trip-hop, Bossa lounge remains only as smooth rhythmic DNA, Nylon-guitar rhythm becomes sharp synthetic offbeat chops; clean guitar lead becomes glossy pluck hook with light chorus shimmer, Fretless bass becomes sliding mono synth bass with deep sub and sidechain, Shaker and woodblock become tight hats and percussive ticks; subtle kick becomes punchy four-on-floor, Rhodes pads become gated rave pads and staccato piano-style synth chords, Alternates hook-led sections and bass/percussion-driven grooves, Dry loud polished mix
 ```
 
 ### Lyrics

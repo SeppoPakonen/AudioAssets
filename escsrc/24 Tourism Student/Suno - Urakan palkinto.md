@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Alternative Rock
+2020 live alternative rock / roots-rock band, G Major, 128 BPM, No ska horns, no brass, More clean, articulate lead-guitar storytelling: fingerstyle-like picked electric lines, warm overdrive, glassy single-coil tone, tasteful bends, slides, and melodic fills, Rhythm guitar stays tight with syncopated muted chords and open chorus strums, Bass is warm, rounded, and clearly audible, locking with the kick, Real drums: driving kick, crisp snare, lively hats, natural fills, room bleed, Live-band feel, spacious but raw, less glossy, more road-worn elegance, Catchy, upbeat, human, guitar-led
 ```
 
 ### Lyrics

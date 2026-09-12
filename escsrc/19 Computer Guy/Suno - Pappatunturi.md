@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Indie Pop
+Indie pop with surf rock influences, Clean electric guitar plays a bright, syncopated melody using a spring reverb effect, A second electric guitar provides rhythmic staccato chords, The bass guitar follows a walking pattern in eighth notes, Drums feature a tight snare sound and consistent hi-hat eighth notes, The arrangement is centered around a repetitive, upbeat guitar hook, 140 BPM, Key of G Major, 4/4 time
 ```
 
 ### Lyrics

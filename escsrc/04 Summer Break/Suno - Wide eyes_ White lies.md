@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/8fa8a5c3-389e-42d2-91cb-ea80816e4e28
 - Playlist: Steve Chill - 4 - v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:53
 
 ### Production/Style
 
 ```
-Studio-Pop
+1982 studio-dry studio-pop groove at max intensity from the first beat: punchy LinnDrum-style kick, tight syncopated snare, percussive 80s synth bass, bright 80s synth pluck keyboard, and glassy 80s synth pad, Female/male lead vocals in tight harmonies, crisp gated room sound, neon-lit, driving, hook-first arrangement
 ```
 
 ### Lyrics

@@ -4,8 +4,8 @@
 - Source: Suno
 - URL: https://suno.com/song/e87dc414-f45b-45b7-89be-2dbe748a00b9
 - Playlist: Steve Chill - 12 by @oulupoko | Suno
-- Date: 
-- Duration: 
+- Date:
+- Duration:
 
 ### Production/Style
 

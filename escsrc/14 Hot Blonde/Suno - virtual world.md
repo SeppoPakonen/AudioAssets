@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2011 dark Eurodance / trip-hop / ska-reggae alt-EDM, G minor, 115 BPM, Sleek, sly, sexually charged under a polished surface, Funk-rock remains as groove DNA, Hard four-on-floor kick, clipped claps, tight snare, active hats, smoky breakbeats, elastic sidechain, Slap bass becomes thick mono synth bass with ghost-note-style pops, thumb-slap accents, deep sub, and dense rhythmic lock with kick, Staccato guitar riffs become synthetic offbeat chops with wah/envelope-filter motion, Brassy synth lead becomes glossy metallic pluck hook, Female lead close in verses, wide chorus with doubles, vocoder layers, chopped responses, Dry club-gloss mix
 ```
 
 ### Lyrics

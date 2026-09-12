@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Alternative Rock
+2019 alternative rock band with ska horn section, G Major, 128 BPM, 4/4, Core sound is real band, not EDM, Bright rhythmic acoustic guitar drives 16th-note strumming; clean electric guitar plays melodic lead lines with light chorus and delay, Picked electric bass follows kick with tight punch, Real drums: punchy kick, tight snare, prominent hats, percussive passages, Ska orchestra adds trumpet, trombone, and sax stabs, short call-response hooks, and chorus punches, Alternates guitar-led melodic sections with tighter rhythmic passages, Dry polished mix, bright, energetic, radio-ready, brass swagger
 ```
 
 ### Lyrics

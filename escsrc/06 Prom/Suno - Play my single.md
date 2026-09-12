@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Electro-Breakbeat
+2026 radio-ready electro-breakbeat / trip-hop / eurodance, C Major, 128 BPM, Early-2000s club-rap energy with 90s CD-glitch aesthetics: skip edits, micro-stutters, digital buffer repeats, chopped syllables, scratch-style cuts, hard mutes, and rhythmic glitch fills, Fast English rap verses with percussive flow, no slow singing, Chorus: catchy chant/R&B hook, Punchy kick, crisp snare, shuffled breakbeats, clipped claps, funky electro bass plus deep sub, 8-bit square-wave stabs, rapid arps, bleeps, bloops, filter sweeps, vocal chops, Dry glossy mix, minimal reverb, bold, playful, urban, danceable
 ```
 
 ### Lyrics

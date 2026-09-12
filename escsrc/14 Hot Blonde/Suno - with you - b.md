@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2011 dark Eurodance / trip-hop / ska-reggae alt-EDM, C Major, 140 BPM, Sleek, sly, sexually charged under a polished surface, Chiptune remains only as digital hook DNA, Hard four-on-floor kick, clipped claps, crisp snare, rolling hats, smoky breakbeats, elastic sidechain, Square leads become glossy FM/pluck hooks with rapid arps, vibrato shimmer, pitch-slide ornaments, and bit-crushed transitions, Pulse bass becomes syncopated eighth-note mono synth bass with deep sub and timbral modulation, Add dark trance pads, metallic plucks, filtered arps, rave hits, reverse swells, Female lead close in verses, wide chorus with doubles and vocoder layers
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Electro-House
+2008 radio-ready space electro-house / eurodance / goodnight trance, C Major, 128 BPM, No square waves, no saw waves, Use clean sine leads, FM-sine plucks, glassy FM arps, bell-like sine tones, smooth metallic harmonics, Mid-2000s club polish with 80s jet-pilot synth-pop energy, softened by dreamy late-night trance warmth, Punchy four-on-floor kick, tight digital drums, crisp snare/claps, sharp hats, syncopated FM bass with sidechain groove, Space echoes, shimmer trails, airy pads, gentle trance gates, white-noise risers, soft downlifters, Fast, bright, heroic, glossy, but calming and starry
 ```
 
 ### Lyrics

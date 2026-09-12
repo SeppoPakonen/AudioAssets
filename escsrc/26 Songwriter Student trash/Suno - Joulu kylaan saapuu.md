@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / melancholic Finnish acoustic folk-pop, G Major, 110 BPM, 4/4, Vintage analog studio feel, close-mic and intimate, Steel-string acoustic guitar carries the arrangement with consistent eighth-note strumming, palm-muted pulses, syncopated accents, rhythmic string slaps, bright metallic snap, audible squeaks, and woody body resonance, Baritone male vocal sings in Finnish: dry, natural, melodic, conversational, slightly weary but warm, Minimal room reverb, no drums or extra layers, Sparse, human, organic, quietly radio-ready
 ```
 
 ### Lyrics

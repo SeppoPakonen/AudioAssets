@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / acoustic hip-hop blues-rock instrumental, E Major, 110 BPM, 4/4, Vintage dry close-mic feel, sparse and loopable, Solo clean electric guitar with slight breakup carries everything: lower-register alternating bass motifs, syncopated melodic lines, double-stops, hammer-ons, pull-offs, slides, fingerstyle/plectrum attack, and subtle spring-like room reverb, Add restrained breakbeat feel through muted string clicks and palm taps: soft kick-like thumps, dry snare-like slaps, faint ghost-note motion, light swing, Call-response between low rhythmic riffs and high melodic flourishes, Warm, tactile, human, quietly radio-ready
 ```
 
 ### Lyrics

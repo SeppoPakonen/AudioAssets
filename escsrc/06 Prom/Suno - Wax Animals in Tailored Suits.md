@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2026 dark eurodance trip hop ska reggae alt edm c major 88 bpm 4 4 primary style sleek sly polished club pop with smoky breakbeats and light Reggae, Ska, Rock, Pop Rock bounce lo fi hip hop remains secondary rhodes style synth keys play jazzy four bar chords with tremolo muffled low pass kick crisp dry snare with slight swing dusty trip hop drums subtle sidechain warm sub bass following chord roots clean guitar motif becomes muted pluck hook with chorus and high cut tone vinyl crackle hiss dub delay flickers airy pads chopped vocal responses dry club gloss mix intimate nocturnal catchy
 ```
 
 ### Lyrics

@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/91206960-99a0-4472-b06b-da93f7e12b0e
 - Playlist: Steve Chill 8 - v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:26
 
 ### Production/Style
 
 ```
-Rock
+Studio-dry 1974 rock groove with tight syncopation, punchy electric bass, and acoustic upright piano driving a tense, barroom feel, Dry close-mic drums, minimal room ambience, gritty guitar accents, and a raw Texas vocal dialect delivered with conversational bite and sharp call-and-response phrasing
 ```
 
 ### Lyrics

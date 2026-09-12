@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-House
+2026 radio-ready French house / future house / eurodance / trip-hop / ska, over 60% electronic EDM, E Major, 160 BPM, Pop-punk remains secondary as energy and attitude, Punchy short kick, crisp clap/snare, eighth-note hats, subtle dusty breaks, light ska offbeat bounce, Palm-muted punk guitars become rhythmic synth/guitar stabs; open power chords become layered saw-pad hits, Syncopated FM metallic bass plus picked overdrive-style bass texture, Bright high-register lead becomes pluck/synth hook, Pitch-shifted gated vocal chops, risers, downlifters, dry polished mix, minimal reverb, Fast, bright, catchy, aggressive but mainstream
 ```
 
 ### Lyrics
@@ -74,4 +74,5 @@ Kiss like a warning,
 move like a show, like a show
 Smile like an angel,
 bite me away, bite me away
+
 ```

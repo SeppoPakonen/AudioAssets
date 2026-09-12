@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Orchestral Pop
+2020 radio-ready romantic orchestral pop / cinematic soft rock / synth-pop, C Major, 140 BPM, 4/4, Chiptune becomes only bright melodic DNA, not pure 8-bit, Square-wave call-response leads become piano/FM-bell and celesta hooks with rapid arps, staccato phrasing, and gentle vibrato shimmer, Pulse bass becomes warm rounded synth bass driving eighths, Noise percussion becomes tight kick, crisp snare/clap, light hats, polished pop pulse, Add piano arps, lush string pads, soft brass swells, cinematic dropouts, then full chorus return, Radio-clean, emotional, uplifting, memorable
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2008 dark Eurodance / trip-hop / ska-reggae alt-pop, C Major, 140 BPM, Sleek, sly, polished, energetic, but mostly acoustic/live, Replace synths with ska horns and acoustic instruments: trumpet, trombone, sax punches, acoustic guitar offbeat chops, mandolin/banjo rapid arps, upright/electric bass, hand percussion, Hard four-on-floor kick, clipped claps, crisp snare, smoky breakbeats, dub-delay flickers, elastic sidechain feel, Horns carry the staccato lead hook, call-and-response counter-melody, rave-hit accents, and reverse-swell style builds, Female lead close in verses, wide chorus with doubles and male adlibs, Dry club-gloss mix, tight low end
 ```
 
 ### Lyrics

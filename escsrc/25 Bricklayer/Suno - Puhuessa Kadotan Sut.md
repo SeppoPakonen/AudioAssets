@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-British EDM
+British EDM, car bass, superbass, female vocals
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Trip-Hop
+2020 melancholic dark trip-hop / ska-reggae / eurodance / surf-garage alt-pop, G minor, 160 BPM, 4/4, Brightness turns nocturnal and tense: clean spring-reverb guitar sits slightly left, playing syncopated staccato surf riffs with darker chord choices and minor-key bends, Tight offbeat chops stay, but feel sly and uneasy, Warm centered walking bass moves with shadowy momentum, locked to punchy kick, Crisp snare/clap, fast eighth hats, crash lifts, and smoky trip-hop break layers, Dub-delay flickers become darker and wider; shimmer pads become cold, distant haze, Female lead optional: close, vulnerable verses; wide bittersweet chorus, Polished, energetic, melancholic, radio-ready
 ```
 
 ### Lyrics

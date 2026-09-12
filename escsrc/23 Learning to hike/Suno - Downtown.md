@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Pop Rock
+2026 radio ready pop rock ska reggae trip hop crossover 140 bpm g major 4 4 clean electric guitar plays a syncopated staccato surf indie hook with bright twang very light reverb and dry close tone second guitar adds tight palm muted Reggae, Ska, Rock, Pop Rock chug rhythm on offbeats deep bass follows driving eighth note roots but adds reggae style syncopation drums steady kick tight snare crisp 16th hi hat details dusty trip hop break fills light percussion occasional crashes bright piano or pluck accents subtle dub delay flickers airy pads polished chorus lift hook first repetitive melodic guitar motif catchy female vocal clean modern mix upbeat but slightly smoky
 ```
 
 ### Lyrics

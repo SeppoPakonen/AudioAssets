@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2022 radio-ready trip-hop / R&B-funk / lo-fi hip-hop alt-pop, C Major, 85 BPM, Warm, intimate, hook-first, slightly dusty but polished, Clean electric guitar loops a repetitive four-bar melody with staccato plucks, subtle slides, and dry close tone, Secondary warm guitar adds occasional counter-melodies, Boom-bap groove: dry thumping kick, crisp swung snare, tight hats, high-cut drum color, soft vinyl crackle, Deep rounded sub-bass follows guitar roots with R&B-funk pocket, Add smoky trip-hop texture, muted offbeat chops, gentle dub-delay flickers, soft pad haze, male lead: close soulful verses, smooth chorus harmonies and quiet adlibs
 ```
 
 ### Lyrics

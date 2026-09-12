@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2022 radio-ready trip-hop / R&B-funk / synth-pop alt-pop, C Major, 120 BPM, Bright, clean, hook-first, dry close mix, 8-bit/chiptune becomes only digital hook DNA, not pure retro game style, Square-wave lead becomes glossy FM/pluck synth hook with repetitive syncopated four-bar motif, Pulse bass becomes rounded rhythmic synth bass locked to kick with subtle R&B-funk pocket, Tight dry kick, crisp snare/clap, sharp hats, smoky trip-hop texture underneath, Sustained synth pads add warm harmonic backing, Filter cutoff/resonance shifts create movement, Female lead optional: close soulful verses, smooth catchy chorus with harmonies and agile adlibs, Polished, warm, radio-ready
 ```
 
 ### Lyrics

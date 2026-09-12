@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Hardstyle
+2010 dark Eurodance / trip-hop / cyber-trance / French house / brostep / hardstyle alt-EDM, G minor, 150 BPM, Hardstyle is the main force: distorted pitched kick with heavy sub tail following a melodic bassline, sharp white-noise claps, rapid 16th hats, Detuned supersaw lead plays syncopated hook; high pluck lead adds counter-melodies, Filtered French house groove, smoky breaks, cyber-noir pads, Breakdown: clean gated trance pad and pluck melody, Build: snare roll, risers, sweeps, pitch-shifted vocal chops, Light brostep growl answers and wobble fills, Dry glossy mix, dark, cinematic, aggressive
 ```
 
 ### Lyrics
@@ -85,4 +85,5 @@ No / loose / latch / came / daylight
 She / kept / her / small / no / airtight
 I / kept / that / low / growl / polite
 Belle / stayed / right
+
 ```

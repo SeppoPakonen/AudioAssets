@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Minimal Folk-Soul
+1974 radio-ready minimal folk-soul / melancholic toy-synth pop instrumental, C Major, 120 BPM, 4/4, Vintage analog room feel, dry and intimate, Chiptune idea becomes pre-digital miniature synth music: monophonic square-like lead plays syncopated staccato melody, rapid arpeggio figures, and wide interval jumps, Secondary short-decay pulse-like tone answers with simple counter-melody, Bass stays minimal, following root notes with dry rounded tone, Noise percussion becomes tiny dry kick/snare clicks on a basic 4/4 grid, barely larger than a metronome with ambition, Sparse, odd, tactile, warm, quietly radio-ready
 ```
 
 ### Lyrics

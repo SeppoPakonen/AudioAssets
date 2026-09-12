@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / melancholic acoustic blues instrumental, E Major, 105 BPM, 4/4, Vintage analog studio feel, dry and intimate, Two acoustic guitars carry the whole arrangement: rhythm guitar maintains steady alternating thumb bass with open-position chord movement, warm woody pulse, and slight blues swing, Lead guitar answers with melodic lines, syncopated chordal stabs, hammer-ons, pull-offs, slides, percussive string slaps, fret noise, and bright finger attack, No drums, no bass, no extra layers, Sparse, tactile, human, warm, quietly radio-ready
 ```
 
 ### Lyrics

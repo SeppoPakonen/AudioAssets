@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Rap
+2026 radio-ready rap / eurodance / trip-hop / ska, G Major, 120 BPM, Primary sleek club-pop with dusty trip-hop swing and light ska offbeat bounce; tropical/deep house secondary, Verses: rap or fast R&B vocal only, rhythmic, agile, speech-like phrasing, no slow melodic singing, Chorus: skilled R&B singing, smooth runs, harmonies, emotional lift, memorable hook, Four-on-floor kick, crisp claps, 16th shaker, open hats, subtle breaks, warm sub-heavy two-bar bass, Bright marimba-style synth hook, short pluck chords, airy pads, filter sweeps, ska offbeat stabs, Dry polished mix, minimal reverb, sunny, modern, catchy
 ```
 
 ### Lyrics
@@ -122,4 +122,5 @@ Afterhours angels
 Your halo made me whole
 Afterhours angels
 Love / took / hold
+
 ```

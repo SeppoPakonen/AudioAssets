@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+Eurodance, trip-hop, reggae-influenced trance
 ```
 
 ### Lyrics
@@ -21,8 +21,8 @@ See Lyrics 1.
 - Source: Suno
 - URL: https://suno.com/song/bf2daa69-023f-4a72-9f41-e51decf0e32a
 - Playlist: Steve Chill - 9 v2 by @oulupoko | Suno
-- Date: 
-- Duration: 
+- Date:
+- Duration:
 
 ### Production/Style
 

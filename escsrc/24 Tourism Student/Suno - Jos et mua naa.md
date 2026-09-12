@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Trip-Hop
+2020 melancholic dark trip-hop / ska-reggae / eurodance / pop-rock alt-pop, G minor, 128 BPM, 4/4, Upbeat surface, darker emotional core, Bright clean guitar plays rhythmic eighth-note patterns with occasional palm-muted tension and tight offbeat chops, Slightly overdriven lead guitar carries a repetitive four-bar hook with bittersweet slides, Warm centered bass drives steady eighth-note roots, locked to punchy kick, Crisp snare/clap, consistent kick, open offbeat hats, crash lifts, subtle smoky trip-hop breaks, Cold shimmer pads add harmonic sustain, Alternates guitar-riff sections and fuller ensemble lifts, Polished, energetic, melancholic, radio-ready, male vocals
 ```
 
 ### Lyrics

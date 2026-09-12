@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2026 radio-ready eurodance / trip-hop / ska with chiptune edge, E Major, 140 BPM, 4/4, Sleek club-pop core with dusty trip-hop swing, light ska offbeat bounce, and bright 8-bit sparkle, Four-on-floor kick, tight snare, steady eighth-note hats, clipped claps, warm pumping sub bass, Add crisp chiptune arps, pulse-wave counterhooks, square-lead ear candy, and short glitch fills between phrases, Syncopated palm-muted surf-guitar feel becomes plucked synth/guitar stabs layered with bitcrushed blips, Twangy lead turns into a catchy square-wave/synth hybrid hook, Subtle spring-style ambience only, mostly dry mix, Polished, sunny, fast, danceable, cheeky, modern, slightly pixelated, never retro-novelty
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Reggae
+2008 romantic acoustic eurodance trip hop ska reggae trance e major 140 bpm 4 4 pop rock remains secondary as energy and texture bright overdriven guitar becomes rhythmic palm muted pluck stab pattern clean guitar arps become soft melodic counterlines warm eighth note bass follows roots crisp snare clap steady kick tight eighth hats smoky trip hop breaks gentle reggae Reggae, Ska, Rock, Pop Rock stabs romantic trance pads shimmer trails soft risers glowing breakdowns clean polished mix moderate guitar compression light room feel on drums nostalgic tender upbeat danceable
 ```
 
 ### Lyrics

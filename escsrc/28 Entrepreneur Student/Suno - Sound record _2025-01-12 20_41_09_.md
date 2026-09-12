@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Minimal Folk-Soul
+1974 radio-ready minimal folk-soul / melancholic acoustic instrumental, G Major, 110 BPM, 4/4, Vintage analog studio feel, dry and intimate, Two steel-string acoustic guitars carry the full arrangement: primary guitar plays fingerstyle melody with hammer-ons, pull-offs, slides, bright metallic attack, and percussive finger contact, Second guitar provides steady strumming, occasional emphasized bass notes, and warm chord support, A-section focuses on melodic lead phrases; B-section shifts into syncopated chord changes and more rhythmic drive, Minimal room reverb, natural string squeaks, woody resonance, no drums, no bass, no extra layers, Sparse, tactile, human, quietly radio-ready
 ```
 
 ### Lyrics

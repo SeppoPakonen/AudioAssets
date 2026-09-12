@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2009 dark Eurodance / trip-hop / ska-reggae alt-pop, 140 BPM, 4/4, No pure chiptune; use familiar pop-EDM and live hook colors, I-IV-V bassline becomes warm syncopated sidechained bass, Square leads become ska-horn hooks, glossy plucks, piano stabs, and bright acoustic motifs, Rapid arps become filtered pop-EDM arps and mandolin/banjo-style picking, Noise percussion becomes punchy kick, crisp snare/clap, clipped hats, smoky trip-hop breaks, Add pitch-slide-style horn bends, staccato phrasing, dub-delay flickers, risers, downlifters, Female lead close in verses, wide catchy chorus, Dry glossy mix
 ```
 
 ### Lyrics

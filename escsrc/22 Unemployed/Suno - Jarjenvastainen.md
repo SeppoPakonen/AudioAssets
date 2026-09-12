@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Cinematic Piano Ballad
+2019 dark cinematic piano ballad / classical-pop / soft Eurodance, E Major, 120 BPM feel, Male lead vocal: close, warm, controlled in verses, wide emotional chorus with soft doubles, Piano is the main instrument: repeating four-bar arpeggio motif, gentle chord variations, intimate verse pattern, fuller chorus voicings, Partial classical layer: solo strings, tender cellos, light violin counterlines, subtle harp-like flourishes, Bass is warm and minimal, following chord roots, Drums are very soft or absent: light pulse only, no hard club beat, Polished, romantic, dramatic, bittersweet, radio-ready
 ```
 
 ### Lyrics

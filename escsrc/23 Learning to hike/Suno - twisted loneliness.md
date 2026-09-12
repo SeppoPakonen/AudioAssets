@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Cinematic Orchestral
+2020 melancholic anxious cinematic classical / orchestral film theme, E Major with minor-leaning tension, 160 BPM feel, Pop-punk DNA becomes urgent orchestral motion, Palm-muted guitar drive becomes fast staccato strings and pulsing low cellos, Power chords become huge brass-and-string swells, Clean delayed lead becomes haunting solo violin or piano counter-melody, Picked bass becomes dark cello/bass ostinato locked to timpani-like pulses, Real drums replaced by cinematic percussion: tight snares, low booms, cymbal swells, Male vocal optional: fragile, strained, youthful, with desperate layered chorus, Polished, dramatic, claustrophobic, bittersweet, end-credits panic
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2010 dark Eurodance / trip-hop / cyber-trance / brostep alt-EDM, 120 BPM, 4/4, No acoustic instruments, Surf-indie rock remains only as rhythmic DNA: syncopated twangy riff becomes glossy pluck hook; second guitar stabs become gated synth chords, Punchy four-on-floor kick, crisp clap/snare, eighth hats, crash-style noise accents, smoky breaks, rounded sidechained synth bass following kick, Gated trance pads, filtered arps, piano-style synth stabs, risers, snare rolls, Light brostep: wobble fills, growl answers, brief half-time drops, Female vocal close and mysterious, wide dramatic chorus, Dry glossy cyber-noir mix
 ```
 
 ### Lyrics

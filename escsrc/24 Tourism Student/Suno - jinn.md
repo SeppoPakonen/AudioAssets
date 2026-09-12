@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Hard EDM
+2020 hard EDM / Middle Eastern hardbass / industrial parody techno, C Major with modal Eastern color, 160 BPM, Comic-serious, oversized, dancefloor-ready, Sitar is the main lead: fast syncopated riffs, rapid ornaments, tremolo-picked runs, call-response phrases, and dramatic bends, Distorted donk bass plus gritty reese sub hammer repetitive eighths, Hard four-on-floor kick, sharp gated snare/clap, metallic hats, industrial percussion, Add darbuka-style rhythmic fills, zurna-like brass/synth accents kept secondary, siren risers, hard mutes, crowd chants, deadpan hype vocals, Dry loud mix, dirty edges, absurd stadium menace with desert-night tension
 ```
 
 ### Lyrics

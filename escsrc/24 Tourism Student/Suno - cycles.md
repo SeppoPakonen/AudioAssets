@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2020 radio-ready civic campaign anthem / trip-hop / ska-reggae / surf-pop alt-pop, G Major, 120 BPM, 4/4, Optimistic, confident, broad-appeal walk-on energy, Instrumental focus: clean spring-reverb guitar plays syncopated staccato lead; second guitar adds tight palm-muted rhythmic chords, Melodic walking bass moves in eighths with warm punch, Crisp snare, steady backbeat, eighth-note hats, clipped claps, subtle smoky break layers, Bright organ stabs and dub-delay flickers add lift, Alternates melodic guitar-led sections with rhythmic breakdowns where bass and percussion step forward, Polished, hopeful, energetic, radio-ready
 ```
 
 ### Lyrics

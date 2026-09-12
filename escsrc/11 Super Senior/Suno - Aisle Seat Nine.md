@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Dance-Pop
+Orchestral dark dance-pop without drum kit, male vocal, 140 BPM, minor key, cinematic trip-hop tension translated into strings and winds, Pizzicato cellos and double basses create the groove, violas play skanking offbeat chops, staccato bassoons and clarinets add bounce, low brass gives nightclub weight, tremolo strings and harp glissandos add suspense, Timpani only for deep hits and build-ups, No electronic drums, no percussion except timpani, Catchy radio chorus, noir romance, sly double meanings, 2008-style melodic phrasing, dramatic but danceable
 ```
 
 ### Lyrics
@@ -66,4 +66,5 @@ She — takes — air — I — fold — in
 Walk — straight
 
 [Instrumental]
+
 ```

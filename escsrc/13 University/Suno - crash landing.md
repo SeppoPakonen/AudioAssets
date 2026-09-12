@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2010 dark Eurodance / trip-hop / cyber-trance / French house / brostep alt-EDM, C Major, 128 BPM, Chiptune remains secondary as digital hook DNA, Add filtered French house groove, sidechained disco-style chords, glossy pluck hooks, gated pads, Square leads become staccato synth hooks; pulse bass becomes rapid 16th arpeggiated synth bass with warm sidechain, White-noise snare, punchy kick, crisp claps, smoky breaks, Triangle pads become shimmering high pads with vibrato, Pitch-bend slides, bit-crushed transitions, Light brostep: wobble fills, growl answers, brief half-time drops, Dry glossy cyber-noir mix
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2008 dark Eurodance / trip-hop / ska-reggae alt-pop, G Major, 120 BPM, 4/4, Indie surf-pop remains secondary as guitar color, No chiptune, Familiar pop-EDM sounds: piano stabs, glossy plucks, filtered arps, soft supersaw pads, rave hits, risers, downlifters, Clean palm-muted guitar rhythm, bright surf-style lead with spring reverb, rounded sidechained bass following kick, Tight snare, crisp eighth hats, steady kick, clipped claps, smoky trip-hop breaks, offbeat guitar chops, ska horns for short hook answers, Half-time bridge with sustained guitar chords and warmer synth pads, then back to driving groove, Dry glossy mix
 ```
 
 ### Lyrics

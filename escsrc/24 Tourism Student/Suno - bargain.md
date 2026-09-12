@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Alternative Rock
+2020 live alternative / roots-rock / funk-pop band, G Major, 115 BPM, No synth lead, no ska horns, Clean articulate guitar plays rhythmic staccato chords, muted scratches, and tasteful melodic fills with glassy single-coil bite, Warm round bass is prominent, driving syncopated 16th-note grooves with slides, ghost notes, and tight kick-lock, Real drums upfront: crisp snare, tight hats, steady backbeat, natural room bleed, Transition hooks become bright lead-guitar phrases instead of synth melody, Minimal reverb, dry live mix, rhythmic guitar-bass interplay, road-worn elegance, catchy but human
 ```
 
 ### Lyrics

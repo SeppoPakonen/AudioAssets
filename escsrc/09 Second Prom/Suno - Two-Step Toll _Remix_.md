@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/678cb349-c4c5-453e-8e46-b9b36f033309
 - Playlist: Steve Chill - 9 v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 4:04
 
 ### Production/Style
 
 ```
-Studio-Rock
+1974 studio-dry studio-rock groove with tight syncopation, punchy electric bass, and upright acoustic piano driving the rhythm, Clean close-miked drums, dry room tone, and a restrained backbeat keep it raw and immediate, Texas vocal dialect delivered with a weary, open-throated edge, sparse guitar accents, and no-frills analog warmth
 ```
 
 ### Lyrics

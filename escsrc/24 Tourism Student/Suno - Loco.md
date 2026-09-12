@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Orchestral Pop
+2020 radio-ready romantic orchestral pop / cinematic soft rock / surf-indie, G Major, 120 BPM, Warm, polished, hopeful, memorable, Clean slightly overdriven spring-reverb guitar plays a repetitive syncopated riff; second guitar adds tight staccato chords, Piano and soft strings support the four-bar hook with gentle cinematic lift, Warm bass follows guitar roots in steady eighths, locked to a soft punchy kick, Drums are smooth but present: tight snare on 2 and 4, consistent eighth hats, tambourine on every beat, tasteful cymbal lifts, Wide heartfelt chorus with doubles and harmonies, Radio-clean, romantic, uplifting, steady dynamic, Male vocals
 ```
 
 ### Lyrics

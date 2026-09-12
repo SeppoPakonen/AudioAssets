@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Eurodance
+2014 sad cinematic Eurodance / trip-hop / smooth jazz pop-rock, G Major, 128 BPM, Bright pop-rock remains as hook DNA, but mood is filmic and bittersweet, Syncopated double-stop guitar riff becomes mournful piano/FM-pluck hook with palm-muted-style pulses, Overdrive chorus lead becomes sax-like synth or soft string counterline, Punchy bass becomes warm sidechained mono bass following kick, Steady kick, crisp snare, tight eighth hats, soft claps, smoky breaks, Mid pad becomes distant strings and dark harmonic haze, Glossy, emotional, elegant, uplifting but heartbroken
 ```
 
 ### Lyrics

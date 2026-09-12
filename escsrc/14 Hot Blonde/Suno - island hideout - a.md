@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2011 dark Eurodance / trip-hop / electro-funk alt-EDM, G Major, 120 BPM, 4/4, Pop-rock remains secondary as bright rhythmic DNA, Palm-muted guitar pattern becomes punchy gated synth/guitar stabs in verses; open chorus strums become wide layered chord hits, Four-note lead guitar hook becomes glossy pluck/FM hook with short delay, Root-note bass becomes steady eighth-note synth bass with edgy sidechained sub, Tight kick, crisp snare/clap, sharp hats, smoky trip-hop breaks, Subtle pads, organ stabs, risers, downlifters, light wobble fills, Dry polished mix, sleek, catchy, club-ready
 ```
 
 ### Lyrics

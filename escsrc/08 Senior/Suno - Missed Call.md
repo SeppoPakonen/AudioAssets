@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Reggae
+2008 dark acoustic eurodance trip hop ska reggae alt pop g major 115 bpm 4 4 organic and intimate with indie folk only as secondary texture fingerpicked acoustic guitar becomes the main Reggae, Ska, Rock, Pop Rock pluck pattern glockenspiel motif becomes bright bell like hook clean electric guitar adds sustained ambient chords and soft counterlines warm bass anchors root notes with subtle sidechain feel minimal percussion soft shaker light tambourine crisp dry snare clap gentle trip hop break texture female lead optional close verses catchy wider chorus dub delay flickers dry tight mix minimal reverb nocturnal but hopeful
 ```
 
 ### Lyrics
@@ -21,8 +21,8 @@ See Lyrics 1.
 - Source: Suno
 - URL: https://suno.com/song/ba5bd8cb-865e-4c3b-af6a-276ff6905666
 - Playlist: Steve Chill 8 - v2 by @oulupoko | Suno
-- Date: 
-- Duration: 
+- Date:
+- Duration:
 
 ### Production/Style
 

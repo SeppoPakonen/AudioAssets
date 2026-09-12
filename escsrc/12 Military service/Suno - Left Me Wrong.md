@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2009 dark Eurodance / trip-hop / ska-reggae alt-pop, G Major, 124 BPM, 4/4, Pop-rock remains secondary as bright commercial guitar color, Clean syncopated palm-muted guitar riff in verses, secondary light-overdrive chorus guitar adds melodic counterlines, Warm eighth-note bass follows chord roots and kick, Punchy kick on downbeats, crisp snare/clap on 2 and 4, steady eighth hats, tambourine backbeat accents, smoky trip-hop breaks, muted offbeat guitar chops, dub-delay flickers, Add piano stabs, glossy plucks, soft pads, risers, downlifters, Female lead close in verses, wide catchy chorus, Dry polished radio mix
 ```
 
 ### Lyrics
@@ -91,4 +91,5 @@ Bad / vibes / on
 Ribs / ring / gong
 Knees / knock / along
 Still / something / wrong
+
 ```

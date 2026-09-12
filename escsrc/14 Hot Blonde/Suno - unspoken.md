@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Pop Rock
+2011 Pop rock instrumental, Overdriven electric guitar plays a syncopated, palm-muted rhythmic riff in E major at 120 BPM, A second electric guitar provides clean, arpeggiated textures in the background, The bass guitar follows the root notes of the chord progression with a consistent eighth-note pulse, Drums feature a standard rock beat with a prominent open hi-hat on the off-beats and occasional crash cymbal accents, The arrangement alternates between a stripped-back rhythmic section and a fuller texture with layered guitars, Production is clean with moderate compression on the master bus and light room reverb on the drum kit
 ```
 
 ### Lyrics

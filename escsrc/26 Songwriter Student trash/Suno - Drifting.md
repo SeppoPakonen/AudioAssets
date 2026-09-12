@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Minimal Folk-Soul
+1974 radio-ready minimal folk-soul / melancholic acoustic alt-pop, G Major, 110 BPM, 4/4, Vintage analog studio feel, dry but naturally resonant, The song follows a man whose romantic life feels like lazy fishing: no grand chase, no heroic confidence, just half-awake waiting with the line in the water, If one woman disappears or never answers, he simply waits for the next ripple, Single steel-string acoustic guitar carries everything: syncopated strumming, palm-muted hits, emphasized downbeats, muted backbeat strums, string squeaks, hand noise, and resonant body thuds, Natural room reverb stays real, not polished into plastic — the marketing department can survive the trauma, Male baritone optional: close, conversational, rhythmic, slightly weary, Sparse, warm, human, melancholic, quietly radio-ready; comic sadness disguised as patience
 ```
 
 ### Lyrics

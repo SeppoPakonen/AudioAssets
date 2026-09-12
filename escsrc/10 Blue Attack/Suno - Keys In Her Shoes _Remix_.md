@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/1b131391-433c-41ac-bb7f-de84546472e8
 - Playlist: Steve Chill - 10 v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:52
 
 ### Production/Style
 
 ```
-Folk-Rock
+1974 studio-dry folk-rock groove with tight syncopation, electric bass locked to a steady kick, and crisp steel-string acoustic strums in the foreground, Dry close-mic drums, warm room bleed, muted tambourine accents, and subtle electric guitar fills create a bright, urgent lift with raw analog clarity
 ```
 
 ### Lyrics
@@ -91,4 +91,5 @@ Bags zip, hips slip, I walk home
 Phone purrs, door stirs, you hum low
 Bed creaks, breath leaks, I turn stone
 Keys say last, I leave alone
+
 ```

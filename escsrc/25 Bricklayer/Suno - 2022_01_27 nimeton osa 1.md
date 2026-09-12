@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / acoustic hip-hop blues instrumental, 100 BPM, 4/4, Vintage dry room feel, sparse and close, Primary steel-string acoustic guitar holds the loop: steady alternating thumb bass, syncopated high-string melody, muted rhythmic accents, string squeaks, and woody resonance, Slide acoustic guitar answers with wide vibrato, glissando transitions, bluesy fills, and aching lead phrases, Add restrained dusty break feel through guitar-body taps only: soft kick-like thumps, dry snare-like string slaps, light swing, No electric bass, no synths, no extra polish, Tactile, warm, fluid, quietly radio-ready
 ```
 
 ### Lyrics

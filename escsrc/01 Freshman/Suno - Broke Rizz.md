@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Orchestral Eurodance
+Dark orchestral Eurodance / trip-hop EDM-pop hybrid with female vocals, 124 BPM, minor key, 75% classical orchestra: dramatic tremolo strings, pizzicato pulses, cinematic cellos, violins, violas, orchestral stabs, brass swells, woodwind shadows, harp glissandi, and grand piano accents, 25% EDM rhythm section: deep sidechained bass, warm sub groove, punchy kick, smoky downtempo breakbeats, crisp claps, Big singalong chorus, playful innuendo, champagne-and-neon nightlife mood, Strong 90s CD-glitch aesthetics: skip edits, micro-stutters, buffer repeats, hard mutes, chopped syllables, scratch cuts, gated vocal fragments, Polished Central European radio sound, shadowy Bristol edge, sensual, emotional, cinematic, no religious tone
 ```
 
 ### Lyrics

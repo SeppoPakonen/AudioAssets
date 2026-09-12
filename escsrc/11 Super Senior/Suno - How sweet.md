@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Pop-Rock
+Pop-rock with a bright, commercial production style, The arrangement features a clean electric guitar playing a rhythmic, palm-muted eighth-note pattern in the verses, transitioning to open strumming in the choruses, A melodic lead guitar line with light overdrive and delay provides a counter-melody, The bass guitar follows the kick drum with a driving, consistent eighth-note pulse, Drums consist of a punchy kick, a crisp snare, and steady eighth-note hi-hats, with frequent crash cymbal accents at section transitions, A subtle synth pad provides harmonic density in the background, The track is in the key of G Major at a tempo of 128 BPM
 ```
 
 ### Lyrics
@@ -87,4 +87,5 @@ Ring by ring
 The mattress sings
 Tone by tone
 The cradle swings
+
 ```

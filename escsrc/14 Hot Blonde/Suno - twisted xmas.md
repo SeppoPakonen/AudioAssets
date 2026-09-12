@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2011 dark Eurodance / trip-hop / ska-reggae alt-EDM, C Major, 120 BPM, Sleek, sly, sexually charged under a polished surface, Electronic-only production: hard four-on-floor kick, clipped claps, crisp snare, rolling hats, smoky breakbeats, synthetic offbeat stabs, dub-delay flickers, elastic sidechain, Thick mono synth bass with deep sub and pulsing eighths, Glossy pluck/FM hook with rapid arps and vibrato shimmer; dark trance pads, metallic plucks, filtered arps, rave hits, reverse swells, Female lead close and controlled in verses, wide chorus with male adlibs, doubles, vocoder layers, chopped responses, Dry club-gloss mix, tight low end
 ```
 
 ### Lyrics

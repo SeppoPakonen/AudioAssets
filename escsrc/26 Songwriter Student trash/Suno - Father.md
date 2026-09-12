@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Soul-Jazz
+1974 radio-ready minimal soul-jazz / melancholic trip-hop-before-trip-hop alt-pop, 100 BPM, 4/4, Vintage studio band feel, possible already in the 70s, Only drums, Fender Rhodes Piano Bass, distorted Rhodes, and clean high electric guitar, Rhodes Piano Bass carries short percussive low notes with woody electric bark and dark root movement, Distorted Rhodes plays gritty syncopated chord stabs, tremolo wobble, tube-amp bite, and low-mid dirt, Clean electric guitar stays high and sparse: thin melodic fragments, harmonics, clipped offbeat answers, lonely counter-hooks, Drums are dry and tight: soft kick, crisp snare, sharp hats, smoky swung pocket, Sparse, elegant, melancholic, analog, radio-ready
 ```
 
 ### Lyrics

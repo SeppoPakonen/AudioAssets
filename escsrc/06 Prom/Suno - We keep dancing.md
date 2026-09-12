@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-French House
+2026 radio-ready French house / future house / eurodance / trip-hop / ska, over 60% electronic EDM, 120 BPM, 4/4, Indie surf-rock remains secondary as texture and attitude, Filtered French house groove, punchy short kick, crisp snare/clap, prominent hats, subtle dusty breaks, light ska offbeat bounce, Twangy syncopated surf-guitar riff becomes bright pluck/synth hook; second guitar becomes staccato offbeat synth chords, Warm rounded pumping sub bass follows kick, Minimal arrangement focused on interplay between hook stabs and driving rhythm, Pitch-shifted vocal chops, airy pads, dry polished mix, minimal reverb
 ```
 
 ### Lyrics

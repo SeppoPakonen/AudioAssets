@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/b08b229a-e1b6-4bb8-a82e-3b1635dda479
 - Playlist: Steve Chill - 10 v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 4:04
 
 ### Production/Style
 
 ```
-Folk-Rock
+1974 studio-dry folk-rock groove with tight syncopation, electric bass locked to the kick, and steel acoustic guitar driving the rhythm with crisp pick attack, Melodic lines sit in a speech-like, conversational phrasing, supported by muted snare, subtle room mics, and restrained overdubs for a raw, intimate 70s texture
 ```
 
 ### Lyrics
@@ -80,4 +80,5 @@ The last / door stays / open here
 Hush...
 One turn...
 Still open.
+
 ```

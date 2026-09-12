@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Acapella
+Acapella, Male choir, Hiphop, Rap
 ```
 
 ### Lyrics

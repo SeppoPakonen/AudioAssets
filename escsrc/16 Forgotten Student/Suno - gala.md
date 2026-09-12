@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Cinematic Eurodance
+cinematic Eurodance, orchestral EDM, uplifting pop
 ```
 
 ### Lyrics

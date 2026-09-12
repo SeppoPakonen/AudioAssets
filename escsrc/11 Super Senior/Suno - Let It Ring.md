@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Pop
+Male cinematic spy-theme song, 2008 Bond-inspired dark pop with eurodance / trip-hop pulse, Smooth male vocal: breathy, controlled verses, huge dramatic chorus, dangerous romantic tension, elegant but dirty undertone, Grand orchestral strings, sweeping violins, dramatic cellos, brass stabs, timpani hits, ticking percussion, deep sub bass, restrained four-on-floor kick, subtle ska-reggae offbeat guitar, dub organ shadows, Slow-burn intro, rising string ostinato, nightclub-noir groove, explosive chorus, final orchestral lift, Classic spy glamour, doomed seduction, polished danger, smoky rhythm section, no modern slang, no trap, no hyperpop, no post-2010 EDM gloss
 ```
 
 ### Lyrics
@@ -123,4 +123,5 @@ Let it ring
 Let it ring
 Last call laughs
 under me
+
 ```

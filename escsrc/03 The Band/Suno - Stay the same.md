@@ -4,13 +4,13 @@
 - Source: Suno
 - URL: https://suno.com/song/22fe3a16-02d0-46c9-a168-839f8a80b971
 - Playlist: Steve Chill - 3 - v2 by @oulupoko | Suno
-- Date: 
+- Date:
 - Duration: 3:07
 
 ### Production/Style
 
 ```
-Studio-House
+1990 studio-dry studio-house groove with tight syncopated drum machine, punchy kick, crisp clap, and swung closed hi-hats at 122 BPM, 90s synth bass with rubbery octave pulses, bright synth pluck keyboard stabs, and airy 90s synth pad chords, Male vocal phrasing sits intimate and up-front with minimal reverb, clean nightclub sheen
 ```
 
 ### Lyrics

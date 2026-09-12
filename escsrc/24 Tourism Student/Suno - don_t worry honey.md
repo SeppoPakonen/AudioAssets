@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Trip-Hop
+2020 radio-ready civic campaign anthem / trip-hop / ska-reggae / folk-pop game soundtrack, 140 BPM, 4/4, Chiptune only as melodic DNA, not pure 8-bit, Square-wave lead becomes bright recorder/wooden-flute hook with syncopated ascending melody, rapid trills, and vibrato-like ornaments, Triangle bass becomes warm walking bass with staccato articulation, Noise bursts become crisp snare/clap, soft kick, light hats, and subtle smoky break texture, Pulse-wave arps become plucked acoustic guitar, mandolin-like shimmer, and gentle pad sparkle, A-section: melodic flute hook, B-section: rhythmic percussion lift, Hopeful, playful, polished, stage-ready
 ```
 
 ### Lyrics

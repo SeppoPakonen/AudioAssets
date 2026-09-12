@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 relaxed minimal folk-soul / acoustic hip-hop J-pop rock reinterpretation, E Major, 118 BPM, 4/4, Warm, dry, intimate, and loopable, Replace wide polished rock with close tactile groove: muted steel-string acoustic guitar arpeggios, clipped chord stabs, subtle overdriven electric fills, and a simple sawtooth analog synth lead answering the melody, Bass keeps steady eighth-note root motion with a soft funk push, Drums become dry hip-hop/rock pocket: rounded kick, crisp snare on 2 and 4, tight hats, light swing, Clear male vocal stays melodic, intimate in verses, stronger chorus lift without glossy arena polish, Human, warm, quietly radio-ready
 ```
 
 ### Lyrics

@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Eurodance
+2010 dark Eurodance / trip-hop / cyber-trance / brostep alt-EDM, G Major, 120 BPM, No acoustic instruments, Bossa/lounge remains only as syncopated DNA: 3-2 clave feel, root-pulse bass motion, shaker-like hats, rimshot-style snare accents, Cyber-noir mood with elegant danger, Punchy four-on-floor kick, crisp clap/snare, smoky breaks, warm sidechained synth bass, gated trance pads, glossy pluck hooks, piano-style synth stabs, filtered arps, metallic hits, risers, downlifters, Light brostep: wobble fills, growl bass answers, brief half-time drop moments, Female vocal close and mysterious, wide dramatic chorus, Dry glossy mix
 ```
 
 ### Lyrics
@@ -67,4 +67,5 @@ Stay loose, Screw Lou
 Three taps, two gasps, one cue
 They lose grip; we slip right through
 I bend, you bend too
+
 ```

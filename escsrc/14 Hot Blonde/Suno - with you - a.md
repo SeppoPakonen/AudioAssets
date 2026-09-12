@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Dark Hip-Hop
+2011 dark hip-hop / trip-hop / electro-funk alt-EDM, G Major, 120 BPM rising to 160 BPM, Hip-hop groove stays primary; surf-indie remains secondary as texture, Clean palm-muted guitar becomes syncopated rhythmic stabs; bright spring-reverb lead becomes glossy pluck/guitar hook with slight vibrato, Deep driving eighth-note bass, dry thumping kick, crisp snare, 16th hat embellishments, smoky breaks, subtle swing, Warm analog pad sustains harmony, Latter half jumps into double-time energy with faster hats, tighter kick pattern, and urgent hook repeats, Dry polished mix, smooth, sly, nocturnal but catchy
 ```
 
 ### Lyrics

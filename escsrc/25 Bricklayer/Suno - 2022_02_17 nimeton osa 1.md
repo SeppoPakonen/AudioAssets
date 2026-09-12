@@ -10,7 +10,7 @@
 ### Production/Style
 
 ```
-Folk-Soul
+1974 radio-ready minimal folk-soul / acoustic hip-hop indie-rock guitar instrumental, E Major, 115 BPM, 4/4, Vintage dry close-mic feel, sparse and loopable, Single electric guitar with light overdrive and bridge-pickup bite carries the riff: syncopated rhythmic pattern, percussive muted strums, ringing double-stops, bluesy pentatonic slides, hammer-ons, sharp pick attack, subtle mid-range boost, and slight room reverb, Add restrained breakbeat feel through muted string clicks and palm taps: soft kick-like thumps, dry snare-like slaps, faint ghost motion, light swing, Warm, tactile, quietly radio-ready
 ```
 
 ### Lyrics
