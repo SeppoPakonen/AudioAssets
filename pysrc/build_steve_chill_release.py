@@ -1,5 +1,17 @@
 #!/usr/bin/env python3
-"""Build a portable Steve Chill demo release from WAV playlist recordings."""
+"""Build a portable Steve Chill demo release from WAV playlist recordings.
+
+Produces an album-organized release tree:
+
+    <release>/
+    ├── index.html                 # story foreword + album links
+    ├── albums/<Album>.html        # tracks (audio + lyrics), originals, TuxGuitar
+    ├── audio/<Album>/NN - Steve Chill - <title>.mp3
+    ├── lyrics/<Album>/<title>.md
+    ├── originals/<Album>/...      # oldest source files (evidence)
+    ├── tuxguitar/<Album>/...      # newest 100% hand-made TuxGuitar scores
+    └── metadata/tracks.json
+"""
 
 from __future__ import annotations
 
@@ -10,6 +22,11 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+
+
+KNOWN_EXTS = (".mp3", ".wav", ".flac", ".mid", ".midi", ".gp3", ".gp4", ".gp5", ".tg")
+AUDIO_EXTS = (".mp3", ".wav", ".flac", ".ogg")
+
 
 def is_excluded_track(track: dict) -> bool:
     return track.get("title", "").lower().startswith("vakiotallennus")
@@ -24,13 +41,6 @@ def safe_name(value: str) -> str:
     return re.sub(r"[^A-Za-z0-9._ -]+", "_", value).strip(" .")
 
 
-def release_name(track: dict, wav: Path, index: int, duplicate: bool) -> str:
-    name = f"Steve Chill - {safe_name(track.get('title', 'Track'))}"
-    if duplicate:
-        name += f" ({wav.stem}-{index:03d})"
-    return name + ".mp3"
-
-
 def wav_key(path: Path) -> tuple[int, int]:
     match = re.match(r"SC(\d+)v(\d+)\.wav$", path.name, re.I)
     if not match:
@@ -39,9 +49,8 @@ def wav_key(path: Path) -> tuple[int, int]:
 
 
 def playlist_files(music: Path, album: int, version: int) -> list[Path]:
-    prefix = f"playlist_Steve_Chill"
     result = []
-    for path in music.glob(f"{prefix}_*.json"):
+    for path in music.glob("playlist_Steve_Chill_*.json"):
         text = path.name.lower()
         number = re.search(r"steve_chill_-?_(\d+)(?:_|-)", text)
         if not number or int(number.group(1)) != album:
@@ -104,6 +113,175 @@ def lyrics_from_md(path: Path | None) -> str:
     return match.group(1).strip() if match else ""
 
 
+def album_dirs(audio_assets: Path) -> dict[str, Path]:
+    result = {}
+    for path in (audio_assets / "escsrc").iterdir():
+        if path.is_dir() and re.match(r"^\d{2}\s", path.name) \
+                and not path.name.lower().endswith(" trash") and not path.name.startswith("."):
+            result[path.name[:2]] = path
+    return result
+
+
+# ---------------------------------------------------------------------------
+# originals-story.txt parsing
+# ---------------------------------------------------------------------------
+
+SECTION_RE = re.compile(r"^##\s+(\d+)(?:\s+(.*))?\s*$")
+
+
+def parse_story(path: Path) -> tuple[str, dict]:
+    """Parse originals-story.txt into (foreword, sections).
+
+    sections: album number -> {"name": str, "intro": [paragraphs],
+                               "entries": [(filenames, story_text)]}
+    """
+    lines = path.read_text(encoding="utf-8").splitlines()
+    foreword: list[str] = []
+    sections: dict[str, dict] = {}
+    current: dict | None = None
+    pending_files: list[str] = []
+    pending_story: list[str] = []
+
+    def flush_entry() -> None:
+        nonlocal pending_files, pending_story
+        story = "\n".join(pending_story).strip("\n")
+        if pending_files:
+            current["entries"].append((pending_files, story.strip()))
+        elif current is not None and story.strip():
+            current["intro"].append(story.strip())
+        pending_files, pending_story = [], []
+
+    for line in lines:
+        section = SECTION_RE.match(line)
+        if section:
+            flush_entry()
+            current = {"name": (section.group(2) or "").strip(), "intro": [], "entries": []}
+            sections[section.group(1)] = current
+            continue
+        if current is None:
+            if not line.startswith("#"):
+                foreword.append(line)
+            continue
+        stripped = line.strip()
+        if stripped.startswith('"') and stripped.endswith('"') and len(stripped) > 2:
+            if pending_files and any(x.strip() for x in pending_story):
+                flush_entry()
+            pending_files.append(stripped.strip('"'))
+            continue
+        pending_story.append(line)
+    flush_entry()
+    return "\n".join(foreword).strip("\n"), sections
+
+
+def resolve_original(originals_root: Path, name: str) -> Path | None:
+    direct = originals_root / name
+    if direct.is_file():
+        return direct
+    for ext in KNOWN_EXTS:
+        candidate = originals_root / (name + ext)
+        if candidate.is_file():
+            return candidate
+    stem = name
+    for ext in KNOWN_EXTS:
+        if stem.lower().endswith(ext):
+            stem = stem[:-len(ext)]
+            break
+    wanted = norm(stem)
+    for path in originals_root.rglob("*"):
+        if path.is_file() and norm(path.stem) == wanted:
+            return path
+    return None
+
+
+# ---------------------------------------------------------------------------
+# HTML
+# ---------------------------------------------------------------------------
+
+LYRICS_SCRIPT = """<script>
+for (const pre of document.querySelectorAll('pre[data-source]')) {
+  fetch(pre.dataset.source).then(r => r.text()).then(text => {
+    const blocks = [...text.matchAll(/## Lyrics(?: \\d+)?[\\s\\S]*?```([\\s\\S]*?)```/g)];
+    pre.textContent = blocks.map(m => m[1].trim()).join('\\n\\n');
+  }).catch(error => { pre.textContent = String(error); });
+}
+</script>"""
+
+STYLE = """<style>
+body{font-family:sans-serif;max-width:60em;margin:1em auto;padding:0 1em;line-height:1.45}
+h1{border-bottom:2px solid #444}article{border-bottom:1px solid #ccc;padding:.7em 0}
+audio{width:100%;margin:.4em 0}pre{white-space:pre-wrap;background:#f6f6f6;padding:.8em}
+ol.albums li{margin:.3em 0}.story p{margin:.6em 0}.meta{color:#666;font-size:.9em}
+</style>"""
+
+
+def paragraphs(text: str) -> str:
+    blocks = [b.strip() for b in re.split(r"\n\s*\n", text) if b.strip()]
+    return "\n".join(f"<p>{html.escape(b).replace(chr(10), '<br>')}</p>" for b in blocks)
+
+
+def make_album_page(album_name: str, tracks: list[dict], story_section: dict | None,
+                    originals: list[tuple[Path, str]], tg_files: list[Path]) -> str:
+    out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
+           f"<title>Steve Chill - {html.escape(album_name)}</title>", STYLE,
+           f'<p><a href="../index.html">All albums</a></p>',
+           f"<h1>{html.escape(album_name)}</h1>"]
+    if story_section and story_section["intro"]:
+        out.append('<section class="story"><h2>Story</h2>' +
+                   "\n".join(paragraphs(p) for p in story_section["intro"]) + "</section>")
+    out.append("<h2>Tracks</h2>")
+    for track in tracks:
+        title = html.escape(track["title"])
+        out.append(
+            f'<article><h3>{track["number"]:02d} — {title}</h3>'
+            f'<audio controls preload="none" src="../{html.escape(track["audio"])}"></audio>'
+            f'<details><summary>Lyrics and metadata</summary>'
+            f'<p class="meta">Style: {html.escape(track.get("style", ""))}</p>'
+            f'<pre data-source="../{html.escape(track["lyrics"])}">Loading...</pre></details></article>')
+    if originals:
+        out.append("<h2>Original files</h2>")
+        for path, story in originals:
+            rel = f"../originals/{album_name}/{path.name}"
+            escaped = html.escape(path.name)
+            if path.suffix.lower() in AUDIO_EXTS:
+                out.append(f'<article><h3>{escaped}</h3><audio controls preload="none" src="{html.escape(rel)}"></audio>')
+            else:
+                out.append(f'<article><h3><a href="{html.escape(rel)}">{escaped}</a></h3>')
+            if story:
+                out.append(paragraphs(story))
+            out.append("</article>")
+    if tg_files:
+        out.append("<h2>TuxGuitar scores (latest hand-written notation)</h2><ul>")
+        for path in tg_files:
+            rel = f"../tuxguitar/{album_name}/{path.name}"
+            out.append(f'<li><a href="{html.escape(rel)}">{html.escape(path.name)}</a></li>')
+        out.append("</ul>")
+    out.append(LYRICS_SCRIPT)
+    out.append("</html>")
+    return "\n".join(out) + "\n"
+
+
+def make_index(albums: list[dict], foreword: str, unsorted: list[Path]) -> str:
+    out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
+           "<title>Steve Chill - All Demos 2026-09</title>", STYLE,
+           "<h1>Steve Chill — All Demos 2026-09</h1>"]
+    if foreword:
+        out.append('<section class="story"><h2>Foreword</h2>' + paragraphs(foreword) + "</section>")
+    out.append("<h2>Albums</h2><ol class=\"albums\">")
+    for album in albums:
+        out.append(f'<li><a href="albums/{html.escape(album["page"])}">{html.escape(album["name"])}</a> '
+                   f'<span class="meta">({album["tracks"]} tracks)</span></li>')
+    out.append("</ol>")
+    if unsorted:
+        out.append("<h2>Unsorted original files</h2><ul>")
+        for path in unsorted:
+            out.append(f'<li><a href="originals/{html.escape(path.name)}">{html.escape(path.name)}</a></li>')
+        out.append("</ul>")
+    out.append("</html>")
+    return "\n".join(out) + "\n"
+
+
+# ---------------------------------------------------------------------------
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--music", type=Path, default=Path("/home/sblo/Musiikki"))
@@ -116,12 +294,14 @@ def main() -> int:
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     if args.apply and args.clean:
-        for name in ("audio", "lyrics", "metadata"):
+        for name in ("audio", "lyrics", "metadata", "tuxguitar", "albums"):
             shutil.rmtree(args.output / name, ignore_errors=True)
     docs = read_song_docs(args.audio_assets)
+    album_map = album_dirs(args.audio_assets)
+
     plans = []
     errors = []
-    for wav in sorted(args.music.glob("SC*v*.wav")):
+    for wav in sorted(args.music.glob("SC*v*.wav"), key=wav_key):
         album, version = wav_key(wav)
         try:
             playlist_path, playlist = load_playlist(args.music, album, version)
@@ -140,32 +320,44 @@ def main() -> int:
     if errors:
         print(f"Unresolved WAV/playlist mappings: {len(errors)}")
         return 2
+
+    # Per-album sequence numbers (wav order, then segment order).
+    per_album: dict[str, list] = {}
+    for plan in plans:
+        album_number, _ = wav_key(plan[0])
+        album_name = album_map[f"{album_number:02d}"].name
+        per_album.setdefault(album_name, []).append(plan)
+    numbered = []  # (number, album_name, plan)
+    for album_name in sorted(per_album):
+        for number, plan in enumerate(per_album[album_name], 1):
+            numbered.append((number, album_name, plan))
+
+    # Old flat naming (for rename-without-reencode of existing files).
     base_names = [f"Steve Chill - {safe_name(track.get('title', f'Track {index}'))}.mp3"
                   for _, _, _, track, _, index, _ in plans]
     duplicate_bases = {name for name in base_names if base_names.count(name) > 1}
+
     if not args.apply:
         print("Dry run only; use --apply to create the release.")
         return 0
+
     audio_dir = args.output / "audio"
     lyrics_dir = args.output / "lyrics"
     metadata_dir = args.output / "metadata"
+    albums_dir = args.output / "albums"
+    tg_dir = args.output / "tuxguitar"
     tmp_dir = args.music / "tmp" / "Steve Chill - All Demos 2026-09"
-    for directory in (audio_dir, lyrics_dir, metadata_dir):
+    for directory in (audio_dir, lyrics_dir, metadata_dir, albums_dir, tg_dir):
         directory.mkdir(parents=True, exist_ok=True)
     tmp_dir.mkdir(parents=True, exist_ok=True)
+
     release_tracks = []
+    album_pages: dict[str, list[dict]] = {}
     seen_titles = set()
-    for wav, playlist_path, playlist, track, (start, end), index, doc in plans:
+    renamed = encoded = 0
+    for number, album_name, (wav, playlist_path, playlist, track, (start, end), index, doc) in numbered:
         title = track.get("title", f"Track {index}")
-        album_number, _ = wav_key(wav)
-        album_dirs = [p for p in (args.audio_assets / "escsrc").iterdir()
-                      if p.is_dir() and p.name.startswith(f"{album_number:02d} ")
-                      and not p.name.lower().endswith(" trash") and not p.name.startswith(".")]
-        if len(album_dirs) != 1:
-            raise RuntimeError(f"Expected one album directory for {wav.name}: {album_dirs}")
-        album_name = album_dirs[0].name
-        base_name = f"Steve Chill - {safe_name(title)}.mp3"
-        output_name = release_name(track, wav, index, base_name in duplicate_bases)
+        output_name = f"{number:02d} - Steve Chill - {safe_name(title)}.mp3"
         if output_name in seen_titles:
             raise RuntimeError(f"Duplicate release filename: {output_name}")
         seen_titles.add(output_name)
@@ -173,43 +365,98 @@ def main() -> int:
         lyric_file = lyrics_dir / album_name / f"{safe_name(title)}.md"
         mp3.parent.mkdir(parents=True, exist_ok=True)
         lyric_file.parent.mkdir(parents=True, exist_ok=True)
-        temp_wav = tmp_dir / f"{wav.stem}-{index:03d} - {safe_name(title)}.wav"
-        subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-ss", str(start), "-to", str(end),
-                        "-i", str(wav), "-ar", "44100", "-ac", "2", "-c:a", "pcm_s16le", str(temp_wav)], check=True)
-        subprocess.run(["lame", "--silent", "-V0", "--resample", "44.1", str(temp_wav), str(mp3)], check=True)
+        if not mp3.exists():
+            old_base = f"Steve Chill - {safe_name(title)}.mp3"
+            if old_base in duplicate_bases:
+                old_base = f"Steve Chill - {safe_name(title)} ({wav.stem}-{index:03d}).mp3"
+            old_mp3 = audio_dir / album_name / old_base
+            if old_mp3.exists():
+                old_mp3.rename(mp3)
+                renamed += 1
+            else:
+                temp_wav = tmp_dir / f"{wav.stem}-{index:03d} - {safe_name(title)}.wav"
+                subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
+                                "-ss", str(start), "-to", str(end), "-i", str(wav),
+                                "-ar", "44100", "-ac", "2", "-c:a", "pcm_s16le", str(temp_wav)], check=True)
+                subprocess.run(["lame", "--silent", "-V0", "--resample", "44.1", str(temp_wav), str(mp3)], check=True)
+                encoded += 1
         lyric = lyrics_from_md(doc)
-        lyric_file.write_text(doc.read_text(encoding="utf-8") if doc else f"# {title}\n\n## Lyrics (EN)\n\n```\n{lyric}\n```\n", encoding="utf-8")
-        release_tracks.append({"title": title, "album": album_name, "audio": f"audio/{album_name}/{mp3.name}",
-                               "lyrics": f"lyrics/{album_name}/{lyric_file.name}", "url": track.get("url", ""),
-                               "playlist": playlist.get("title", ""), "style": track.get("genre", "")})
-    (metadata_dir / "tracks.json").write_text(json.dumps(release_tracks, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (args.output / "index.html").write_text(make_html(release_tracks), encoding="utf-8")
+        lyric_file.write_text(doc.read_text(encoding="utf-8") if doc else
+                              f"# {title}\n\n## Lyrics (EN)\n\n```\n{lyric}\n```\n", encoding="utf-8")
+        entry = {"number": number, "title": title, "album": album_name,
+                 "audio": f"audio/{album_name}/{mp3.name}", "lyrics": f"lyrics/{album_name}/{lyric_file.name}",
+                 "url": track.get("url", ""), "playlist": playlist.get("title", ""), "style": track.get("genre", "")}
+        release_tracks.append(entry)
+        album_pages.setdefault(album_name, []).append(entry)
+    print(f"Audio: {renamed} renamed, {encoded} encoded, {len(numbered) - renamed - encoded} kept")
+
+    # Story-driven originals organization.
+    story_path = args.output / ".notes" / "originals-story.txt"
+    foreword, sections = parse_story(story_path) if story_path.exists() else ("", {})
+    originals_root = args.output / "originals"
+    originals_by_album: dict[str, list[tuple[Path, str]]] = {}
+    missing_story_files = []
+    for number, section in sorted(sections.items()):
+        album_name = album_map.get(number, Path(f"{number}")).name if number != "00" else "00 Early years"
+        for filenames, story in section["entries"]:
+            for name in filenames:
+                source = resolve_original(originals_root, name)
+                if source is None:
+                    missing_story_files.append(name)
+                    continue
+                if source.parent != originals_root:
+                    # Already organized: first story mapping wins; do not move again.
+                    originals_by_album.setdefault(source.parent.name, []).append((source, story))
+                    continue
+                target_dir = originals_root / album_name
+                target_dir.mkdir(parents=True, exist_ok=True)
+                target = target_dir / source.name
+                if source != target:
+                    source.rename(target)
+                originals_by_album.setdefault(album_name, []).append((target, story))
+    unsorted = sorted(p for p in originals_root.iterdir() if p.is_file()) if originals_root.is_dir() else []
+    if missing_story_files:
+        print(f"WARNING: story references missing originals: {missing_story_files}")
+    if unsorted:
+        print(f"WARNING: {len(unsorted)} originals without a story mapping kept at originals/ root:")
+        for path in unsorted:
+            print(f"  {path.name}")
+
+    # TuxGuitar scores: newest hand-written notation from escsrc albums.
+    tg_by_album: dict[str, list[Path]] = {}
+    for number, album_path in sorted(album_map.items()):
+        album_name = album_path.name
+        tg_files = sorted(p for p in album_path.glob("*.tg") if p.is_file())
+        if not tg_files:
+            continue
+        target_dir = tg_dir / album_name
+        target_dir.mkdir(parents=True, exist_ok=True)
+        copied = []
+        for tg in tg_files:
+            target = target_dir / tg.name
+            if not target.exists() or target.stat().st_mtime < tg.stat().st_mtime:
+                shutil.copyfile(tg, target)
+            copied.append(target)
+        tg_by_album[album_name] = copied
+
+    # HTML pages.
+    (metadata_dir / "tracks.json").write_text(
+        json.dumps(release_tracks, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    albums_meta = []
+    for album_name in sorted(set(album_pages) | set(originals_by_album) | set(tg_by_album)):
+        page_name = f"{album_name}.html"
+        section = None
+        number = album_name[:2]
+        if number in sections:
+            section = sections[number]
+        page = make_album_page(album_name, album_pages.get(album_name, []), section,
+                               originals_by_album.get(album_name, []), tg_by_album.get(album_name, []))
+        (albums_dir / page_name).write_text(page, encoding="utf-8")
+        albums_meta.append({"name": album_name, "page": page_name,
+                            "tracks": len(album_pages.get(album_name, []))})
+    (args.output / "index.html").write_text(make_index(albums_meta, foreword, unsorted), encoding="utf-8")
     print(f"Release written to {args.output}")
     return 0
-
-
-def make_html(tracks: list[dict]) -> str:
-    cards = []
-    current_album = None
-    for track in tracks:
-        album = track["album"]
-        if album != current_album:
-            cards.append(f'<h1>{html.escape(album)}</h1>')
-            current_album = album
-        title = html.escape(track["title"])
-        audio = html.escape(track["audio"])
-        lyrics = html.escape(track["lyrics"])
-        cards.append(f'<article><h2>{title}</h2><audio controls preload="none" src="{audio}"></audio>'
-                     f'<details><summary>Lyrics and metadata</summary><pre data-source="{lyrics}">Loading...</pre></details></article>')
-    script = """<script>
-for (const pre of document.querySelectorAll('pre[data-source]')) {
-  fetch(pre.dataset.source).then(r => r.text()).then(text => {
-    const blocks = [...text.matchAll(/## Lyrics(?: \\d+)?[\\s\\S]*?```([\\s\\S]*?)```/g)];
-    pre.textContent = blocks.map(m => m[1].trim()).join('\\n\\n');
-  }).catch(error => { pre.textContent = String(error); });
-}
-</script>"""
-    return "<!doctype html>\n<html lang=\"en\"><meta charset=\"utf-8\"><title>Steve Chill - All Demos 2026-09</title>\n" + "\n".join(cards) + script + "\n</html>\n"
 
 
 if __name__ == "__main__":
