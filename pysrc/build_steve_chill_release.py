@@ -262,9 +262,10 @@ def write_playlists(output: Path, groups: dict[str, list[dict]]) -> None:
         xspf = ('<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<playlist version="1" xmlns="http://xspf.org/ns/0/">\n<trackList>\n'
                 + "\n".join(xspf_tracks) + "\n</trackList>\n</playlist>\n")
-        (output / f"{name}.m3u").write_text("\n".join(m3u) + "\n", encoding="utf-8")
-        (output / f"{name}.pls").write_text("\n".join(pls) + "\n", encoding="utf-8")
-        (output / f"{name}.xspf").write_text(xspf, encoding="utf-8")
+        for ext, content in (("m3u", "\n".join(m3u) + "\n"), ("pls", "\n".join(pls) + "\n"), ("xspf", xspf)):
+            # Remove the previous naming scheme and write the current one.
+            (output / f"{name}.{ext}").unlink(missing_ok=True)
+            (output / f"playlist - {name}.{ext}").write_text(content, encoding="utf-8")
 
 
 # ---------------------------------------------------------------------------
@@ -339,8 +340,8 @@ def make_index(albums: list[dict], foreword: str, unsorted: list[Path],
     out.append("<h2>Playlists</h2><ul>")
     for name, count in playlist_groups.items():
         out.append(f'<li>{name} <span class="meta">({count} tracks)</span>: '
-                   f'<a href="{name}.m3u">m3u</a> · <a href="{name}.pls">pls</a> · '
-                   f'<a href="{name}.xspf">xspf</a></li>')
+                   f'<a href="playlist - {name}.m3u">m3u</a> · <a href="playlist - {name}.pls">pls</a> · '
+                   f'<a href="playlist - {name}.xspf">xspf</a></li>')
     out.append("</ul>")
     out.append("<h2>Albums</h2><ol class=\"albums\">")
     for album in albums:
