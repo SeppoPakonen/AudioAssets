@@ -22,6 +22,7 @@ import re
 import shutil
 import subprocess
 from pathlib import Path
+from urllib.parse import quote
 
 
 KNOWN_EXTS = (".mp3", ".wav", ".flac", ".mid", ".midi", ".gp3", ".gp4", ".gp5", ".tg")
@@ -205,6 +206,68 @@ def resolve_original(originals_root: Path, name: str) -> Path | None:
 
 
 # ---------------------------------------------------------------------------
+# Playlists (m3u / pls / xspf)
+# ---------------------------------------------------------------------------
+
+FINNISH_WORDS = set("""
+ja mutta minä sinä hän me te he on ovat ei en kun jos tai että niin nyt se yksi vain myös jo vielä vaan
+kyllä missä miksi miten joka tämä tuo nuo ilman kanssa vastaan kaikki jotain koska sitten kunnes minulla
+sinulla minut sinut minua sinua minun sinun meidän teidän heidän ole olet olen olemme olette olevat oli
+ovatko ei ole ei ollut nyt vain täällä siellä tänne sinne takaisin ylös alas pois päälle alle edessä
+""".split())
+
+ENGLISH_WORDS = set("""
+the and you i me we they he she it is are was were be been have has had do does did not no yes if but or
+so of to in on at for with from by as that this these those what when where who why how all any some my
+your his her our their love night day time baby heart way down up out over under again more now here there
+""".split())
+
+
+def classify_lyrics(text: str) -> str:
+    """Return "instrumental", "finnish" or "english" based on the lyrics text."""
+    body = re.sub(r"\[[^\]]*\]", " ", text or "")
+    body = re.sub(r"\s+", " ", body).strip()
+    if not body:
+        return "instrumental"
+    words = re.findall(r"[a-zA-ZåäöÅÄÖ']+", body.lower())
+    finnish = sum(1 for w in words if w in FINNISH_WORDS) + 2 * sum(1 for c in body.lower() if c in "äöå")
+    english = sum(1 for w in words if w in ENGLISH_WORDS)
+    return "finnish" if finnish > english else "english"
+
+
+def playlist_groups(tracks: list[dict]) -> dict[str, list[dict]]:
+    groups = {"all": tracks, "english": [], "finnish": [], "instrumental": []}
+    for track in tracks:
+        language = classify_lyrics(track.get("lyrics_text", ""))
+        groups[language].append(track)
+    return groups
+
+
+def write_playlists(output: Path, groups: dict[str, list[dict]]) -> None:
+    for name, items in groups.items():
+        m3u = ["#EXTM3U"]
+        pls = ["[playlist]"]
+        xspf_tracks = []
+        for index, track in enumerate(items, 1):
+            rel = track["audio"]
+            title = f'{track["number"]:02d} - Steve Chill - {track["title"]} ({track["album"]})'
+            seconds = int(round(track.get("duration", 0)))
+            m3u.append(f"#EXTINF:{seconds},{title}\n{rel}")
+            pls.append(f"File{index}={rel}\nTitle{index}={title}\nLength{index}={seconds}")
+            xspf_tracks.append(
+                "<track><location>" + html.escape(quote(rel, safe="/"), quote=False) + "</location>"
+                "<title>" + html.escape(title, quote=False) + "</title>"
+                f"<duration>{seconds * 1000}</duration></track>")
+        pls.append(f"NumberOfEntries={len(items)}\nVersion=2")
+        xspf = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<playlist version="1" xmlns="http://xspf.org/ns/0/">\n<trackList>\n'
+                + "\n".join(xspf_tracks) + "\n</trackList>\n</playlist>\n")
+        (output / f"{name}.m3u").write_text("\n".join(m3u) + "\n", encoding="utf-8")
+        (output / f"{name}.pls").write_text("\n".join(pls) + "\n", encoding="utf-8")
+        (output / f"{name}.xspf").write_text(xspf, encoding="utf-8")
+
+
+# ---------------------------------------------------------------------------
 # HTML
 # ---------------------------------------------------------------------------
 
@@ -266,12 +329,19 @@ def make_album_page(album_name: str, tracks: list[dict], story_section: dict | N
     return "\n".join(out) + "\n"
 
 
-def make_index(albums: list[dict], foreword: str, unsorted: list[Path]) -> str:
+def make_index(albums: list[dict], foreword: str, unsorted: list[Path],
+               playlist_groups: dict[str, int]) -> str:
     out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
            "<title>Steve Chill - All Demos 2026-09</title>", STYLE,
            "<h1>Steve Chill — All Demos 2026-09</h1>"]
     if foreword:
         out.append('<section class="story"><h2>Foreword</h2>' + paragraphs(foreword) + "</section>")
+    out.append("<h2>Playlists</h2><ul>")
+    for name, count in playlist_groups.items():
+        out.append(f'<li>{name} <span class="meta">({count} tracks)</span>: '
+                   f'<a href="{name}.m3u">m3u</a> · <a href="{name}.pls">pls</a> · '
+                   f'<a href="{name}.xspf">xspf</a></li>')
+    out.append("</ul>")
     out.append("<h2>Albums</h2><ol class=\"albums\">")
     for album in albums:
         out.append(f'<li><a href="albums/{html.escape(album["page"])}">{html.escape(album["name"])}</a> '
@@ -392,7 +462,7 @@ def main() -> int:
         entry = {"number": number, "title": title, "album": album_name,
                  "audio": f"audio/{album_name}/{mp3.name}", "lyrics": f"lyrics/{album_name}/{lyric_file.name}",
                  "url": track.get("url", ""), "playlist": playlist.get("title", ""), "style": track.get("genre", ""),
-                 "lyrics_text": track.get("lyrics", "") or lyric}
+                 "lyrics_text": track.get("lyrics", "") or lyric, "duration": end - start}
         release_tracks.append(entry)
         album_pages.setdefault(album_name, []).append(entry)
     print(f"Audio: {renamed} renamed, {encoded} encoded, {len(numbered) - renamed - encoded} kept")
@@ -446,6 +516,12 @@ def main() -> int:
             copied.append(target)
         tg_by_album[album_name] = copied
 
+    # Playlists at the release root (relative paths only).
+    groups = playlist_groups(release_tracks)
+    write_playlists(args.output, groups)
+    for name, items in groups.items():
+        print(f"Playlist {name}: {len(items)} tracks")
+
     # HTML pages.
     (metadata_dir / "tracks.json").write_text(
         json.dumps(release_tracks, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -461,7 +537,9 @@ def main() -> int:
         (albums_dir / page_name).write_text(page, encoding="utf-8")
         albums_meta.append({"name": album_name, "page": page_name,
                             "tracks": len(album_pages.get(album_name, []))})
-    (args.output / "index.html").write_text(make_index(albums_meta, foreword, unsorted), encoding="utf-8")
+    (args.output / "index.html").write_text(
+        make_index(albums_meta, foreword, unsorted, {name: len(items) for name, items in groups.items()}),
+        encoding="utf-8")
     print(f"Release written to {args.output}")
     return 0
 
