@@ -138,7 +138,7 @@ def album_dirs(audio_assets: Path) -> dict[str, Path]:
 # originals-story.txt parsing
 # ---------------------------------------------------------------------------
 
-SECTION_RE = re.compile(r"^##\s+(\d+)(?:\s+(.*))?\s*$")
+SECTION_RE = re.compile(r"^#{1,2}\s+(\d+)(?:\s+(.*))?\s*$")
 
 
 def parse_story(path: Path) -> tuple[str, dict]:
@@ -167,8 +167,9 @@ def parse_story(path: Path) -> tuple[str, dict]:
         section = SECTION_RE.match(line)
         if section:
             flush_entry()
-            current = {"name": (section.group(2) or "").strip(), "intro": [], "entries": []}
-            sections[section.group(1)] = current
+            current = sections.setdefault(
+                section.group(1),
+                {"name": (section.group(2) or "").strip(), "intro": [], "entries": []})
             continue
         if current is None:
             if not line.startswith("#"):
@@ -482,16 +483,17 @@ def main() -> int:
                 if source is None:
                     missing_story_files.append(name)
                     continue
-                if source.parent != originals_root:
-                    # Already organized: first story mapping wins; do not move again.
-                    originals_by_album.setdefault(source.parent.name, []).append((source, story))
-                    continue
                 target_dir = originals_root / album_name
                 target_dir.mkdir(parents=True, exist_ok=True)
                 target = target_dir / source.name
                 if source != target:
                     source.rename(target)
                 originals_by_album.setdefault(album_name, []).append((target, story))
+    # Drop originals album folders that became empty after remapping.
+    if originals_root.is_dir():
+        for sub in sorted(originals_root.iterdir()):
+            if sub.is_dir() and not any(sub.iterdir()):
+                sub.rmdir()
     unsorted = sorted(p for p in originals_root.iterdir() if p.is_file()) if originals_root.is_dir() else []
     if missing_story_files:
         print(f"WARNING: story references missing originals: {missing_story_files}")
@@ -523,7 +525,9 @@ def main() -> int:
     for name, items in groups.items():
         print(f"Playlist {name}: {len(items)} tracks")
 
-    # HTML pages.
+    # HTML pages (fully regenerated; drop stale album pages first).
+    shutil.rmtree(albums_dir, ignore_errors=True)
+    albums_dir.mkdir(parents=True, exist_ok=True)
     (metadata_dir / "tracks.json").write_text(
         json.dumps(release_tracks, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     albums_meta = []
