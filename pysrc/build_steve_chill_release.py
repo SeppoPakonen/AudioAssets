@@ -74,7 +74,18 @@ def load_playlist(music: Path, album: int, version: int) -> tuple[Path, dict]:
     tracks = data.get("tracks") or data.get("visited_tracks", [])
     if not tracks:
         raise RuntimeError(f"Playlist has no tracks: {path}")
-    return path, {**data, "tracks": tracks}
+    # Enrich track entries with the long per-song style/lyrics from visited_tracks.
+    visited_by_url = {item.get("url"): item for item in data.get("visited_tracks", [])}
+    merged = []
+    for track in tracks:
+        track = dict(track)
+        visited = visited_by_url.get(track.get("url"), {})
+        if len(visited.get("genre", "")) > len(track.get("genre", "")):
+            track["genre"] = visited["genre"]
+        if not track.get("lyrics") and visited.get("lyrics"):
+            track["lyrics"] = visited["lyrics"]
+        merged.append(track)
+    return path, {**data, "tracks": merged}
 
 
 def silence_segments(wav: Path, noise: str, silence: float) -> list[tuple[float, float]]:
@@ -197,15 +208,6 @@ def resolve_original(originals_root: Path, name: str) -> Path | None:
 # HTML
 # ---------------------------------------------------------------------------
 
-LYRICS_SCRIPT = """<script>
-for (const pre of document.querySelectorAll('pre[data-source]')) {
-  fetch(pre.dataset.source).then(r => r.text()).then(text => {
-    const blocks = [...text.matchAll(/## Lyrics(?: \\d+)?[\\s\\S]*?```([\\s\\S]*?)```/g)];
-    pre.textContent = blocks.map(m => m[1].trim()).join('\\n\\n');
-  }).catch(error => { pre.textContent = String(error); });
-}
-</script>"""
-
 STYLE = """<style>
 body{font-family:sans-serif;max-width:60em;margin:1em auto;padding:0 1em;line-height:1.45}
 h1{border-bottom:2px solid #444}article{border-bottom:1px solid #ccc;padding:.7em 0}
@@ -231,12 +233,17 @@ def make_album_page(album_name: str, tracks: list[dict], story_section: dict | N
     out.append("<h2>Tracks</h2>")
     for track in tracks:
         title = html.escape(track["title"])
+        lyrics_text = track.get("lyrics_text", "")
+        meta_lines = [f"Playlist: {track.get('playlist', '')}", f"Suno: {track.get('url', '')}"]
         out.append(
             f'<article><h3>{track["number"]:02d} — {title}</h3>'
             f'<audio controls preload="none" src="../{html.escape(track["audio"])}"></audio>'
             f'<details><summary>Lyrics and metadata</summary>'
             f'<p class="meta">Style: {html.escape(track.get("style", ""))}</p>'
-            f'<pre data-source="../{html.escape(track["lyrics"])}">Loading...</pre></details></article>')
+            f'<p class="meta">{html.escape(" | ".join(meta_lines))}</p>'
+            f'<p class="meta">Lyrics file: <a href="../{html.escape(track["lyrics"])}">'
+            f'{html.escape(track["lyrics"].split("/")[-1])}</a></p>'
+            f'<pre>{html.escape(lyrics_text) if lyrics_text else "[No lyrics found]"}</pre></details></article>')
     if originals:
         out.append("<h2>Original files</h2>")
         for path, story in originals:
@@ -255,7 +262,6 @@ def make_album_page(album_name: str, tracks: list[dict], story_section: dict | N
             rel = f"../tuxguitar/{album_name}/{path.name}"
             out.append(f'<li><a href="{html.escape(rel)}">{html.escape(path.name)}</a></li>')
         out.append("</ul>")
-    out.append(LYRICS_SCRIPT)
     out.append("</html>")
     return "\n".join(out) + "\n"
 
@@ -385,7 +391,8 @@ def main() -> int:
                               f"# {title}\n\n## Lyrics (EN)\n\n```\n{lyric}\n```\n", encoding="utf-8")
         entry = {"number": number, "title": title, "album": album_name,
                  "audio": f"audio/{album_name}/{mp3.name}", "lyrics": f"lyrics/{album_name}/{lyric_file.name}",
-                 "url": track.get("url", ""), "playlist": playlist.get("title", ""), "style": track.get("genre", "")}
+                 "url": track.get("url", ""), "playlist": playlist.get("title", ""), "style": track.get("genre", ""),
+                 "lyrics_text": track.get("lyrics", "") or lyric}
         release_tracks.append(entry)
         album_pages.setdefault(album_name, []).append(entry)
     print(f"Audio: {renamed} renamed, {encoded} encoded, {len(numbered) - renamed - encoded} kept")
