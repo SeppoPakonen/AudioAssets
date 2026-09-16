@@ -571,17 +571,31 @@ def make_originals_page(album_name: str, originals: list[tuple[Path, str]], nav_
     return "\n".join(out) + "\n"
 
 
+def make_foreword_page(foreword_html: str, has_face: bool, nav_html: str = "") -> str:
+    out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
+           "<title>Steve Chill — Foreword</title>", STYLE, nav_html,
+           "<h1>Steve Chill — All Demos 2026-09 — Foreword</h1>"]
+    if has_face:
+        out.append('<img src="face.jpg" alt="Steve Chill" style="float:right;max-width:160px;border-radius:4px;margin:0 0 1em 1em">')
+    if foreword_html:
+        out.append('<section class="story">' + foreword_html + "</section>")
+    out.append(nav_html)
+    out.append("</html>")
+    return "\n".join(out) + "\n"
+
+
 def make_index(albums: list[dict], foreword_html: str, unsorted: list[Path],
-               playlist_groups: dict[str, int], has_face: bool, has_qa: bool) -> str:
+               playlist_groups: dict[str, int], has_face: bool, has_qa: bool,
+               has_foreword: bool) -> str:
     out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
            "<title>Steve Chill - All Demos 2026-09</title>", STYLE,
            "<h1>Steve Chill — All Demos 2026-09</h1>"]
     if has_face:
         out.append('<img src="face.jpg" alt="Steve Chill" style="float:right;max-width:160px;border-radius:4px;margin:0 0 1em 1em">')
+    if has_foreword:
+        out.append('<p><a href="foreword.html">Foreword</a></p>')
     if has_qa:
         out.append('<p><a href="qa.html">Questions &amp; Answers</a></p>')
-    if foreword_html:
-        out.append('<section class="story">' + foreword_html + "</section>")
     out.append("<h2>Playlists</h2><ul>")
     for name, count in playlist_groups.items():
         out.append(f'<li>{name} <span class="meta">({count} tracks)</span>: '
@@ -772,12 +786,18 @@ def main() -> int:
         foreword, sections = parse_story(story_path) if story_path.exists() else ("", {})
         foreword_html = markdown_to_html(foreword) if foreword else ""
 
-    # Author photo and Q&A page.
+    # Author photo, Foreword page and Q&A page.
     has_face = False
     face = notes_dir / "face.jpg"
     if face.is_file():
         shutil.copyfile(face, args.output / "face.jpg")
         has_face = True
+    has_foreword = False
+    if foreword_html:
+        (args.output / "foreword.html").write_text(
+            make_foreword_page(foreword_html, has_face,
+                               '<p><a href="index.html">All Demos 2026-09</a></p>'), encoding="utf-8")
+        has_foreword = True
     has_qa = False
     qa_md = notes_dir / "QA.md"
     if qa_md.exists():
@@ -915,7 +935,8 @@ def main() -> int:
                             "tracks": len(album_pages.get(album_name, []))})
     (args.output / "index.html").write_text(
         make_index(albums_meta, foreword_html, unsorted,
-                   {name: len(items) for name, items in groups.items()}, has_face, has_qa),
+                   {name: len(items) for name, items in groups.items()}, has_face, has_qa,
+                   has_foreword),
         encoding="utf-8")
     print(f"Release written to {args.output}")
     return 0
