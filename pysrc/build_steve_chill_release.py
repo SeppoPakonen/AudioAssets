@@ -496,7 +496,7 @@ def album_nav(albums_sorted: list[str], current: str, prefix: str = "") -> str:
 
 def make_album_page(album_name: str, tracks: list[dict], story_section: dict | None,
                     originals: list[tuple[Path, str]], tg_files: list[Path],
-                    nav_html: str = "") -> str:
+                    nav_html: str = "", midi_files: list[Path] | None = None) -> str:
     out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
            f"<title>Steve Chill - {html.escape(album_name)}</title>", STYLE,
            nav_html,
@@ -535,6 +535,12 @@ def make_album_page(album_name: str, tracks: list[dict], story_section: dict | N
         out.append("<h2>TuxGuitar scores (latest hand-written notation)</h2><ul>")
         for path in tg_files:
             rel = f"../tuxguitar/{album_name}/{path.name}"
+            out.append(f'<li><a href="{html.escape(rel)}">{html.escape(path.name)}</a></li>')
+        out.append("</ul>")
+    if midi_files:
+        out.append("<h2>MIDI exports</h2><ul>")
+        for path in midi_files:
+            rel = f"../midi/{album_name}/{path.name}"
             out.append(f'<li><a href="{html.escape(rel)}">{html.escape(path.name)}</a></li>')
         out.append("</ul>")
     out.append(nav_html)
@@ -581,6 +587,8 @@ def main() -> int:
     parser.add_argument("--music", type=Path, default=Path("/home/sblo/Musiikki"))
     parser.add_argument("--audio-assets", type=Path, default=Path("/home/sblo/AudioAssets"))
     parser.add_argument("--output", type=Path, default=Path("/musiikki/Musiikki/archive_org/Steve Chill - All Demos 2026-09"))
+    parser.add_argument("--musicxml", type=Path, default=Path("/home/sblo/tmp/musicxml"))
+    parser.add_argument("--midi", type=Path, default=Path("/home/sblo/tmp/midi"))
     parser.add_argument("--noise", default="-50dB")
     parser.add_argument("--silence", type=float, default=1.5)
     parser.add_argument("--apply", action="store_true")
@@ -823,6 +831,36 @@ def main() -> int:
             copied.append(target)
         tg_by_album[album_name] = copied
 
+    # MIDI exports converted from the TuxGuitar files.
+    midi_dir = args.output / "midi"
+    midi_source = args.midi
+    midi_by_stem = {norm(p.stem): p for p in midi_source.glob("*.mid")} if midi_source.is_dir() else {}
+    midi_by_album: dict[str, list[Path]] = {}
+    unmatched_tg = []
+    used_midi = set()
+    for album_name, tg_files in tg_by_album.items():
+        target_dir = midi_dir / album_name
+        target_dir.mkdir(parents=True, exist_ok=True)
+        copied = []
+        for tg in tg_files:
+            midi = midi_by_stem.get(norm(tg.stem))
+            if midi is None:
+                unmatched_tg.append(f"{album_name}/{tg.name}")
+                continue
+            used_midi.add(midi.name)
+            target = target_dir / (tg.stem + ".mid")
+            if not target.exists() or target.stat().st_mtime < midi.stat().st_mtime:
+                shutil.copyfile(midi, target)
+            copied.append(target)
+        if copied:
+            midi_by_album[album_name] = copied
+    unused_midi = sorted(p.name for p in midi_by_stem.values() if p.name not in used_midi)
+    if unmatched_tg:
+        print(f"WARNING: {len(unmatched_tg)} TuxGuitar files without MIDI: {unmatched_tg[:5]} ...")
+    if unused_midi:
+        print(f"WARNING: {len(unused_midi)} MIDI files without a TuxGuitar match: "
+              f"{[midi_by_stem[k].name for k in unused_midi[:5]]} ...")
+
     # Playlists at the release root (relative paths only).
     groups = playlist_groups(release_tracks)
     write_playlists(args.output, groups)
@@ -835,7 +873,7 @@ def main() -> int:
     (metadata_dir / "tracks.json").write_text(
         json.dumps(release_tracks, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     albums_meta = []
-    album_names = sorted(set(album_pages) | set(originals_by_album) | set(tg_by_album))
+    album_names = sorted(set(album_pages) | set(originals_by_album) | set(tg_by_album) | set(midi_by_album))
     for album_name in album_names:
         page_name = f"{album_name}.html"
         section = None
@@ -845,7 +883,7 @@ def main() -> int:
         nav = album_nav(album_names, album_name, prefix="../")
         page = make_album_page(album_name, album_pages.get(album_name, []), section,
                                originals_by_album.get(album_name, []), tg_by_album.get(album_name, []),
-                               nav)
+                               nav, midi_by_album.get(album_name, []))
         (albums_dir / page_name).write_text(page, encoding="utf-8")
         albums_meta.append({"name": album_name, "page": page_name,
                             "tracks": len(album_pages.get(album_name, []))})
