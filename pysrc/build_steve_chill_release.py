@@ -61,8 +61,9 @@ def playlist_files(music: Path, album: int, version: int) -> list[Path]:
     return sorted(result)
 
 
-def load_playlist(music: Path, album: int, version: int) -> tuple[Path, dict]:
+def load_playlist(music: Path, album: int, version: int) -> tuple[Path, dict, bool]:
     candidates = playlist_files(music, album, version)
+    exact = bool(candidates)
     if not candidates:
         all_album = sorted(music.glob("playlist_Steve_Chill_*.json"))
         candidates = [path for path in all_album if re.search(rf"steve_chill_-?_{album}(?:_|-)", path.name.lower())]
@@ -86,7 +87,7 @@ def load_playlist(music: Path, album: int, version: int) -> tuple[Path, dict]:
         if not track.get("lyrics") and visited.get("lyrics"):
             track["lyrics"] = visited["lyrics"]
         merged.append(track)
-    return path, {**data, "tracks": merged}
+    return path, {**data, "tracks": merged}, exact
 
 
 def silence_segments(wav: Path, noise: str, silence: float) -> list[tuple[float, float]]:
@@ -107,6 +108,130 @@ def silence_segments(wav: Path, noise: str, silence: float) -> list[tuple[float,
     if starts and starts[-1] < duration and len(ends) < len(starts):
         boundaries.append((ends[-1] if ends else starts[-1], duration))
     return [(round(start, 3), round(end, 3)) for start, end in boundaries if end - start > 0.001]
+
+
+def track_seconds(track: dict) -> float | None:
+    match = re.match(r"^(\d+):(\d{2})$", (track.get("duration") or "").strip())
+    if not match:
+        return None
+    seconds = float(int(match.group(1)) * 60 + int(match.group(2)))
+    return seconds if seconds > 0 else None  # Suno shows 0:00 for broken tracks
+
+
+SHORT_SEGMENT = 30.0
+
+
+def align_segments(segments: list[tuple[float, float]], tracks: list[dict]) -> list[tuple]:
+    """Align audio segments to playlist tracks by duration (in order).
+
+    Returns a list of entries in wav order:
+      ("track", segment, track_dict, alt_take)
+      ("dropped", segment, None, None)      # short noise at the very start
+      ("unmatched_segment", segment, None, None)
+      ("unmatched_track", None, track_dict, None)
+    Segments shorter than SHORT_SEGMENT after a matched segment become an
+    "alt take" of that track (the song was split by an internal quiet part).
+    """
+    # Pair long segments to tracks with a global alignment (max matches,
+    # tolerance 4% of the track duration, min 4 seconds).
+    long_idx = [i for i, (s, e) in enumerate(segments) if e - s >= SHORT_SEGMENT]
+    segs = [(i, segments[i]) for i in long_idx]
+    n, m = len(segs), len(tracks)
+    dur = [track_seconds(t) for t in tracks]
+
+    def match(si: int, ti: int) -> bool:
+        if dur[ti] is None:
+            return False
+        length = segs[si][1][1] - segs[si][1][0]
+        return abs(length - dur[ti]) <= max(4.0, dur[ti] * 0.04)
+
+    dp = [[0] * (m + 1) for _ in range(n + 1)]
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            best = dp[i + 1][j + 1] + 1 if match(i, j) else -10 ** 9
+            dp[i][j] = max(best, dp[i + 1][j], dp[i][j + 1])
+    pairs = []
+    i = j = 0
+    while i < n and j < m:
+        if match(i, j) and dp[i][j] == dp[i + 1][j + 1] + 1:
+            pairs.append((segs[i][0], j))
+            i += 1
+            j += 1
+        elif dp[i][j] == dp[i + 1][j]:
+            pairs.append((segs[i][0], None))
+            i += 1
+        else:
+            pairs.append((None, j))
+            j += 1
+    while i < n:
+        pairs.append((segs[i][0], None))
+        i += 1
+    while j < m:
+        pairs.append((None, j))
+        j += 1
+
+    # Merge the alignment with the short segments, preserving wav order.
+    pair_by_seg = {si: ti for si, ti in pairs if si is not None}
+    unmatched_tracks = [ti for si, ti in pairs if si is None]
+    result = []
+    matched_any = False
+    for si in range(len(segments)):
+        if si in pair_by_seg:
+            ti = pair_by_seg[si]
+            if ti is None:
+                result.append(("unmatched_segment", segments[si], None, None))
+            else:
+                result.append(("track", segments[si], tracks[ti], False))
+                matched_any = True
+        else:  # short segment
+            if not matched_any:
+                result.append(("dropped", segments[si], None, None))
+            else:
+                prev_track = next(e[2] for e in reversed(result) if e[0] == "track")
+                result.append(("track", segments[si], prev_track, True))
+    # Post-pair tracks without a usable duration (Suno shows 0:00) when exactly
+    # one unmatched long segment sits at their ordinal position.
+    unmatched_segments = [e for e in result if e[0] == "unmatched_segment"]
+    for ti in unmatched_tracks:
+        track = tracks[ti]
+        prev_seg = max((si for si in pair_by_seg if pair_by_seg[si] is not None and pair_by_seg[si] < ti),
+                       default=None)
+        next_seg = min((si for si in pair_by_seg if pair_by_seg[si] is not None and pair_by_seg[si] > ti),
+                       default=None)
+        candidates = [e for e in unmatched_segments
+                      if (prev_seg is None or segments.index(e[1]) > prev_seg)
+                      and (next_seg is None or segments.index(e[1]) < next_seg)]
+        if len(candidates) == 1:
+            entry = candidates[0]
+            result[result.index(entry)] = ("track", entry[1], track, False)
+            unmatched_segments.remove(entry)
+            continue
+        result.append(("unmatched_track", None, track, None))
+    return result
+
+
+def index_align(segments: list[tuple[float, float]], tracks: list[dict]) -> list[tuple]:
+    """Fallback pairing by order for playlists without reliable durations."""
+    result = []
+    matched_any = False
+    ti = 0
+    for segment in segments:
+        if segment[1] - segment[0] < SHORT_SEGMENT:
+            if not matched_any:
+                result.append(("dropped", segment, None, None))
+            else:
+                prev_track = next(e[2] for e in reversed(result) if e[0] == "track")
+                result.append(("track", segment, prev_track, True))
+            continue
+        if ti < len(tracks):
+            result.append(("track", segment, tracks[ti], False))
+            matched_any = True
+            ti += 1
+        else:
+            result.append(("unmatched_segment", segment, None, None))
+    for track in tracks[ti:]:
+        result.append(("unmatched_track", None, track, None))
+    return result
 
 
 def read_song_docs(audio_assets: Path) -> dict[str, Path]:
@@ -286,6 +411,55 @@ def paragraphs(text: str) -> str:
     return "\n".join(f"<p>{html.escape(b).replace(chr(10), '<br>')}</p>" for b in blocks)
 
 
+def md_inline(text: str) -> str:
+    text = html.escape(text)
+    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', text)
+    text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
+    text = re.sub(r"(?<!\w)\*([^*]+)\*(?!\w)", r"<em>\1</em>", text)
+    return text
+
+
+def markdown_to_html(text: str) -> str:
+    """Small Markdown subset: headings, bold/italic, links, lists, paragraphs."""
+    out, para, in_list = [], [], False
+
+    def flush_para():
+        if para:
+            out.append("<p>" + "<br>".join(md_inline(x) for x in para) + "</p>")
+            para.clear()
+
+    def close_list():
+        nonlocal in_list
+        if in_list:
+            out.append("</ul>")
+            in_list = False
+
+    for line in text.splitlines():
+        stripped = line.strip()
+        heading = re.match(r"^(#{1,4})\s+(.*)$", stripped)
+        item = re.match(r"^[-*]\s+(.*)$", stripped)
+        if heading:
+            flush_para()
+            close_list()
+            level = min(len(heading.group(1)) + 1, 6)
+            out.append(f"<h{level}>{md_inline(heading.group(2))}</h{level}>")
+        elif item:
+            flush_para()
+            if not in_list:
+                out.append("<ul>")
+                in_list = True
+            out.append(f"<li>{md_inline(item.group(1))}</li>")
+        elif not stripped:
+            flush_para()
+            close_list()
+        else:
+            close_list()
+            para.append(line.rstrip())
+    flush_para()
+    close_list()
+    return "\n".join(out)
+
+
 def make_album_page(album_name: str, tracks: list[dict], story_section: dict | None,
                     originals: list[tuple[Path, str]], tg_files: list[Path]) -> str:
     out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
@@ -331,13 +505,17 @@ def make_album_page(album_name: str, tracks: list[dict], story_section: dict | N
     return "\n".join(out) + "\n"
 
 
-def make_index(albums: list[dict], foreword: str, unsorted: list[Path],
-               playlist_groups: dict[str, int]) -> str:
+def make_index(albums: list[dict], foreword_html: str, unsorted: list[Path],
+               playlist_groups: dict[str, int], has_face: bool, has_qa: bool) -> str:
     out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
            "<title>Steve Chill - All Demos 2026-09</title>", STYLE,
            "<h1>Steve Chill — All Demos 2026-09</h1>"]
-    if foreword:
-        out.append('<section class="story"><h2>Foreword</h2>' + paragraphs(foreword) + "</section>")
+    if has_face:
+        out.append('<img src="face.jpg" alt="Steve Chill" style="float:right;max-width:160px;border-radius:4px;margin:0 0 1em 1em">')
+    if has_qa:
+        out.append('<p><a href="qa.html">Questions &amp; Answers</a></p>')
+    if foreword_html:
+        out.append('<section class="story">' + foreword_html + "</section>")
     out.append("<h2>Playlists</h2><ul>")
     for name, count in playlist_groups.items():
         out.append(f'<li>{name} <span class="meta">({count} tracks)</span>: '
@@ -382,18 +560,36 @@ def main() -> int:
     for wav in sorted(args.music.glob("SC*v*.wav"), key=wav_key):
         album, version = wav_key(wav)
         try:
-            playlist_path, playlist = load_playlist(args.music, album, version)
+            playlist_path, playlist, exact = load_playlist(args.music, album, version)
         except RuntimeError as error:
             errors.append(str(error))
             print(f"ERROR: {error}")
             continue
         segments = silence_segments(wav, args.noise, args.silence)
         tracks = [track for track in playlist["tracks"] if not is_excluded_track(track)]
-        print(f"{wav.name}: {len(segments)} segments, {len(tracks)} playlist tracks")
-        if len(segments) != len(tracks):
-            print(f"  WARNING: using {min(len(segments), len(tracks))}; extra/missing items are not guessed")
-        for index, (track, segment) in enumerate(zip(tracks, segments), 1):
-            plans.append((wav, playlist_path, playlist, track, segment, index, docs.get(norm(track.get("title", "")))))
+        usable = sum(1 for track in tracks if track_seconds(track))
+        if exact and tracks and usable / len(tracks) >= 0.8:
+            aligned = align_segments(segments, tracks)
+        else:
+            aligned = index_align(segments, tracks)
+        seg_count = sum(1 for e in aligned if e[0] in ("track", "unmatched_segment", "dropped"))
+        used = [e for e in aligned if e[0] == "track"]
+        print(f"{wav.name}: {seg_count} segments, {len(tracks)} playlist tracks, {len(used)} aligned")
+        for kind, segment, track, alt in aligned:
+            if kind == "dropped":
+                print(f"  dropped noise segment: {segment[1]-segment[0]:.1f}s at {segment[0]:.1f}s")
+            elif kind == "unmatched_segment":
+                print(f"  WARNING: unmatched audio segment: {segment[1]-segment[0]:.1f}s at {segment[0]:.1f}s")
+            elif kind == "unmatched_track":
+                print(f"  WARNING: no audio for playlist track: {track.get('title')}")
+            elif alt:
+                print(f"  alt take: {track.get('title')} ({segment[1]-segment[0]:.1f}s at {segment[0]:.1f}s)")
+        for index, (kind, segment, track, alt) in enumerate((e for e in aligned if e[0] == "track"), 1):
+            entry_track = dict(track)
+            if alt:
+                entry_track["title"] = entry_track.get("title", "") + " (alt take)"
+            plans.append((wav, playlist_path, playlist, entry_track, segment, index,
+                          docs.get(norm(track.get("title", "")))))
     print(f"Planned release tracks: {len(plans)}")
     if errors:
         print(f"Unresolved WAV/playlist mappings: {len(errors)}")
@@ -469,9 +665,32 @@ def main() -> int:
         album_pages.setdefault(album_name, []).append(entry)
     print(f"Audio: {renamed} renamed, {encoded} encoded, {len(numbered) - renamed - encoded} kept")
 
-    # Story-driven originals organization.
-    story_path = args.output / ".notes" / "originals-story.txt"
-    foreword, sections = parse_story(story_path) if story_path.exists() else ("", {})
+    # Foreword: .notes/FOREWORD.md (Markdown) wins over the story file foreword.
+    notes_dir = args.output / ".notes"
+    foreword_md = notes_dir / "FOREWORD.md"
+    story_path = notes_dir / "originals-story.txt"
+    if foreword_md.exists():
+        foreword_html = markdown_to_html(foreword_md.read_text(encoding="utf-8"))
+        _, sections = parse_story(story_path) if story_path.exists() else ("", {})
+    else:
+        foreword, sections = parse_story(story_path) if story_path.exists() else ("", {})
+        foreword_html = paragraphs(foreword) if foreword else ""
+
+    # Author photo and Q&A page.
+    has_face = False
+    face = notes_dir / "face.jpg"
+    if face.is_file():
+        shutil.copyfile(face, args.output / "face.jpg")
+        has_face = True
+    has_qa = False
+    qa_md = notes_dir / "QA.md"
+    if qa_md.exists():
+        qa_html = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
+                   "<title>Steve Chill — Q&amp;A</title>", STYLE,
+                   '<p><a href="index.html">All Demos 2026-09</a></p>',
+                   markdown_to_html(qa_md.read_text(encoding="utf-8")), "</html>\n"]
+        (args.output / "qa.html").write_text("\n".join(qa_html), encoding="utf-8")
+        has_qa = True
     originals_root = args.output / "originals"
     originals_by_album: dict[str, list[tuple[Path, str]]] = {}
     missing_story_files = []
@@ -543,7 +762,8 @@ def main() -> int:
         albums_meta.append({"name": album_name, "page": page_name,
                             "tracks": len(album_pages.get(album_name, []))})
     (args.output / "index.html").write_text(
-        make_index(albums_meta, foreword, unsorted, {name: len(items) for name, items in groups.items()}),
+        make_index(albums_meta, foreword_html, unsorted,
+                   {name: len(items) for name, items in groups.items()}, has_face, has_qa),
         encoding="utf-8")
     print(f"Release written to {args.output}")
     return 0
