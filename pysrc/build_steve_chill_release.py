@@ -620,6 +620,9 @@ def main() -> int:
                 entry_track["title"] = entry_track.get("title", "") + " (alt take)"
             plans.append((wav, playlist_path, playlist, entry_track, segment, index,
                           docs.get(norm(track.get("title", "")))))
+    # Distinguish repeated songs across WAV versions: second and later
+    # occurrences of the same base title within an album get "(take N)".
+    take_counter: dict[tuple[str, str], int] = {}
     print(f"Planned release tracks: {len(plans)}")
     if errors:
         print(f"Unresolved WAV/playlist mappings: {len(errors)}")
@@ -635,6 +638,16 @@ def main() -> int:
     for album_name in sorted(per_album):
         for number, plan in enumerate(per_album[album_name], 1):
             numbered.append((number, album_name, plan))
+    # Distinguish repeated songs across WAV versions: second and later
+    # occurrences of the same base title within an album get "(take N)".
+    take_counter: dict[tuple[str, str], int] = {}
+    for position, (number, album_name, plan) in enumerate(numbered):
+        entry_track = plan[3]
+        key = (album_name, norm(re.sub(r" \((?:alt take|take \d+)\)$", "", entry_track["title"])))
+        take_counter[key] = take_counter.get(key, 0) + 1
+        if take_counter[key] > 1:
+            entry_track["title"] = re.sub(r" \((?:alt take|take \d+)\)$", "", entry_track["title"]) \
+                + f" (take {take_counter[key]})"
 
     # Old flat naming (for rename-without-reencode of existing files).
     base_names = [f"Steve Chill - {safe_name(track.get('title', f'Track {index}'))}.mp3"
@@ -670,13 +683,19 @@ def main() -> int:
         mp3.parent.mkdir(parents=True, exist_ok=True)
         lyric_file.parent.mkdir(parents=True, exist_ok=True)
         if not mp3.exists():
+            base_title = re.sub(r" \((?:alt take|take \d+)\)$", "", title)
+            rename_sources = [
+                audio_dir / album_name / f"{number:02d} - Steve Chill - {safe_name(base_title)}.mp3",
+            ]
             old_base = f"Steve Chill - {safe_name(title)}.mp3"
             if old_base in duplicate_bases:
                 old_base = f"Steve Chill - {safe_name(title)} ({wav.stem}-{index:03d}).mp3"
-            old_mp3 = audio_dir / album_name / old_base
-            if old_mp3.exists():
-                old_mp3.rename(mp3)
-                renamed += 1
+            rename_sources.append(audio_dir / album_name / old_base)
+            for old_mp3 in rename_sources:
+                if old_mp3.exists():
+                    old_mp3.rename(mp3)
+                    renamed += 1
+                    break
             else:
                 temp_wav = tmp_dir / f"{wav.stem}-{index:03d} - {safe_name(title)}.wav"
                 subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
@@ -685,8 +704,16 @@ def main() -> int:
                 subprocess.run(["lame", "--silent", "-V0", "--resample", "44.1", str(temp_wav), str(mp3)], check=True)
                 encoded += 1
         lyric = lyrics_from_md(doc)
-        lyric_file.write_text(doc.read_text(encoding="utf-8") if doc else
-                              f"# {title}\n\n## Lyrics (EN)\n\n```\n{lyric}\n```\n", encoding="utf-8")
+        is_take = bool(re.search(r" \((?:alt take|take \d+)\)$", title))
+        if is_take and track.get("lyrics"):
+            lyric_file.write_text(
+                f"# {title}\n\n## Meta\n- Playlist: {playlist.get('title', '')}\n"
+                f"- URL: {track.get('url', '')}\n\n## Production/Style\n\n```\n"
+                f"{track.get('genre', '')}\n```\n\n## Lyrics (EN)\n\n```\n"
+                f"{track['lyrics']}\n```\n", encoding="utf-8")
+        else:
+            lyric_file.write_text(doc.read_text(encoding="utf-8") if doc else
+                                  f"# {title}\n\n## Lyrics (EN)\n\n```\n{lyric}\n```\n", encoding="utf-8")
         entry = {"number": number, "title": title, "album": album_name,
                  "audio": f"audio/{album_name}/{mp3.name}", "lyrics": f"lyrics/{album_name}/{lyric_file.name}",
                  "url": track.get("url", ""), "playlist": playlist.get("title", ""), "style": track.get("genre", ""),
