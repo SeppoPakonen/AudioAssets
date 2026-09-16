@@ -859,7 +859,7 @@ def main() -> int:
         print(f"WARNING: {len(unmatched_tg)} TuxGuitar files without MIDI: {unmatched_tg[:5]} ...")
     if unused_midi:
         print(f"WARNING: {len(unused_midi)} MIDI files without a TuxGuitar match: "
-              f"{[midi_by_stem[k].name for k in unused_midi[:5]]} ...")
+              f"{unused_midi[:5]} ...")
 
     # Playlists at the release root (relative paths only).
     groups = playlist_groups(release_tracks)
