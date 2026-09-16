@@ -325,10 +325,17 @@ def resolve_original(originals_root: Path, name: str) -> Path | None:
             stem = stem[:-len(ext)]
             break
     wanted = norm(stem)
-    for path in originals_root.rglob("*"):
-        if path.is_file() and norm(path.stem) == wanted:
+    files = [p for p in originals_root.rglob("*") if p.is_file() and norm(p.stem) == wanted]
+    if not files:
+        return None
+    # Prefer the exact extension from the story, then any order.
+    for path in files:
+        if path.name.lower() == name.lower():
             return path
-    return None
+    for path in files:
+        if path.suffix.lower() == Path(name).suffix.lower():
+            return path
+    return files[0]
 
 
 # ---------------------------------------------------------------------------
@@ -481,9 +488,9 @@ def album_nav(albums_sorted: list[str], current: str, prefix: str = "") -> str:
     nxt = albums_sorted[index + 1] if index + 1 < len(albums_sorted) else None
     links = [f'<a href="{prefix}index.html">All Albums</a>']
     if prev:
-        links.append(f'<a href="{prefix}{html.escape(prev)}.html">Previous album</a>')
+        links.append(f'<a href="{html.escape(prev)}.html">Previous album</a>')
     if nxt:
-        links.append(f'<a href="{prefix}{html.escape(nxt)}.html">Next album</a>')
+        links.append(f'<a href="{html.escape(nxt)}.html">Next album</a>')
     return '<nav><p>' + " · ".join(links) + "</p></nav>"
 
 
@@ -751,6 +758,13 @@ def main() -> int:
     originals_root = args.output / "originals"
     originals_by_album: dict[str, list[tuple[Path, str]]] = {}
     missing_story_files = []
+
+    # Pass 1: resolve every story reference against the current filesystem and
+    # let the FIRST section that mentions a file claim it. Later references to
+    # the same file keep pointing at the claimed location (the story sometimes
+    # repeats a file on purpose, e.g. mislocated songs).
+    claims: dict[str, tuple[str, str]] = {}  # resolved name -> (album, story)
+    claim_order: list[tuple[str, str, str, str]] = []  # (album, story, resolved_name, story_name)
     for number, section in sorted(sections.items()):
         album_name = album_map.get(number, Path(f"{number}")).name if number != "00" else "00 Early years"
         for filenames, story in section["entries"]:
@@ -759,12 +773,25 @@ def main() -> int:
                 if source is None:
                     missing_story_files.append(name)
                     continue
-                target_dir = originals_root / album_name
-                target_dir.mkdir(parents=True, exist_ok=True)
-                target = target_dir / source.name
-                if source != target:
-                    source.rename(target)
-                originals_by_album.setdefault(album_name, []).append((target, story))
+                if source.name not in claims:
+                    claims[source.name] = (album_name, story)
+                claim_album, claim_story = claims[source.name]
+                claim_order.append((claim_album, claim_story, source.name, name))
+
+    # Pass 2: move claimed files into their album folder, then build page lists.
+    for album_name, story, resolved_name, story_name in claim_order:
+        source = originals_root / resolved_name
+        if not source.is_file():
+            source = resolve_original(originals_root, story_name)
+        if source is None:
+            missing_story_files.append(story_name)
+            continue
+        target_dir = originals_root / album_name
+        target_dir.mkdir(parents=True, exist_ok=True)
+        target = target_dir / source.name
+        if source != target:
+            source.rename(target)
+        originals_by_album.setdefault(album_name, []).append((target, story))
     # Drop originals album folders that became empty after remapping.
     if originals_root.is_dir():
         for sub in sorted(originals_root.iterdir()):
