@@ -416,11 +416,17 @@ def md_inline(text: str) -> str:
     text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', text)
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"(?<!\w)\*([^*]+)\*(?!\w)", r"<em>\1</em>", text)
+    text = re.sub(r"(?<!href=&quot;)((?:https?://)[^\s<]+)", r'<a href="\1">\1</a>', text)
     return text
 
 
 def markdown_to_html(text: str) -> str:
-    """Small Markdown subset: headings, bold/italic, links, lists, paragraphs."""
+    """Small Markdown subset: headings, section titles, bold/italic, links, lists, paragraphs.
+
+    A short line ending with ":" that is followed by bullets is rendered as a
+    section title (h3), so "Story:", "License:", "Contact:" become real tags.
+    """
+    lines = text.splitlines()
     out, para, in_list = [], [], False
 
     def flush_para():
@@ -434,15 +440,24 @@ def markdown_to_html(text: str) -> str:
             out.append("</ul>")
             in_list = False
 
-    for line in text.splitlines():
+    for index, line in enumerate(lines):
         stripped = line.strip()
         heading = re.match(r"^(#{1,4})\s+(.*)$", stripped)
         item = re.match(r"^[-*]\s+(.*)$", stripped)
+        rest = "\n".join(lines[index + 1:]).lstrip()
+        label = stripped.rstrip(":").strip()
+        is_section_title = (stripped.endswith(":")
+                            and len(label.split()) <= 2 and "," not in label
+                            and not heading and not item)
         if heading:
             flush_para()
             close_list()
             level = min(len(heading.group(1)) + 1, 6)
             out.append(f"<h{level}>{md_inline(heading.group(2))}</h{level}>")
+        elif is_section_title:
+            flush_para()
+            close_list()
+            out.append(f"<h3>{md_inline(stripped.rstrip(':'))}</h3>")
         elif item:
             flush_para()
             if not in_list:
@@ -460,11 +475,24 @@ def markdown_to_html(text: str) -> str:
     return "\n".join(out)
 
 
+def album_nav(albums_sorted: list[str], current: str, prefix: str = "") -> str:
+    index = albums_sorted.index(current)
+    prev = albums_sorted[index - 1] if index > 0 else None
+    nxt = albums_sorted[index + 1] if index + 1 < len(albums_sorted) else None
+    links = [f'<a href="{prefix}index.html">All Albums</a>']
+    if prev:
+        links.append(f'<a href="{prefix}{html.escape(prev)}.html">Previous album</a>')
+    if nxt:
+        links.append(f'<a href="{prefix}{html.escape(nxt)}.html">Next album</a>')
+    return '<nav><p>' + " · ".join(links) + "</p></nav>"
+
+
 def make_album_page(album_name: str, tracks: list[dict], story_section: dict | None,
-                    originals: list[tuple[Path, str]], tg_files: list[Path]) -> str:
+                    originals: list[tuple[Path, str]], tg_files: list[Path],
+                    nav_html: str = "") -> str:
     out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
            f"<title>Steve Chill - {html.escape(album_name)}</title>", STYLE,
-           f'<p><a href="../index.html">All albums</a></p>',
+           nav_html,
            f"<h1>{html.escape(album_name)}</h1>"]
     if story_section and story_section["intro"]:
         out.append('<section class="story"><h2>Story</h2>' +
@@ -484,6 +512,7 @@ def make_album_page(album_name: str, tracks: list[dict], story_section: dict | N
             f'{html.escape(track["lyrics"].split("/")[-1])}</a></p>'
             f'<pre>{html.escape(lyrics_text) if lyrics_text else "[No lyrics found]"}</pre></details></article>')
     if originals:
+        out.append(nav_html)
         out.append("<h2>Original files</h2>")
         for path, story in originals:
             rel = f"../originals/{album_name}/{path.name}"
@@ -501,6 +530,7 @@ def make_album_page(album_name: str, tracks: list[dict], story_section: dict | N
             rel = f"../tuxguitar/{album_name}/{path.name}"
             out.append(f'<li><a href="{html.escape(rel)}">{html.escape(path.name)}</a></li>')
         out.append("</ul>")
+    out.append(nav_html)
     out.append("</html>")
     return "\n".join(out) + "\n"
 
@@ -674,7 +704,7 @@ def main() -> int:
         _, sections = parse_story(story_path) if story_path.exists() else ("", {})
     else:
         foreword, sections = parse_story(story_path) if story_path.exists() else ("", {})
-        foreword_html = paragraphs(foreword) if foreword else ""
+        foreword_html = markdown_to_html(foreword) if foreword else ""
 
     # Author photo and Q&A page.
     has_face = False
@@ -750,14 +780,17 @@ def main() -> int:
     (metadata_dir / "tracks.json").write_text(
         json.dumps(release_tracks, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     albums_meta = []
-    for album_name in sorted(set(album_pages) | set(originals_by_album) | set(tg_by_album)):
+    album_names = sorted(set(album_pages) | set(originals_by_album) | set(tg_by_album))
+    for album_name in album_names:
         page_name = f"{album_name}.html"
         section = None
         number = album_name[:2]
         if number in sections:
             section = sections[number]
+        nav = album_nav(album_names, album_name, prefix="../")
         page = make_album_page(album_name, album_pages.get(album_name, []), section,
-                               originals_by_album.get(album_name, []), tg_by_album.get(album_name, []))
+                               originals_by_album.get(album_name, []), tg_by_album.get(album_name, []),
+                               nav)
         (albums_dir / page_name).write_text(page, encoding="utf-8")
         albums_meta.append({"name": album_name, "page": page_name,
                             "tracks": len(album_pages.get(album_name, []))})
