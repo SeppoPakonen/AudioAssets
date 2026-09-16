@@ -77,7 +77,7 @@ def load_playlist(music: Path, album: int, version: int) -> tuple[Path, dict, bo
     if not tracks:
         raise RuntimeError(f"Playlist has no tracks: {path}")
     # Enrich track entries with the long per-song style/lyrics from visited_tracks.
-    visited_by_url = {item.get("url"): item for item in data.get("visited_tracks", [])}
+    visited_by_url = {item.get("url"): item for item in (data.get("visited_tracks") or [])}
     merged = []
     for track in tracks:
         track = dict(track)
@@ -247,7 +247,8 @@ def lyrics_from_md(path: Path | None) -> str:
         return ""
     text = path.read_text(encoding="utf-8", errors="replace")
     match = re.search(r"(?ms)^## Lyrics(?: \d+)?\s*\n\s*```\n(.*?)\n```", text)
-    return match.group(1).strip() if match else ""
+    lyric = match.group(1).strip() if match else ""
+    return "" if lyric == "[No lyrics found]" else lyric
 
 
 def album_dirs(audio_assets: Path) -> dict[str, Path]:
@@ -360,7 +361,7 @@ def classify_lyrics(text: str) -> str:
     """Return "instrumental", "finnish" or "english" based on the lyrics text."""
     body = re.sub(r"\[[^\]]*\]", " ", text or "")
     body = re.sub(r"\s+", " ", body).strip()
-    if not body:
+    if not body or body.lower() == "no lyrics found":
         return "instrumental"
     words = re.findall(r"[a-zA-ZåäöÅÄÖ']+", body.lower())
     finnish = sum(1 for w in words if w in FINNISH_WORDS) + 2 * sum(1 for c in body.lower() if c in "äöå")
@@ -410,7 +411,16 @@ body{font-family:sans-serif;max-width:60em;margin:1em auto;padding:0 1em;line-he
 h1{border-bottom:2px solid #444}article{border-bottom:1px solid #ccc;padding:.7em 0}
 audio{width:100%;margin:.4em 0}pre{white-space:pre-wrap;background:#f6f6f6;padding:.8em}
 ol.albums li{margin:.3em 0}.story p{margin:.6em 0}.meta{color:#666;font-size:.9em}
-</style>"""
+</style>
+<script>
+for (const player of document.querySelectorAll('audio')) {
+  player.addEventListener('play', () => {
+    for (const other of document.querySelectorAll('audio')) {
+      if (other !== player) other.pause();
+    }
+  });
+}
+</script>"""
 
 
 def paragraphs(text: str) -> str:
@@ -519,18 +529,8 @@ def make_album_page(album_name: str, tracks: list[dict], story_section: dict | N
             f'{html.escape(track["lyrics"].split("/")[-1])}</a></p>'
             f'<pre>{html.escape(lyrics_text) if lyrics_text else "[No lyrics found]"}</pre></details></article>')
     if originals:
-        out.append(nav_html)
-        out.append("<h2>Original files</h2>")
-        for path, story in originals:
-            rel = f"../originals/{album_name}/{path.name}"
-            escaped = html.escape(path.name)
-            if path.suffix.lower() in AUDIO_EXTS:
-                out.append(f'<article><h3>{escaped}</h3><audio controls preload="none" src="{html.escape(rel)}"></audio>')
-            else:
-                out.append(f'<article><h3><a href="{html.escape(rel)}">{escaped}</a></h3>')
-            if story:
-                out.append(paragraphs(story))
-            out.append("</article>")
+        out.append(f'<p><a href="{html.escape(album_name)} - Original files.html">'
+                   f'Some original files as evidence</a></p>')
     if tg_files:
         out.append("<h2>TuxGuitar scores (latest hand-written notation)</h2><ul>")
         for path in tg_files:
@@ -543,6 +543,29 @@ def make_album_page(album_name: str, tracks: list[dict], story_section: dict | N
             rel = f"../midi/{album_name}/{path.name}"
             out.append(f'<li><a href="{html.escape(rel)}">{html.escape(path.name)}</a></li>')
         out.append("</ul>")
+    out.append(nav_html)
+    out.append("</html>")
+    return "\n".join(out) + "\n"
+
+
+def make_originals_page(album_name: str, originals: list[tuple[Path, str]], nav_html: str) -> str:
+    out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
+           f"<title>Steve Chill - {html.escape(album_name)} - Original files</title>", STYLE,
+           nav_html,
+           f"<h1>{html.escape(album_name)}</h1>",
+           "<h2>Some original files as evidence</h2>",
+           "<p>These are some of the original files related to this album. "
+           "It is not a complete collection of every original file.</p>"]
+    for path, story in originals:
+        rel = f"../originals/{album_name}/{path.name}"
+        escaped = html.escape(path.name)
+        if path.suffix.lower() in AUDIO_EXTS:
+            out.append(f'<article><h3>{escaped}</h3><audio controls preload="none" src="{html.escape(rel)}"></audio>')
+        else:
+            out.append(f'<article><h3><a href="{html.escape(rel)}">{escaped}</a></h3>')
+        if story:
+            out.append(paragraphs(story))
+        out.append("</article>")
     out.append(nav_html)
     out.append("</html>")
     return "\n".join(out) + "\n"
@@ -885,6 +908,9 @@ def main() -> int:
                                originals_by_album.get(album_name, []), tg_by_album.get(album_name, []),
                                nav, midi_by_album.get(album_name, []))
         (albums_dir / page_name).write_text(page, encoding="utf-8")
+        if originals_by_album.get(album_name):
+            originals_page = make_originals_page(album_name, originals_by_album[album_name], nav)
+            (albums_dir / f"{album_name} - Original files.html").write_text(originals_page, encoding="utf-8")
         albums_meta.append({"name": album_name, "page": page_name,
                             "tracks": len(album_pages.get(album_name, []))})
     (args.output / "index.html").write_text(
