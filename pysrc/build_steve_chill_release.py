@@ -561,7 +561,8 @@ def make_index(albums: list[dict], foreword_html: str, unsorted: list[Path],
     out.append("</ul>")
     out.append("<h2>Albums</h2><ol class=\"albums\">")
     for album in albums:
-        out.append(f'<li><a href="albums/{html.escape(album["page"])}">{html.escape(album["name"])}</a> '
+        display = re.sub(r"^\d{2}\s+", "", album["name"])
+        out.append(f'<li><a href="albums/{html.escape(album["page"])}">{html.escape(display)}</a> '
                    f'<span class="meta">({album["tracks"]} tracks)</span></li>')
     out.append("</ol>")
     if unsorted:
