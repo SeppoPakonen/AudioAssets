@@ -584,14 +584,12 @@ def make_foreword_page(foreword_html: str, has_face: bool, nav_html: str = "") -
     return "\n".join(out) + "\n"
 
 
-def make_index(albums: list[dict], foreword_html: str, unsorted: list[Path],
-               playlist_groups: dict[str, int], has_face: bool, has_qa: bool,
+def make_index(albums: list[dict], unsorted: list[Path],
+               playlist_groups: dict[str, int], has_qa: bool,
                has_foreword: bool) -> str:
     out = ["<!doctype html>", '<html lang="en"><meta charset="utf-8">',
            "<title>Steve Chill - All Demos 2026-09</title>", STYLE,
            "<h1>Steve Chill — All Demos 2026-09</h1>"]
-    if has_face:
-        out.append('<img src="face.jpg" alt="Steve Chill" style="float:right;max-width:160px;border-radius:4px;margin:0 0 1em 1em">')
     if has_foreword:
         out.append('<p><a href="foreword.html">Foreword</a></p>')
     if has_qa:
@@ -934,8 +932,8 @@ def main() -> int:
         albums_meta.append({"name": album_name, "page": page_name,
                             "tracks": len(album_pages.get(album_name, []))})
     (args.output / "index.html").write_text(
-        make_index(albums_meta, foreword_html, unsorted,
-                   {name: len(items) for name, items in groups.items()}, has_face, has_qa,
+        make_index(albums_meta, unsorted,
+                   {name: len(items) for name, items in groups.items()}, has_qa,
                    has_foreword),
         encoding="utf-8")
     print(f"Release written to {args.output}")
