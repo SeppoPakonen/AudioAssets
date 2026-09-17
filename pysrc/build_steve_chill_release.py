@@ -628,6 +628,7 @@ def main() -> int:
     parser.add_argument("--silence", type=float, default=1.5)
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--clean", action="store_true")
+    parser.add_argument("--zip", action="store_true", help="create the distribution zip after applying")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)
     if args.apply and args.clean:
@@ -951,6 +952,15 @@ def main() -> int:
                    has_foreword),
         encoding="utf-8")
     print(f"Release written to {args.output}")
+    if args.zip:
+        zip_path = args.output.parent / f"{args.output.name}.zip"
+        if zip_path.exists():
+            zip_path.unlink()
+        subprocess.run(["zip", "-r", "-q", str(zip_path), args.output.name,
+                        "-x", f"{args.output.name}/.notes/*", f"{args.output.name}/.notes/",
+                        "*/.*", ".*"], cwd=args.output.parent, check=True)
+        size = zip_path.stat().st_size / (1024 * 1024)
+        print(f"Zip written to {zip_path} ({size:.1f} MiB)")
     return 0
 
 
