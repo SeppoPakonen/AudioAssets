@@ -865,12 +865,21 @@ def main() -> int:
         target_dir = tg_dir / album_name
         target_dir.mkdir(parents=True, exist_ok=True)
         copied = []
+        used_names = set()
         for tg in tg_files:
-            target = target_dir / tg.name
+            clean_name = re.sub(r"^_+\s*", "", tg.name)
+            target = target_dir / clean_name
+            if target.name in used_names:
+                target = target_dir / tg.name  # collision after trimming
+            used_names.add(target.name)
             if not target.exists() or target.stat().st_mtime < tg.stat().st_mtime:
                 shutil.copyfile(tg, target)
             copied.append(target)
         tg_by_album[album_name] = copied
+        # Remove stale files (e.g. old underscore-prefixed names).
+        for old in target_dir.glob("*.tg"):
+            if old.name not in {p.name for p in copied}:
+                old.unlink()
 
     # MIDI exports converted from the TuxGuitar files.
     midi_dir = args.output / "midi"
@@ -884,17 +893,22 @@ def main() -> int:
         target_dir.mkdir(parents=True, exist_ok=True)
         copied = []
         for tg in tg_files:
+            clean_name = re.sub(r"^_+\s*", "", tg.name)
             midi = midi_by_stem.get(norm(tg.stem))
             if midi is None:
                 unmatched_tg.append(f"{album_name}/{tg.name}")
                 continue
             used_midi.add(midi.name)
-            target = target_dir / (tg.stem + ".mid")
+            target = target_dir / (re.sub(r"^_+\s*", "", tg.stem) + ".mid")
             if not target.exists() or target.stat().st_mtime < midi.stat().st_mtime:
                 shutil.copyfile(midi, target)
             copied.append(target)
         if copied:
             midi_by_album[album_name] = copied
+            # Remove stale files (e.g. old underscore-prefixed names).
+            for old in target_dir.glob("*.mid"):
+                if old.name not in {p.name for p in copied}:
+                    old.unlink()
     unused_midi = sorted(p.name for p in midi_by_stem.values() if p.name not in used_midi)
     if unmatched_tg:
         print(f"WARNING: {len(unmatched_tg)} TuxGuitar files without MIDI: {unmatched_tg[:5]} ...")
