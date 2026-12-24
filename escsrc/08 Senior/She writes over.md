@@ -1,4 +1,0 @@
-```
-Hän kirjoittaa päälle...
-
-```

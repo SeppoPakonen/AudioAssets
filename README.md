@@ -6,7 +6,7 @@ The core of the repository is `escsrc/`: over 430 songs in open formats, grouped
 
 ## Files
 - `.tg` — TuxGuitar song files (the authoritative compositions). Press **F5** in TuxGuitar to see my comments for each song.
-- `.md` / `.txt` — lyrics, inspiration notes and album texts.
+- `.txt` — lyrics, inspiration notes and album texts.
 - `escsrc/Timeline/Timeline.upp` — open in TheIDE (Ultimate++) to browse all years and albums in order.
 
 ## Playing the songs

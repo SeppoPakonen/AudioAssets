@@ -1,4 +1,0 @@
-```
-Väkisin erilainen...
-
-```
