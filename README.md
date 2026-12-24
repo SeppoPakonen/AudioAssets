@@ -13,4 +13,4 @@ The core of the repository is `escsrc/`: over 430 songs in open formats, grouped
 Enable the FluidSynth output plugin in TuxGuitar and add a GM soundfont (e.g. [FluidR3_GM.sf2](http://www.ronimusic.com/sf2/FluidR3_GM.sf2)), then select it under Tools → Settings → Sound.
 
 ## License
-Usage permitted under a custom license. Please contact me for commercial usage.
+Audio Assets © 2001 by Seppo Pakonen is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/

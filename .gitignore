@@ -1,0 +1,10 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# local scratch and build output
+tmp/
+bin/
+node_modules/
