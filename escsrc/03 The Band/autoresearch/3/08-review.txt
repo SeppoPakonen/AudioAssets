@@ -1,0 +1,51 @@
+# Review: Song 8
+
+## Files Reviewed
+
+- Title: `08-title.txt`
+- Style: `08-style.txt`
+- Text: `08-text.txt`
+
+## Short Summary
+Second chorus and grounded verse detail make this feel like a full song rather than an interlude.
+
+## Title Review
+Title: **Into Space**
+
+Strong.
+
+## Style Review
+Strong.
+
+## Lyrics Review
+Now has a better arc and repeatable hook. Still a bit abstract, but acceptable.
+
+## Critical Listener Risks
+- Needs production build to sell the short form.
+- Abstract lines rely on delivery.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.1 |  |
+| Style Specificity | 7.1 |  |
+| Genre Credibility | 6.9 |  |
+| Radio Accessibility | 6.1 |  |
+| Hook / Repetition Potential | 6.9 |  |
+| Lyric Clarity | 6.4 |  |
+| Lyric Originality | 6.8 |  |
+| Emotional Impact | 6.6 |  |
+| Anti-Cringe Safety | 7.4 |  |
+| Multilingual Accessibility | 6.9 |  |
+| Native English Naturalness | 6.8 |  |
+| Overall Song Potential | 6.8 |  |
+
+## Main Problems to Fix
+- Still somewhat abstract.
+- Could be longer if intended as a single.
+
+## Improvement Directions
+- Add one more concrete line in verse.
+- Consider extending with a short bridge if needed.
+

@@ -1,0 +1,49 @@
+# Review: Song 5
+
+## Files Reviewed
+
+- Title: `5-title.txt`
+- Style: `5-style.txt`
+- Text: `5-text.txt`
+
+## Short Summary
+Cleaner and more modern: removed dated moral framing and brought the title phrase into the chorus. Keeps summer energy without feeling corny.
+
+## Title Review
+
+Title: **Summer Comes (Neon Heat)**
+
+`Summer Comes (Neon Heat)` is a bit long, but 'Summer Comes' is very hooky and now appears in the chorus.
+
+## Style Review
+Good constraints (avoid moral framing, title in chorus). Clear tempo and duet intent.
+
+## Lyrics Review
+Chorus is clearer and more brandable than folder 1. Verses include more concrete details (bus stop, tide meets the street) and less cliché moral language.
+
+## Critical Listener Risks
+- Radio: ensure chorus melody differentiates from generic summer-pop
+- Genre purist: keep trip-hop shadow in production so it isn't pure sunshine
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.2 |  |
+| Style Specificity | 8.0 |  |
+| Genre Credibility | 7.2 |  |
+| Radio Accessibility | 7.9 |  |
+| Hook / Repetition Potential | 8.0 |  |
+| Lyric Clarity | 7.8 |  |
+| Lyric Originality | 6.2 |  |
+| Emotional Impact | 6.8 |  |
+| Anti-Cringe Safety | 7.2 |  |
+| Multilingual Accessibility | 8.0 |  |
+| Native English Naturalness | 7.4 |  |
+| Overall Song Potential | 7.6 |  |
+
+## Main Problems to Fix
+- Title parenthetical may be unnecessary; consider simplifying to 'Summer Comes'
+
+## Improvement Directions
+- If optimizing, tighten title and shorten the 'naa-naa' intro further

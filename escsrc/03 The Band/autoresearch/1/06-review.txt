@@ -1,0 +1,52 @@
+# Review: Song 6
+
+## Files Reviewed
+
+- Title: `06-title.txt`
+- Style: `06-style.txt`
+- Text: `06-text.txt`
+
+## Short Summary
+Strong nostalgic setting and very singable chorus; a couple metaphors in prechorus can feel cute against the melancholy.
+
+## Title Review
+Title: **The Treehouse**
+
+Evocative and memorable.
+
+## Style Review
+Solid base; could specify indie/power-pop dynamics, guitar tone, and chorus lift.
+
+## Lyrics Review
+Overall strong. Main improvements: trim prechorus, reduce quirky metaphor, and strengthen bridge specificity.
+
+## Critical Listener Risks
+- Anti-cringe: 'heart-shaped cone' may polarize.
+- Radio: prechorus length slows momentum.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.4 |  |
+| Style Specificity | 5.6 |  |
+| Genre Credibility | 7.2 |  |
+| Radio Accessibility | 7.0 |  |
+| Hook / Repetition Potential | 7.4 |  |
+| Lyric Clarity | 7.1 |  |
+| Lyric Originality | 6.2 |  |
+| Emotional Impact | 7.5 |  |
+| Anti-Cringe Safety | 6.6 |  |
+| Multilingual Accessibility | 7.2 |  |
+| Native English Naturalness | 6.8 |  |
+| Overall Song Potential | 7.0 |  |
+
+## Main Problems to Fix
+- Prechorus slightly overlong.
+- One metaphor reads quirky.
+- Bridge is a bit generic.
+
+## Improvement Directions
+- Trim prechorus to the 4–6 strongest lines.
+- Swap/ground the cone metaphor into something clearer.
+- Bridge: add one concrete regret/action.

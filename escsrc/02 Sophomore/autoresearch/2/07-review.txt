@@ -1,0 +1,49 @@
+# Review: Song 7
+
+## Files Reviewed
+
+- Title: `07-title.txt`
+- Style: `07-style.txt`
+- Text: `07-text.txt`
+
+## Short Summary
+Title is now singable and the language is cleaner. Chorus remains hypnotic and structurally strong.
+
+## Title Review
+
+Title: **Jitters**
+
+Reads cleanly as a hook phrase and is easy to remember.
+
+## Style Review
+Specific, actionable, and aligned with the EuroPulse listener profiles.
+
+## Lyrics Review
+Clearer, more singable phrasing with reduced cringe risk; structure remains radio-usable.
+
+## Critical Listener Risks
+- Alcohol framing still needs empathetic delivery; avoid glamorizing.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.2 |  |
+| Style Specificity | 7.8 |  |
+| Genre Credibility | 7.0 |  |
+| Radio Accessibility | 7.0 |  |
+| Hook / Repetition Potential | 7.2 |  |
+| Lyric Clarity | 7.2 |  |
+| Lyric Originality | 6.6 |  |
+| Emotional Impact | 7.2 |  |
+| Anti-Cringe Safety | 7.0 |  |
+| Multilingual Accessibility | 7.0 |  |
+| Native English Naturalness | 7.0 |  |
+| Overall Song Potential | 7.2 |  |
+
+## Main Problems to Fix
+- Mostly incremental now: add 1 signature image and tighten any remaining generic lines.
+
+## Improvement Directions
+- Keep the chorus hook; focus on a single quotable line in verse 1.
+- Let production carry genre credibility; keep lyrics simple and confident.

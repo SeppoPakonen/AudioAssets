@@ -1,0 +1,49 @@
+# Review: Song 8
+
+## Files Reviewed
+
+- Title: `8-title.txt`
+- Style: `8-style.txt`
+- Text: `8-text.txt`
+
+## Short Summary
+Hook is now idiomatic and consent-forward without forced rhymes. Much less cringe risk than folder 1.
+
+## Title Review
+
+Title: **Give Me The Green Light**
+
+`Give Me The Green Light` is a common phrase, but it's hooky, clear, and singable.
+
+## Style Review
+Clear direction and an explicit rule to avoid forced rhyme stacks; much more usable.
+
+## Lyrics Review
+Chorus reads naturally ('green light') and repeats well. Verses are clear and include consent-safe framing. Still needs one distinctive image to separate it from other 'green light' songs.
+
+## Critical Listener Risks
+- Originality: 'green light' is a known hook; needs a unique twist
+- Radio: ensure chorus melody is distinctive
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.0 |  |
+| Style Specificity | 7.7 |  |
+| Genre Credibility | 6.9 |  |
+| Radio Accessibility | 7.4 |  |
+| Hook / Repetition Potential | 8.0 |  |
+| Lyric Clarity | 7.8 |  |
+| Lyric Originality | 6.0 |  |
+| Emotional Impact | 6.6 |  |
+| Anti-Cringe Safety | 7.2 |  |
+| Multilingual Accessibility | 8.0 |  |
+| Native English Naturalness | 7.6 |  |
+| Overall Song Potential | 7.1 |  |
+
+## Main Problems to Fix
+- Needs one unique image/detail to avoid generic 'green light' territory
+
+## Improvement Directions
+- Add one Central-European night detail (tram stop, sticker, club stamp) as a signature

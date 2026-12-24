@@ -1,0 +1,33 @@
+# Notes: Song 11
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Removed clunky repetition (“any price… any price, too”) and mixed “we’ll link soon” tone.
+- Made the escape premise consistent: leaving, not negotiating.
+- Tightened chorus final line into a specific reason.
+
+## Rewrite Source
+
+Option 1 from `1/11-rewrite-options.md`.
+
+## What Changed
+
+- Verse voice is more coherent and emotionally direct.
+- Chorus remains the main hook and is reinforced by repetition.
+
+## Structure Preservation
+
+Kept verse/chorus structure with two verses and repeated chorus.
+
+## Why This Should Score Better
+
+Improves Lyric Clarity and Radio Accessibility while keeping hook strength.
+
+## Remaining Risks
+
+Could use an outro/ad-lib section for extra replay signature if producing a full track.
+

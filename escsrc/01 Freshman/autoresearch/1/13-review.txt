@@ -1,0 +1,54 @@
+# Review: Song 13
+
+## Files Reviewed
+
+- Title: `13-title.txt`
+- Style: `13-style.txt`
+- Text: `13-text.txt`
+
+## Short Summary
+Theme (anxiety/standing alone) is interesting, but execution is linguistically awkward (forced syllable splits) and the chorus contains a confusing office-life line ('work at home') that breaks immersion.
+
+## Title Review
+
+Title: **What's up**
+
+`What's up` is extremely generic as a title and not distinctive for search/discovery.
+
+## Style Review
+Style prompt is too vague (just genre labels) to be actionable or to guarantee a EuroPulse fit.
+
+## Lyrics Review
+Some lines have a supportive tone, but the hyphenated syllable splitting harms readability and singability. Chorus ideas are unclear ("Feels like all should work at home" reads unrelated). Bridge turns into generic motivational advice.
+
+## Critical Listener Risks
+- Native English: forced phrasing and slang feels unnatural
+- Radio: chorus hook is unclear and contains a jarring 'work at home' phrase
+- Anti-cringe: the hyphenation and 'nah' read forced
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 2.8 |  |
+| Style Specificity | 1.5 |  |
+| Genre Credibility | 3.2 |  |
+| Radio Accessibility | 3.5 |  |
+| Hook / Repetition Potential | 3.8 |  |
+| Lyric Clarity | 4.1 |  |
+| Lyric Originality | 5.2 |  |
+| Emotional Impact | 4.6 |  |
+| Anti-Cringe Safety | 3.6 |  |
+| Multilingual Accessibility | 4.2 |  |
+| Native English Naturalness | 2.9 |  |
+| Overall Song Potential | 3.8 |  |
+
+## Main Problems to Fix
+- Style brief is too vague to be actionable
+- Chorus contains confusing/jarring line ('work at home')
+- Non-idiomatic English and forced hyphenation reduce singability
+
+## Improvement Directions
+- Rewrite style into a concrete EuroPulse-aligned brief (tempo, groove, hook intent)
+- Rebuild chorus around one clear emotional thesis (confidence despite anxiety)
+- Remove syllable-splitting hyphens; use natural phrasing

@@ -1,0 +1,46 @@
+# Review: Song 10
+
+## Files Reviewed
+
+- Title: `10-title.txt`
+- Style: `10-style.txt`
+- Text: `10-text.txt`
+
+## Short Summary
+Heavy theme handled carefully; one modern visual line adds cinematic specificity and reduces “list of problems” feeling.
+
+## Title Review
+
+Title: **I Can't See Beauty**
+
+Direct emotional thesis; memorable.
+
+## Style Review
+Sad-to-resilient guidance is useful; good for a restrained, modern pop build.
+
+## Lyrics Review
+The added “neon in a puddle” line is strong and helps originality; final chorus remains cautiously hopeful.
+
+## Critical Listener Risks
+- Risk of feeling too downbeat for radio unless the chorus lift is big.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.3 | Clear and hookable. |
+| Style Specificity | 7.6 | Useful arc. |
+| Genre Credibility | 7.1 | Needs modern production. |
+| Radio Accessibility | 7.0 | Heavy topic. |
+| Hook / Repetition Potential | 7.1 | Chorus repeats cleanly. |
+| Lyric Clarity | 7.4 | More focused now. |
+| Lyric Originality | 6.9 | Strong visual line. |
+| Emotional Impact | 7.4 | Honest and human. |
+| Anti-Cringe Safety | 7.6 | Less self-hate. |
+| Multilingual Accessibility | 7.3 | Simple phrasing. |
+| Native English Naturalness | 7.4 | Reads smoothly. |
+| Overall Song Potential | 7.2 | Strong album centerpiece. |
+
+## Main Problems to Fix
+- Ensure the chorus has a melodic “open sky” moment to balance the heaviness.
+

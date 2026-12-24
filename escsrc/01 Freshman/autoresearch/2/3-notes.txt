@@ -1,0 +1,24 @@
+# Notes: Song 3
+
+## Source
+Improved from Folder A song `3`.
+
+## Main Review Problems Addressed
+- Felt generic ('hot night/bright light') and used too much filler.
+- Bridge added little.
+
+## What Changed
+- Title: kept (works as hook).
+- Style: added explicit rule to reduce filler ad-libs and to include a repeatable motif.
+- Lyrics: added concrete anchor details (metro map, last train, cameras) and reduced pure filler interjections.
+- Bridge: expanded slightly to add a clearer moment instead of placeholder minimalism.
+
+## Why This Should Score Better
+- Higher Lyric Originality and Emotional Impact due to stronger scene specificity.
+- Improved Native English Naturalness by removing some prompty phrasing.
+
+## Structure Preservation
+Preserved verse/pre/chorus pattern with a short bridge.
+
+## Remaining Risks
+- Still intentionally simple; needs production texture to avoid sounding too clean.

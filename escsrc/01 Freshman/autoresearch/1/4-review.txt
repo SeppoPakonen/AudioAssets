@@ -1,0 +1,54 @@
+# Review: Song 4
+
+## Files Reviewed
+
+- Title: `4-title.txt`
+- Style: `4-style.txt`
+- Text: `4-text.txt`
+
+## Short Summary
+Cool rhythmic phrasing and nightlife details, but chorus is too short and under-explained ('Feels right' is not a hook). Some lines are syntactically odd ('There where').
+
+## Title Review
+
+Title: **No goodbye**
+
+`No goodbye` is simple but a bit generic and not strongly tied to the chorus hook (which is actually 'Neon fever').
+
+## Style Review
+Strong brief: clear BPM, blend, and aesthetic objects (wristbands, tramlines, sunrise excuses). Very actionable.
+
+## Lyrics Review
+Verse has punchy internal rhyme and good city texture. Prechorus currently breaks with nonsense filler ('There where'). Chorus needs a clearer repeated slogan beyond 'Neon fever' and 'Feels right'.
+
+## Critical Listener Risks
+- Radio: chorus payoff is weak for how much energy the verse builds
+- Native English: a few fragments feel placeholder
+- Anti-cringe: 'rules run dry' risks sounding like copywriting
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 5.8 |  |
+| Style Specificity | 8.4 |  |
+| Genre Credibility | 7.2 |  |
+| Radio Accessibility | 6.3 |  |
+| Hook / Repetition Potential | 6.1 |  |
+| Lyric Clarity | 6.2 |  |
+| Lyric Originality | 6.7 |  |
+| Emotional Impact | 6.1 |  |
+| Anti-Cringe Safety | 6.4 |  |
+| Multilingual Accessibility | 6.8 |  |
+| Native English Naturalness | 6.3 |  |
+| Overall Song Potential | 6.7 |  |
+
+## Main Problems to Fix
+- Chorus is too thin (no clear singalong line besides the title-phrase)
+- Prechorus contains placeholder fragments
+- Title/chorus hook mismatch (song feels like it should be titled 'Neon Fever')
+
+## Improvement Directions
+- Promote one clear chorus line that can be shouted, not just 'Feels right'
+- Rewrite prechorus to one clean image + lift into chorus
+- Align title with main hook to improve discoverability

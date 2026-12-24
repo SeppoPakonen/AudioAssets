@@ -1,0 +1,46 @@
+# Review: Song 13
+
+## Files Reviewed
+
+- Title: `13-title.txt`
+- Style: `13-style.txt`
+- Text: `13-text.txt`
+
+## Short Summary
+Comedy band-rollcall remains strong; added rehearsal-room detail makes verse 1 more textured and memorable.
+
+## Title Review
+
+Title: **We’re the One True Band**
+
+Distinctive and funny; chorus matches.
+
+## Style Review
+Clear singalong indie-dance/pop-rock lane; good for a crowd chorus.
+
+## Lyrics Review
+Still tight and humorous; tiny added image doesn’t disrupt flow.
+
+## Critical Listener Risks
+- Alcohol joke is fine, but keep delivery playful and controlled.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.6 | Memorable. |
+| Style Specificity | 7.8 | Clear lane. |
+| Genre Credibility | 7.6 | Fits well. |
+| Radio Accessibility | 7.5 | Easy, fun. |
+| Hook / Repetition Potential | 7.8 | Chorus is sticky. |
+| Lyric Clarity | 7.6 | Very readable. |
+| Lyric Originality | 7.2 | Funny POV + detail. |
+| Emotional Impact | 6.8 | Comedy-forward. |
+| Anti-Cringe Safety | 7.6 | Works as self-aware. |
+| Multilingual Accessibility | 7.4 | Simple words. |
+| Native English Naturalness | 7.5 | Flows well. |
+| Overall Song Potential | 7.6 | Strong live/album moment. |
+
+## Main Problems to Fix
+- Consider one extra “band motto” line if you want even more quotable punch.
+

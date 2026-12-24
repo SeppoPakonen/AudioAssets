@@ -1,0 +1,512 @@
+{
+  "folder": "1",
+  "reviewed_song_count": 15,
+  "songs": {
+    "01": {
+      "title": "Let’s Go Somewhere Just Me And You",
+      "overall_score": 7.2,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 6.8,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.7,
+        "radio_accessibility": 7.0,
+        "hook_repetition_potential": 8.3,
+        "lyric_clarity": 6.4,
+        "lyric_originality": 5.8,
+        "emotional_impact": 6.5,
+        "anti_cringe_safety": 4.9,
+        "multilingual_accessibility": 6.7,
+        "native_english_naturalness": 4.8,
+        "rhyme_sonic_wordplay": 6.0,
+        "structure_singability": 6.8,
+        "overall_song_potential": 7.2
+      },
+      "core_assets_to_preserve": [
+        "Chorus hook: “Let’s go somewhere, just me and you”",
+        "Premise: re-encountering a school crush",
+        "Simple waiting intro"
+      ],
+      "main_failures_to_fix": [
+        "Inconsistent slang voice (bruh/yo/nah)",
+        "Non-idiomatic/incorrect grammar lines",
+        "Unanchored filler imagery"
+      ],
+      "recommended_rewrite_strategy": "Keep the chorus hook verbatim and increase repetition; remove try-hard slang tags; fix grammar; add 2–3 concrete scene images; simplify chorus setup lines for low-friction sing-along."
+    },
+    "02": {
+      "title": "Old tune",
+      "overall_score": 7.0,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 6.2,
+        "style_specificity": 7.2,
+        "genre_credibility": 6.8,
+        "radio_accessibility": 6.9,
+        "hook_repetition_potential": 7.6,
+        "lyric_clarity": 6.3,
+        "lyric_originality": 6.1,
+        "emotional_impact": 6.6,
+        "anti_cringe_safety": 6.0,
+        "multilingual_accessibility": 6.7,
+        "native_english_naturalness": 5.9,
+        "rhyme_sonic_wordplay": 5.8,
+        "structure_singability": 7.0,
+        "overall_song_potential": 7.0
+      },
+      "core_assets_to_preserve": [
+        "Chorus hook: “This old tune’s back—okay, one more play”",
+        "“dance into day” nostalgia image",
+        "Festival entry/wristband scene anchors"
+      ],
+      "main_failures_to_fix": [
+        "Discourse vocabulary (triggered/safe space/post online) dates and polarizes",
+        "Awkward phrase “old memory toys”",
+        "Redundant/wordy intro lines"
+      ],
+      "recommended_rewrite_strategy": "Lean into sensory nostalgia and personal memory; remove online-commentary vocabulary; tighten rap verses; keep chorus opening line and rebuild remaining chorus lines into idiomatic, chantable English."
+    },
+    "03": {
+      "title": "Mornings",
+      "overall_score": 6.7,
+      "verdict": "rewrite heavily",
+      "scores": {
+        "title_strength": 8.1,
+        "style_specificity": 7.5,
+        "genre_credibility": 6.6,
+        "radio_accessibility": 4.8,
+        "hook_repetition_potential": 6.6,
+        "lyric_clarity": 5.4,
+        "lyric_originality": 6.0,
+        "emotional_impact": 6.2,
+        "anti_cringe_safety": 3.9,
+        "multilingual_accessibility": 4.9,
+        "native_english_naturalness": 4.1,
+        "rhyme_sonic_wordplay": 5.3,
+        "structure_singability": 6.3,
+        "overall_song_potential": 6.7
+      },
+      "core_assets_to_preserve": [
+        "Title + morning-thought hook idea",
+        "Spoonin’/blanket intimacy image",
+        "Shy-approach bridge concept"
+      ],
+      "main_failures_to_fix": [
+        "Awkward explicit slang (“wood”, “wet ones”) creates accidental comedy",
+        "Tone mismatch (“yo” in wistful lane)",
+        "Unfinished/awkward bridge ending"
+      ],
+      "recommended_rewrite_strategy": "Keep the title and ‘mornings’ hook; remove explicit body slang; rewrite choruses into tasteful, suggestive, radio-safe longing; simplify phrasing and remove filler slang tags; finish the bridge with a clean, memorable ask line."
+    },
+    "04": {
+      "title": "Cougar",
+      "overall_score": 6.6,
+      "verdict": "rewrite heavily",
+      "scores": {
+        "title_strength": 7.8,
+        "style_specificity": 4.5,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 5.6,
+        "hook_repetition_potential": 6.4,
+        "lyric_clarity": 5.6,
+        "lyric_originality": 6.9,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 5.2,
+        "multilingual_accessibility": 5.8,
+        "native_english_naturalness": 4.7,
+        "rhyme_sonic_wordplay": 5.9,
+        "structure_singability": 6.2,
+        "overall_song_potential": 6.6
+      },
+      "core_assets_to_preserve": [
+        "Theme line: “ends up as prey”",
+        "Predator/power-game concept",
+        "“knife-eyes” imagery"
+      ],
+      "main_failures_to_fix": [
+        "Non-idiomatic chorus (“piles on the fray”)",
+        "Awkward wording (“female’s might”, “cat-logic”)",
+        "Tone clashes (“oh snap”, “for real”)"
+      ],
+      "recommended_rewrite_strategy": "Rewrite the chorus into clean, chantable English; remove translation-like phrasing; pick one tone (cinematic menace or playful); strengthen style prompt with concrete production/vocal identity."
+    },
+    "05": {
+      "title": "I want you",
+      "overall_score": 7.6,
+      "verdict": "rewrite heavily",
+      "scores": {
+        "title_strength": 5.6,
+        "style_specificity": 6.4,
+        "genre_credibility": 6.9,
+        "radio_accessibility": 5.8,
+        "hook_repetition_potential": 7.9,
+        "lyric_clarity": 5.6,
+        "lyric_originality": 6.2,
+        "emotional_impact": 6.4,
+        "anti_cringe_safety": 4.3,
+        "multilingual_accessibility": 6.0,
+        "native_english_naturalness": 4.5,
+        "rhyme_sonic_wordplay": 6.6,
+        "structure_singability": 7.0,
+        "overall_song_potential": 7.6
+      },
+      "core_assets_to_preserve": [
+        "Hook: “I want you here tonight”",
+        "Duet switch: “Let’s kiss / At last / Who starts?”",
+        "Theme payoff: “forget the lines we say”"
+      ],
+      "main_failures_to_fix": [
+        "Placeholder/awkward phrases (“my everything stuff”, “no real how”)",
+        "Accidental comedy (“kissy feel”, “French-for-real”)",
+        "Inconsistent sweet vs explicit tone"
+      ],
+      "recommended_rewrite_strategy": "Preserve duet structure and main hook; rewrite all non-idiomatic lines into natural modern English; choose consistent ‘sweet-but-sly’ tone; increase repetition and reduce line complexity for low-friction radio."
+    },
+    "06": {
+      "title": "Thief of the Heart",
+      "overall_score": 7.0,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 5.4,
+        "genre_credibility": 6.7,
+        "radio_accessibility": 6.4,
+        "hook_repetition_potential": 6.6,
+        "lyric_clarity": 6.3,
+        "lyric_originality": 7.1,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 7.0,
+        "multilingual_accessibility": 6.2,
+        "native_english_naturalness": 6.0,
+        "rhyme_sonic_wordplay": 7.2,
+        "structure_singability": 6.8,
+        "overall_song_potential": 7.0
+      },
+      "core_assets_to_preserve": [
+        "Heist metaphor throughout",
+        "Opening line imagery",
+        "Internal rhyme density"
+      ],
+      "main_failures_to_fix": [
+        "Unclear chorus idiom (“chase my line”)",
+        "Unnecessary slang tags (“low-key/so chill/for real”)",
+        "Style prompt mismatch (130 BPM folk-pop ambiguity)"
+      ],
+      "recommended_rewrite_strategy": "Keep the metaphor and strongest opening; rewrite chorus for clarity; remove pasted slang tags; align style prompt to a believable groove and instrumentation."
+    },
+    "07": {
+      "title": "My jittering",
+      "overall_score": 7.1,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 6.0,
+        "style_specificity": 6.3,
+        "genre_credibility": 6.7,
+        "radio_accessibility": 6.6,
+        "hook_repetition_potential": 7.3,
+        "lyric_clarity": 6.1,
+        "lyric_originality": 6.4,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 6.1,
+        "multilingual_accessibility": 6.0,
+        "native_english_naturalness": 5.5,
+        "rhyme_sonic_wordplay": 6.2,
+        "structure_singability": 7.0,
+        "overall_song_potential": 7.1
+      },
+      "core_assets_to_preserve": [
+        "Chorus confession: “My jittering— I can’t keep it hidden”",
+        "Vulnerable shame line about being rejected",
+        "Scene: bar anxiety + drinking loop"
+      ],
+      "main_failures_to_fix": [
+        "Invented/unnatural phrases (“throat-throw”, “better o’clock”)",
+        "Overly constructed wordplay that hurts authenticity",
+        "Need one concrete cinematic scene detail"
+      ],
+      "recommended_rewrite_strategy": "Keep chorus hook; simplify rap diction into natural confessional lines; replace invented phrases with idiomatic English; add one memorable scene image; clarify style as confessional acoustic pop-rap."
+    },
+    "08": {
+      "title": "Peepin' people",
+      "overall_score": 6.8,
+      "verdict": "rewrite heavily",
+      "scores": {
+        "title_strength": 6.8,
+        "style_specificity": 6.2,
+        "genre_credibility": 6.1,
+        "radio_accessibility": 2.9,
+        "hook_repetition_potential": 7.8,
+        "lyric_clarity": 6.2,
+        "lyric_originality": 7.2,
+        "emotional_impact": 5.4,
+        "anti_cringe_safety": 3.1,
+        "multilingual_accessibility": 5.8,
+        "native_english_naturalness": 5.6,
+        "rhyme_sonic_wordplay": 5.9,
+        "structure_singability": 6.7,
+        "overall_song_potential": 6.8
+      },
+      "core_assets_to_preserve": [
+        "Condom-counter embarrassment hook",
+        "Chorus phrase “Peepin’ people make me shy”",
+        "Public→private comedic arc"
+      ],
+      "main_failures_to_fix": [
+        "Graphic explicit bedroom mechanics (radio-ineligible)",
+        "Awkward anatomy phrasing",
+        "Unclear metaphors unrelated to hook"
+      ],
+      "recommended_rewrite_strategy": "Preserve the chorus premise and make it more chantable; remove explicit sex-act description; replace with playful innuendo and stronger duet teasing; keep the humor in public awkwardness."
+    },
+    "09": {
+      "title": "Winter night",
+      "overall_score": 6.2,
+      "verdict": "rewrite heavily",
+      "scores": {
+        "title_strength": 6.4,
+        "style_specificity": 6.2,
+        "genre_credibility": 6.5,
+        "radio_accessibility": 3.8,
+        "hook_repetition_potential": 6.8,
+        "lyric_clarity": 5.6,
+        "lyric_originality": 7.0,
+        "emotional_impact": 6.4,
+        "anti_cringe_safety": 4.2,
+        "multilingual_accessibility": 3.9,
+        "native_english_naturalness": 5.7,
+        "rhyme_sonic_wordplay": 6.0,
+        "structure_singability": 6.1,
+        "overall_song_potential": 6.2
+      },
+      "core_assets_to_preserve": [
+        "Winter-night escape chorus concept",
+        "Alternating argument prechorus structure",
+        "Cold-room/door-slam setting"
+      ],
+      "main_failures_to_fix": [
+        "Archaic diction creates gimmick friction",
+        "Harsh repeated insults",
+        "Some unclear phrases"
+      ],
+      "recommended_rewrite_strategy": "Choose a lane: either commit to theatrical gothic style, or modernize diction for radio; preserve chorus imagery and call-and-response, but rewrite into low-friction modern English if targeting mainstream listeners."
+    },
+    "10": {
+      "title": "I no longer",
+      "overall_score": 6.8,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 4.3,
+        "style_specificity": 5.9,
+        "genre_credibility": 6.6,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.2,
+        "lyric_clarity": 5.9,
+        "lyric_originality": 6.1,
+        "emotional_impact": 7.0,
+        "anti_cringe_safety": 5.1,
+        "multilingual_accessibility": 5.8,
+        "native_english_naturalness": 5.0,
+        "rhyme_sonic_wordplay": 5.8,
+        "structure_singability": 6.8,
+        "overall_song_potential": 6.8
+      },
+      "core_assets_to_preserve": [
+        "Direct chorus confession idea",
+        "Modern Tinder attempt detail",
+        "Unplugged pop-rap lane"
+      ],
+      "main_failures_to_fix": [
+        "Title is incomplete/unhookable",
+        "Several non-idiomatic chorus lines",
+        "Overly blunt self-insult label stacking"
+      ],
+      "recommended_rewrite_strategy": "Rename to a chorus-derived hook or add a repeated ‘I no longer…’ hook; rewrite chorus into idiomatic English; replace label-list self-hate with specific moments; keep intimate, compassionate tone."
+    },
+    "11": {
+      "title": "Great Escape (Teen dialect remix)",
+      "overall_score": 7.3,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 6.9,
+        "style_specificity": 7.4,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.0,
+        "hook_repetition_potential": 7.8,
+        "lyric_clarity": 6.6,
+        "lyric_originality": 6.3,
+        "emotional_impact": 6.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.9,
+        "rhyme_sonic_wordplay": 5.5,
+        "structure_singability": 7.2,
+        "overall_song_potential": 7.3
+      },
+      "core_assets_to_preserve": [
+        "Chorus hook: “I’m plotting my great escape”",
+        "Line: “Thought we were friends, or maybe I just was”",
+        "“hiding all my traces” escape imagery"
+      ],
+      "main_failures_to_fix": [
+        "Redundant clunky repetition in verse 1",
+        "Mixed voice/register that undercuts escape premise",
+        "Generic chorus closer"
+      ],
+      "recommended_rewrite_strategy": "Keep chorus; rewrite verses into one consistent voice; add one specific antagonist behavior; remove redundant phrasing and mixed ‘we’ll link soon’ promises; keep hook repetition strong."
+    },
+    "12": {
+      "title": "Tentacles",
+      "overall_score": 6.0,
+      "verdict": "rewrite heavily",
+      "scores": {
+        "title_strength": 7.1,
+        "style_specificity": 8.0,
+        "genre_credibility": 5.4,
+        "radio_accessibility": 2.0,
+        "hook_repetition_potential": 6.8,
+        "lyric_clarity": 5.5,
+        "lyric_originality": 6.6,
+        "emotional_impact": 5.6,
+        "anti_cringe_safety": 2.7,
+        "multilingual_accessibility": 4.8,
+        "native_english_naturalness": 6.0,
+        "rhyme_sonic_wordplay": 6.4,
+        "structure_singability": 6.0,
+        "overall_song_potential": 6.0
+      },
+      "core_assets_to_preserve": [
+        "Ghost train setting",
+        "Chorus internal rhyme engine",
+        "Surreal ‘wake up sore with cash’ twist"
+      ],
+      "main_failures_to_fix": [
+        "Porn-meme reference destroys immersion and credibility",
+        "Draft structure labeling issues (duplicate Verse 2)",
+        "Loose narrative logic"
+      ],
+      "recommended_rewrite_strategy": "Remove meme content and replace with original camp or true-horror pre-chorus; fix structure labels; tighten narrative escalation; keep chorus chant core but add one signature repeated phrase."
+    },
+    "13": {
+      "title": "We’re the One True Band",
+      "overall_score": 7.0,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 6.6,
+        "genre_credibility": 6.9,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 7.4,
+        "lyric_clarity": 6.2,
+        "lyric_originality": 6.7,
+        "emotional_impact": 5.8,
+        "anti_cringe_safety": 6.1,
+        "multilingual_accessibility": 6.3,
+        "native_english_naturalness": 6.0,
+        "rhyme_sonic_wordplay": 5.6,
+        "structure_singability": 7.2,
+        "overall_song_potential": 7.0
+      },
+      "core_assets_to_preserve": [
+        "Member-rollcall humor",
+        "Chant hook “We’re the one true band”",
+        "Gig-reality punchlines (two shows, cash, etc.)"
+      ],
+      "main_failures_to_fix": [
+        "A few unclear phrases",
+        "Hook punchline risk (“rehearse drunk”) depending on platform",
+        "Need one stronger verse punchline per verse"
+      ],
+      "recommended_rewrite_strategy": "Keep chant hook; rewrite unclear idioms into clean jokes; consider reframing or replacing the ‘rehearse drunk’ line; add a final-chorus tag variation."
+    },
+    "14": {
+      "title": "Late",
+      "overall_score": 6.8,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 8.0,
+        "style_specificity": 5.8,
+        "genre_credibility": 6.7,
+        "radio_accessibility": 4.9,
+        "hook_repetition_potential": 7.0,
+        "lyric_clarity": 6.5,
+        "lyric_originality": 7.0,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 6.6,
+        "multilingual_accessibility": 5.4,
+        "native_english_naturalness": 6.2,
+        "rhyme_sonic_wordplay": 5.7,
+        "structure_singability": 6.2,
+        "overall_song_potential": 6.8
+      },
+      "core_assets_to_preserve": [
+        "Title concept ‘Late’",
+        "Rhetorical ‘Only…’ chorus device",
+        "Line ‘Health comes apart, and no one hears the crash’"
+      ],
+      "main_failures_to_fix": [
+        "Abstract essay-like language reduces singability",
+        "Some unclear phrasing (e.g., “folks ferry me anywhere”)",
+        "Style prompt doesn’t match severity/intent"
+      ],
+      "recommended_rewrite_strategy": "Decide lane (adult alt vs simplified youth protest-pop); polish chorus grammar; add concrete personal scenes to ground the institutions; tighten vocabulary for multilingual/low-friction comprehension."
+    },
+    "15": {
+      "title": "Truth or Dare",
+      "overall_score": 7.2,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 8.2,
+        "style_specificity": 6.6,
+        "genre_credibility": 6.8,
+        "radio_accessibility": 6.1,
+        "hook_repetition_potential": 7.7,
+        "lyric_clarity": 5.9,
+        "lyric_originality": 6.3,
+        "emotional_impact": 6.1,
+        "anti_cringe_safety": 4.9,
+        "multilingual_accessibility": 6.4,
+        "native_english_naturalness": 5.0,
+        "rhyme_sonic_wordplay": 6.0,
+        "structure_singability": 7.0,
+        "overall_song_potential": 7.2
+      },
+      "core_assets_to_preserve": [
+        "Post-chorus chant repetition",
+        "Time-pressure bridge idea",
+        "Truth-or-dare concept framing"
+      ],
+      "main_failures_to_fix": [
+        "Non-idiomatic lines (“die of uncouth”, unclear metaphors)",
+        "Cringe/power-dynamics risk line (“taste it, sir”)",
+        "Style prompt mismatch (Finnish vs English)"
+      ],
+      "recommended_rewrite_strategy": "Keep the chant hook; rewrite awkward lines into clean modern English; calibrate flirt tone to playful and mutual; clarify multilingual concept line; fix style prompt mismatch."
+    }
+  },
+  "category_averages": {
+    "title_strength": 6.95,
+    "style_specificity": 6.33,
+    "genre_credibility": 6.62,
+    "radio_accessibility": 5.18,
+    "hook_repetition_potential": 7.21,
+    "lyric_clarity": 6.04,
+    "lyric_originality": 6.51,
+    "emotional_impact": 6.51,
+    "anti_cringe_safety": 5.09,
+    "multilingual_accessibility": 5.81,
+    "native_english_naturalness": 5.33,
+    "rhyme_sonic_wordplay": 5.99,
+    "structure_singability": 6.72,
+    "overall_song_potential": 6.89
+  },
+  "folder_overall_score": 6.89,
+  "folder_summary": "Folder 1 contains several strong hook concepts (01, 02, 05, 11, 15) but many lyrics read like draft-level simulated English with inconsistent slang, non-idiomatic phrasing, and avoidable cringe spikes. The best path forward is targeted rewrites that preserve hook mechanics while simplifying language into low-friction modern English and aligning each track’s tone (sweet vs sly, camp vs serious).",
+  "folder_level_rewrite_priorities": [
+    "Fix non-idiomatic English and grammar in hook-adjacent lines first",
+    "Remove try-hard or time-stamped slang tags unless the whole song commits",
+    "Increase hook repetition and reduce clause density in choruses",
+    "Align style prompts to actual lyrical lane and vocal attitude",
+    "Replace explicit mechanics with playful innuendo where radio constraints apply"
+  ]
+}
+

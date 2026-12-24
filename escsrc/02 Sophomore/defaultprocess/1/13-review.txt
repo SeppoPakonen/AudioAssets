@@ -1,0 +1,107 @@
+# Deep Review: Song 13 — We’re the One True Band
+
+## Files Reviewed
+
+- Title: `13-title.txt`
+- Style: `13-style.txt`
+- Text: `13-text.txt`
+
+## Executive Critical Summary
+
+This is a comedic ska/punk band-self-mythology song: naming the members, admitting they’re sloppy, and chanting “We’re the one true band.” The concept is clear and potentially fun in a live setting. The chorus is memorable and repeatable, especially with a crowd.
+
+The main failure mode is that the hook is funny once but doesn’t evolve; repetition without escalation can feel one-note. Some lines also read slightly awkward (“whoever blows zero”), and “We even rehearse drunk” is a risky hook line: it’s funny, but it can also alienate or read as glorifying alcoholism, depending on listener and platform.
+
+Rewrite goal: keep the band-character humor and the chant hook, but sharpen the punchlines, make the English more idiomatic, and consider a safer/funnier twist line than “rehearse drunk” (or frame it more cleverly).
+
+## Concept and Dramaturgy
+
+Verse 1 introduces the “band roster + messy practice” vibe. Verse 2 gives small gig stories and money problems. Bridge gives a meta-commentary (“The artist pays—Of course”). This is a coherent comedy narrative.
+
+To increase impact, the song needs:
+
+- A stronger “why this is funny” payoff line in each verse (one killer punchline).
+- A chorus variation in the last repeat (a tag line that changes).
+
+## Title Review
+
+“We’re the One True Band” is hookable and matches the chorus. It’s long-ish but fine. Keep it.
+
+## Style Prompt Review
+
+The style prompt is workable: ska/punk/rock moderate tempo, riffs, raspy baritone, verse/chorus. It could mention ska rhythm specifics (offbeat guitar, horn stabs optional) and vocal attitude (self-mocking swagger).
+
+## Lyrics Review: Line-Level Critique
+
+Verse 1 has charming specificity (names), but some lines are unclear:
+
+- “Drives us to practice—whoever blows zero” is hard to parse. Likely means “whoever is sober,” but “blows zero” is not common.
+- “Break time, we might spark a little hero” is unclear.
+- “Girls can swing by, but they never do” is a fine self-pity joke, but it risks sounding slightly bitter if not delivered as pure comedy.
+
+Chorus:
+
+- The first two lines are strong chant lines.
+- “We even rehearse drunk” is the memorable punchline, but it’s also the main risk line. If the vibe is carefree punk, it can work; if the release context is sensitive, it can be a problem.
+
+Verse 2 has good details:
+
+- “Yeah, we played shows—like two, no joke” is funny and natural.
+- “Bar got our cash; free wine in the bucket” is a good gig reality.
+- “Maybe next month we can afford a gig” is a strong closing joke.
+
+Bridge is a good cynical punch (“The artist pays—Of course”).
+
+## Best Lines and Assets to Preserve
+
+- The member-name rollcall vibe (gives identity).
+- “Yeah, we played shows—like two, no joke” (great line).
+- “Maybe next month we can afford a gig” (excellent).
+- The chant hook “We’re the one true band” (core).
+
+## Most Damaging Lines and Why They Fail
+
+- “whoever blows zero” (unclear idiom).
+- “spark a little hero” (unclear).
+- “We even rehearse drunk” (potential platform/PR risk; can read as glorification).
+
+## Listener Profile Stress Test
+
+- Low-Friction Mainstream Radio Listener: niche; might enjoy as a fun interlude.
+- Anti-Cringe Youth Listener: could love the self-deprecation; will reject unclear lines.
+- Multilingual European Listener: chorus is easy; verses with idioms need clarity.
+- Native English Listener: will flag unclear phrases.
+
+## Radio Potential
+
+Niche but possible as a “fun punk/ska cut” if tightened. The chorus can work as a chant hook; production must be energetic.
+
+## Rewrite Strategy
+
+- Keep chorus hook; consider changing the punchline line to something equally funny but less risky, or make it clearly self-mocking rather than celebratory.
+- Replace unclear idioms with clean, funny lines.
+- Add one chorus tag variation in final repeat.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 7.0 | Hookable and chorus-aligned. |
+| Style Specificity | 6.6 | Workable; could be more ska-specific. |
+| Genre Credibility | 6.9 | Fits ska/punk humor lane. |
+| Radio Accessibility | 6.0 | Niche genre; hook is easy. |
+| Hook / Repetition Potential | 7.4 | Chant hook is strong. |
+| Lyric Clarity | 6.2 | Mostly clear; a few unclear idioms. |
+| Lyric Originality | 6.7 | Fun band satire; familiar but effective. |
+| Emotional Impact | 5.8 | More comedy than emotion; fine. |
+| Anti-Cringe Safety | 6.1 | Some lines risk awkwardness/PR. |
+| Multilingual Accessibility | 6.3 | Chorus travels well. |
+| Native English Naturalness | 6.0 | Mostly natural; a couple odd phrases. |
+| Rhyme / Sonic Wordplay | 5.6 | Not rhyme-driven. |
+| Structure / Singability | 7.2 | Chant structure works. |
+| Overall Song Potential | 7.0 | Good after punchline/clarity polish. |
+
+## Final Verdict
+
+Rewrite moderately. Keep the chant hook and the gig-reality jokes, but fix unclear lines and decide whether the “rehearse drunk” punchline is worth the risk.
+

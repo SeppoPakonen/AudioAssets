@@ -1,0 +1,91 @@
+# Deep Review: Song 03 — Mornings
+
+## Files Reviewed
+
+- Title: `03-title.txt`
+- Style: `03-style.txt`
+- Text: `03-text.txt`
+- Notes: `03-notes.txt`
+
+## Relationship to Previous Version
+
+Folder `1` was blocked by awkward explicit slang and non-native phrasing. Folder `2` replaces that with radio-safe intimacy and a coherent wistful tone that matches the acoustic melancholic style.
+
+## Executive Critical Summary
+
+This version finally matches its own title and style: it feels like morning-thought longing, not accidental comedy. The hook “Morning light, I’m thinking of you” is clean and repeatable. The duet framing is clearer, and the bridge now completes a real-world approach moment.
+
+Weakness: it’s now safer and more generic; it could use one sharper unique image to stand out.
+
+## Title Review
+
+Still excellent. Perfect for the mood.
+
+## Style Prompt Review
+
+Aligned with lyric; the “radio-safe intimacy” constraint is correctly reflected.
+
+## Lyrics Review: Line-Level Critique
+
+Verse 1 is straightforward and low-friction. Chorus 1 has a clean hook and a strong repeat structure (“Before I’m fully awake, it’s you”). “Same you, replaying in my bed” is tasteful and plausible.
+
+Verse 2 keeps warmth (“Under the blanket, just close, just warm”) and avoids cringy explicitness.
+
+Chorus 2 (female) gives a slightly different angle (“say it then”), which provides variation.
+
+Bridge is now singable and emotionally honest.
+
+## What Improved
+
+- Anti-cringe safety improved massively.
+- Language now sounds human and intended.
+- Mood matches the style prompt.
+
+## What Got Worse or Stayed Weak
+
+- Reduced edge/originality; feels like a “clean pop” version.
+
+## Best Lines and Assets to Preserve
+
+- “Morning light, I’m thinking of you.”
+- “Under the blanket, just close, just warm.”
+
+## Most Damaging Lines and Why They Fail
+
+- None are hard-fail; the main risk is genericness.
+
+## Listener Profile Stress Test
+
+Much better across all profiles; especially native English listeners now have no obvious “translation alarms.”
+
+## Radio Potential
+
+Decent for a softer pop lane; could be a strong album track.
+
+## Next Rewrite Strategy
+
+Add one distinctive morning-image line (coffee cup, bus stop, window condensation, etc.) and consider a short final-chorus tag.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 8.2 | Strong and evocative. |
+| Style Specificity | 7.8 | Clear and aligned. |
+| Genre Credibility | 7.2 | Fits melancholic pop duet. |
+| Radio Accessibility | 7.6 | Now radio-safe and clear. |
+| Hook / Repetition Potential | 7.4 | Strong hook phrase, could repeat more. |
+| Lyric Clarity | 7.5 | Clear meaning. |
+| Lyric Originality | 6.2 | More generic after sanitization. |
+| Emotional Impact | 7.1 | Tender and believable. |
+| Anti-Cringe Safety | 8.1 | Major improvement. |
+| Multilingual Accessibility | 7.2 | Simple lines. |
+| Native English Naturalness | 7.8 | Strong improvement. |
+| Rhyme / Sonic Wordplay | 5.8 | Not rhyme-driven. |
+| Structure / Singability | 7.4 | Smooth. |
+| Overall Song Potential | 7.6 | Good after minor uniqueness pass. |
+
+## Final Verdict
+
+Rewrite succeeded; nearly usable.
+

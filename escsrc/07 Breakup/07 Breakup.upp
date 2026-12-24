@@ -1,0 +1,37 @@
+description "\377B113,42,150";
+
+file
+	2007 readonly separator,
+	"01 gas.tg",
+	"02 lost in online store.tg",
+	"03 have a nice trip.tg",
+	"04 spacewind.tg",
+	"05 serious.tg",
+	"06 marching.tg",
+	"07 starstruck.tg",
+	"08 dirty art.tg",
+	"14 Trashcan.tg",
+	"03 summer 2007 (epic).tg",
+	2025 readonly separator,
+	"1 - Ollaan taikinaa.md",
+	"Suomalainen menestystarina.md",
+	"Vastaanotto eläimettömille.md",
+	"Ikälajikaveri.md",
+	69.md,
+	Taikaruoka.md,
+	"Oikein ekalla yrityksella.md",
+	"14 Trashcan.md",
+	"En tahdo menna kouluun.md",
+	"Suno - Goodnight_ Good Bite.md",
+	"Suno - Keep It Low.md",
+	"Suno - Nice Like Vice.md",
+	"Suno - Play Fair_ Dear.md",
+	"Suno - She Said No.md",
+	"Suno - Soft Trouble_ Sharp Smile.md",
+	"Suno - Table Two.md",
+	"Suno - Too Close.md",
+	"playlist_Steve_Chill_-_7_by_oulupoko__Suno_6331690044461252098.json",
+	"Suno - Dont Stop_ Dont Go.md",
+	"Suno - OMG_ Shes Trouble.md"
+;
+

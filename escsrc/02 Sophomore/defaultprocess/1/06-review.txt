@@ -1,0 +1,108 @@
+# Deep Review: Song 06 — Thief of the Heart
+
+## Files Reviewed
+
+- Title: `06-title.txt`
+- Style: `06-style.txt`
+- Text: `06-text.txt`
+
+## Executive Critical Summary
+
+This is a compact folk-pop metaphor song: romance as a heist, tenderness as something “stolen.” It has a distinctive identity and some strong internal rhyme (“Soft swipe… shelf / Shy… stealth”). In a softer pop lane, this could be charming and memorable.
+
+The main failure mode is that the voice oscillates between poetic and slangy (“low-key”, “so chill”), which can feel pasted on. The hook concept is good (“Thief of the Heart”), but the chorus contains non-idiomatic phrases (“chase my line”) that weaken clarity. Also, the style prompt says “female vocalist, minor key, 130 BPM,” which is a strange combination: 130 BPM folk-pop is possible, but the lyric reads like mid-tempo intimate pop. The style needs alignment.
+
+Rewrite goal: keep the heist metaphor, but simplify the slang, make the chorus hook line cleaner, and ensure the style prompt matches a believable production lane.
+
+## Concept and Dramaturgy
+
+The concept is coherent and consistent: the speaker is a thief who “steals” affection, feels shy, and keeps returning. The verse/chorus loop fits that “can’t quit you” vibe.
+
+Because the song is short, it relies on lyrical density rather than a big narrative arc. That’s okay, but it means every chorus line must be crystal clear.
+
+## Title Review
+
+“Thief of the Heart” is strong. It’s idiomatic enough to feel natural, and it signals the metaphor immediately. Keep it.
+
+## Style Prompt Review
+
+The style is under-specified and slightly mismatched. “Finnish folk-pop… female vocalist… minor key… 130 BPM” needs more details:
+
+- Is it upbeat folk-pop (mandolin, stomps) or dark indie-pop with folk texture?
+- 130 BPM suggests energy; the lyric reads intimate and sly.
+
+Better to specify the groove (half-time feel? driving but not frantic), and the instrumentation character.
+
+## Lyrics Review: Line-Level Critique
+
+Verse 1 is the strongest writing in the folder:
+
+- “Soft swipe your heart like candy off the shelf” is vivid and singable.
+- “Shy, I shade my face from stern, salty stealth” is a bit dense but sonically pleasing.
+- “Heart hoppin’, half scared and half hot for you” is modern and natural enough.
+- “my win come true” is slightly awkward; “my win” is okay, but “come true” attaches strangely.
+
+Chorus has good intent but needs clarity:
+
+- “Now I jet, but still your heartbeat’s mine” is good.
+- “I ain’t gonna fold while you chase my line” is unclear. “Chase my line” is not a stable idiom in this context.
+- “You showed a crook can kinda care, for real” is okay, but “for real” is an unnecessary slang tag.
+- “Your cuddle I steal to feel like home—so chill” is both cute and awkward. “So chill” is a meme-ish closer that reduces the tenderness.
+
+Verse 2 continues the rhyme density well (“hush rush”, “stash hide-and-seek”), but some phrases are “wordy clever” rather than clean pop.
+
+Overall: the song is already closer to “real writing” than many others here; it just needs a clarity pass and tone consistency.
+
+## Best Lines and Assets to Preserve
+
+- “Soft swipe your heart like candy off the shelf” (great opener).
+- The heist metaphor throughout (distinct identity).
+- “Night’s pitch-black, my steps snap back and ring” (good sound image).
+
+## Most Damaging Lines and Why They Fail
+
+- “chase my line” (unclear meaning; breaks chorus clarity).
+- “so chill / for real / low-key” tags (tone dilution; feels pasted).
+- Slight awkward phrasing (“my win come true”) (non-native texture).
+
+## Listener Profile Stress Test
+
+- Low-Friction Mainstream Radio Listener: chorus clarity issues; otherwise pleasant.
+- Anti-Cringe Youth Listener: low cringe overall; “so chill” may feel try-hard.
+- Multilingual European Listener: metaphor is easy; unclear idioms reduce.
+- Native English Listener: mostly fine; a couple of awkward phrases stand out.
+
+## Radio Potential
+
+Moderate in a softer pop lane (not main EDM radio). With a clearer chorus and matched style prompt, it can be “nearly usable.”
+
+## Rewrite Strategy
+
+- Keep the metaphor and the strongest opening lines.
+- Rewrite the chorus 2nd and 4th lines for clarity and emotional punch.
+- Remove unnecessary slang tags; let the metaphor carry the youthfulness.
+- Align style prompt to either intimate mid-tempo folk-pop or upbeat folk-pop—choose one.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 7.6 | Memorable and thematic. |
+| Style Specificity | 5.4 | Too thin and slightly mismatched. |
+| Genre Credibility | 6.7 | Lyric supports folk-pop; production needs clarity. |
+| Radio Accessibility | 6.4 | Mostly clear; chorus idioms need cleanup. |
+| Hook / Repetition Potential | 6.6 | Solid chorus shape; hook not yet anthem-level. |
+| Lyric Clarity | 6.3 | A few unclear phrases, especially in chorus. |
+| Lyric Originality | 7.1 | Heist metaphor is distinctive here. |
+| Emotional Impact | 6.8 | Tender and sly; could hit harder with cleaner chorus. |
+| Anti-Cringe Safety | 7.0 | Generally safe. |
+| Multilingual Accessibility | 6.2 | Metaphor travels; idioms are the barrier. |
+| Native English Naturalness | 6.0 | Mostly natural, with a few awkward bits. |
+| Rhyme / Sonic Wordplay | 7.2 | Strong internal rhyme density. |
+| Structure / Singability | 6.8 | Short and singable; some density. |
+| Overall Song Potential | 7.0 | Good candidate after targeted rewrite. |
+
+## Final Verdict
+
+Rewrite moderately. This is close: mainly chorus clarity + tone consistency.
+

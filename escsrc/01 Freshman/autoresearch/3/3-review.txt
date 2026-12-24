@@ -1,0 +1,50 @@
+# Review: Song 3
+## Files Reviewed
+
+- Title: `3-title.txt`
+- Style: `3-style.txt`
+- Text: `3-text.txt`
+
+## Short Summary
+Slightly more signature now (velvet rope / lipstick-circled metro map). Chorus stays quotable; bridge is tighter and less placeholder.
+
+## Title Review
+
+Title: **Velvet Trouble**
+
+## Style Review
+
+Style is usable and constraint-based; it reads like an actionable brief rather than a generic prompt.
+
+## Lyrics Review
+
+Lyrics generally preserve a radio-friendly structure with clear chorus repetition; iteration improvements mainly target specificity and anti-cringe safety.
+
+## Critical Listener Risks
+- Still relies on production texture for uniqueness
+- Keep 'velvet' delivery stylish, not earnest
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.4 |  |
+| Style Specificity | 8.2 |  |
+| Genre Credibility | 7.2 |  |
+| Radio Accessibility | 7.7 |  |
+| Hook Repetition Potential | 8.1 |  |
+| Lyric Clarity | 7.8 |  |
+| Lyric Originality | 6.4 |  |
+| Emotional Impact | 6.7 |  |
+| Anti Cringe Safety | 6.7 |  |
+| Multilingual Accessibility | 7.8 |  |
+| Native English Naturalness | 7.6 |  |
+| Overall Song Potential | 7.2 |  |
+
+## Main Problems to Fix
+
+- Most remaining risk is 'replaceability': needs a signature melodic/production moment to feel unique.
+
+## Improvement Directions
+
+- If iterating again, add 1 more unique object/place image and consider trimming any weakest bridge/verse line.

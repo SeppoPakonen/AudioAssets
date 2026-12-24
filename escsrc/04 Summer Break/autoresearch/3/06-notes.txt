@@ -1,0 +1,26 @@
+# Notes: Song 6
+
+## Source
+
+Improved from Folder A song `06`.
+
+## Main Review Problems Addressed
+
+- Incremental style specificity and minor line smoothness.
+
+## What Changed
+
+- style: added another checklist line emphasizing chorus hook repetition and EU pronunciation
+- lyrics: tiny smoothing edits only
+
+## Why This Should Score Better
+
+- Style Specificity and Multilingual Accessibility (slightly).
+
+## Structure Preservation
+
+Preserved.
+
+## Remaining Risks
+
+- Major chorus rewrites still needed for many songs.

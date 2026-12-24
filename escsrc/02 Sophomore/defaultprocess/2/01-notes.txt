@@ -1,0 +1,34 @@
+# Notes: Song 01
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Removed try-hard slang ticks and non-idiomatic grammar.
+- Simplified voice into one consistent modern-pop register.
+- Kept the hook highly repeatable and low-friction.
+
+## Rewrite Source
+
+Option 1 from `1/01-rewrite-options.md`.
+
+## What Changed
+
+- Title tightened to a playlist-friendly hook phrase.
+- Verse language simplified; removed “bruh/yo/nah”-style fillers.
+- Chorus setup compressed; hook repetition retained.
+
+## Structure Preservation
+
+Kept intro, two verses, repeated chorus, and a short bridge leading into the final chorus.
+
+## Why This Should Score Better
+
+Improves Native English Naturalness, Anti-Cringe Safety, and Radio Accessibility while keeping Hook / Repetition Potential high.
+
+## Remaining Risks
+
+Some lines are still very direct/generic (“stuck in my head like glue”); could be sharpened with one more unique image.
+

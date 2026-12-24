@@ -1,0 +1,49 @@
+# Review: Song 8
+
+## Files Reviewed
+
+- Title: `08-title.txt`
+- Style: `08-style.txt`
+- Text: `08-text.txt`
+
+## Short Summary
+Huge cringe reduction and better radio viability. Keeps the funny premise without going graphic.
+
+## Title Review
+
+Title: **Paper Bag**
+
+Reads cleanly as a hook phrase and is easy to remember.
+
+## Style Review
+Specific, actionable, and aligned with the EuroPulse listener profiles.
+
+## Lyrics Review
+Clearer, more singable phrasing with reduced cringe risk; structure remains radio-usable.
+
+## Critical Listener Risks
+- Hook is lighter; may need a stronger one-line payoff to stick.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.0 |  |
+| Style Specificity | 7.6 |  |
+| Genre Credibility | 6.8 |  |
+| Radio Accessibility | 7.0 |  |
+| Hook / Repetition Potential | 6.8 |  |
+| Lyric Clarity | 7.2 |  |
+| Lyric Originality | 6.2 |  |
+| Emotional Impact | 6.2 |  |
+| Anti-Cringe Safety | 7.4 |  |
+| Multilingual Accessibility | 7.2 |  |
+| Native English Naturalness | 7.2 |  |
+| Overall Song Potential | 6.8 |  |
+
+## Main Problems to Fix
+- Mostly incremental now: add 1 signature image and tighten any remaining generic lines.
+
+## Improvement Directions
+- Keep the chorus hook; focus on a single quotable line in verse 1.
+- Let production carry genre credibility; keep lyrics simple and confident.

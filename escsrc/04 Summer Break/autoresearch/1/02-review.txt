@@ -1,0 +1,60 @@
+# Review: Song 2
+
+## Files Reviewed
+
+- Title: `02-title.txt`
+- Style: `02-style.txt`
+- Text: `02-text.txt`
+
+## Short Summary
+
+Title and concept are workable, but the lyric draft needs tighter hook language, more natural English, and a clearer chorus payoff. Chorus end-words vary (tonight, tight, war, more, numb, undone); rhyme scheme is not strongly locked.
+
+## Title Review
+
+- Works as a pop title, but could be more hook-ready (something that can be sung/repeated without sounding like a placeholder).
+
+## Style Review
+
+- Generally usable, but it should be more actionable: fewer generic adjectives, more concrete arrangement notes, and clearer vocal/chorus lift instructions.
+
+## Lyrics Review
+
+- Strengths: mood is clear, sections are labeled, there are hook attempts.
+- Issues: occasional non-native phrasing, some filler lines, and chorus wording that doesn’t fully “land” as a radio hook.
+
+## Critical Listener Risks
+
+- Native English listener: phrasing/grammar may read translated or unidiomatic.
+- Low-friction listener: chorus may feel too small or too bleak without a stronger melodic/logline hook.
+- Anti-cringe listener: watch melodrama, forced slang, and unclear pronouns.
+- Lyricist / end-rhyme purist: ensure choruses have deliberate end rhymes; avoid repeating the exact same end word as the rhyme solution.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 5.5 | Memorability / singability |
+| Style Specificity | 6.0 | Actionable detail |
+| Genre Credibility | 6.0 | Believable within stated genre |
+| Radio Accessibility | 6.0 | Chorus clarity + pacing |
+| Hook / Repetition Potential | 6.0 | Repetition used structurally |
+| Lyric Clarity | 5.6 | Concrete meaning per line |
+| Lyric Originality | 5.8 | Fresh images vs clichés |
+| Emotional Impact | 5.9 | Immediate feeling |
+| Anti-Cringe Safety | 6.2 | Social “send-to-a-friend” safety |
+| Multilingual Accessibility | 6.0 | Easy pronunciation & clarity |
+| Native English Naturalness | 4.4 | Idiom, grammar, flow |
+| Overall Song Potential | 5.8 | Balanced potential |
+
+## Main Problems to Fix
+
+- Strengthen chorus hook language and landing.
+- Remove/replace non-native or awkward phrases.
+- Add more deliberate end-rhyme logic in chorus (without repeating the same end word).
+
+## Improvement Directions
+
+- Keep structure, but rewrite the chorus as a clear one-sentence emotional claim plus a repeatable title line.
+- Favor short, concrete phrases over poetic abstractions.
+- If using end rhymes, rotate end-words (same rhyme family, different words) to avoid “rhyme by repetition.”

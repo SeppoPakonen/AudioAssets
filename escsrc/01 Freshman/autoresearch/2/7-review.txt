@@ -1,0 +1,49 @@
+# Review: Song 7
+
+## Files Reviewed
+
+- Title: `7-title.txt`
+- Style: `7-style.txt`
+- Text: `7-text.txt`
+
+## Short Summary
+Title now matches the hook, and the 'saints' concept has one concrete anchor line. Chorus remains very radio-chantable.
+
+## Title Review
+
+Title: **Saints Don’t Dance**
+
+Strong, short, and clearly hook-aligned.
+
+## Style Review
+Concise, with good instruction to keep the title line as chorus.
+
+## Lyrics Review
+Chorus is still very repeatable and clearer than folder 1. Verse language is slightly fresher, though still within common club vocabulary.
+
+## Critical Listener Risks
+- Needs production identity to avoid sounding like a generic chant track
+- Watch for 'saints' concept drifting into cosplay if over-emphasized
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.4 |  |
+| Style Specificity | 7.8 |  |
+| Genre Credibility | 7.1 |  |
+| Radio Accessibility | 7.6 |  |
+| Hook / Repetition Potential | 8.2 |  |
+| Lyric Clarity | 7.6 |  |
+| Lyric Originality | 5.9 |  |
+| Emotional Impact | 6.6 |  |
+| Anti-Cringe Safety | 6.6 |  |
+| Multilingual Accessibility | 7.9 |  |
+| Native English Naturalness | 7.1 |  |
+| Overall Song Potential | 7.2 |  |
+
+## Main Problems to Fix
+- Could use one unique twist line that belongs only to this song
+
+## Improvement Directions
+- Add a single memorable object/place detail in verse 2

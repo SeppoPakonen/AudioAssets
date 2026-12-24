@@ -1,0 +1,50 @@
+# Review: Song 13
+## Files Reviewed
+
+- Title: `13-title.txt`
+- Style: `13-style.txt`
+- Text: `13-text.txt`
+
+## Short Summary
+Title is cleaner; added two local details to reduce generic self-help vibe while keeping the chorus thesis intact.
+
+## Title Review
+
+Title: **Stand Alone**
+
+## Style Review
+
+Style is usable and constraint-based; it reads like an actionable brief rather than a generic prompt.
+
+## Lyrics Review
+
+Lyrics generally preserve a radio-friendly structure with clear chorus repetition; iteration improvements mainly target specificity and anti-cringe safety.
+
+## Critical Listener Risks
+- Supportive theme can still read generic if production is too clean
+- Needs a stronger melodic hook on 'don't fold'
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.4 |  |
+| Style Specificity | 7.1 |  |
+| Genre Credibility | 6.7 |  |
+| Radio Accessibility | 6.9 |  |
+| Hook Repetition Potential | 7.1 |  |
+| Lyric Clarity | 7.4 |  |
+| Lyric Originality | 6.2 |  |
+| Emotional Impact | 6.4 |  |
+| Anti Cringe Safety | 6.8 |  |
+| Multilingual Accessibility | 7.4 |  |
+| Native English Naturalness | 7.2 |  |
+| Overall Song Potential | 7.0 |  |
+
+## Main Problems to Fix
+
+- Most remaining risk is 'replaceability': needs a signature melodic/production moment to feel unique.
+
+## Improvement Directions
+
+- If iterating again, add 1 more unique object/place image and consider trimming any weakest bridge/verse line.

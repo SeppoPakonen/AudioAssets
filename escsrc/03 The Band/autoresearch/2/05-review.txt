@@ -1,0 +1,52 @@
+# Review: Song 5
+
+## Files Reviewed
+
+- Title: `05-title.txt`
+- Style: `05-style.txt`
+- Text: `05-text.txt`
+
+## Short Summary
+Concrete city imagery improves the verses and the outro is shorter; hook stays strong.
+
+## Title Review
+Title: **Shitty City**
+
+Still blunt; fits the concept.
+
+## Style Review
+Now specific and actionable (tempo, feel, vocal notes).
+
+## Lyrics Review
+Verse upgrades help a lot. Still some generic anger, but it lands better with the added details.
+
+## Critical Listener Risks
+- Explicit language still limits radio/platform.
+- Anti-cringe: needs specificity to avoid sounding like generic rant.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.2 |  |
+| Style Specificity | 7.5 |  |
+| Genre Credibility | 7.2 |  |
+| Radio Accessibility | 5.2 |  |
+| Hook / Repetition Potential | 7.2 |  |
+| Lyric Clarity | 6.6 |  |
+| Lyric Originality | 5.6 |  |
+| Emotional Impact | 7.0 |  |
+| Anti-Cringe Safety | 5.9 |  |
+| Multilingual Accessibility | 6.7 |  |
+| Native English Naturalness | 6.7 |  |
+| Overall Song Potential | 6.4 |  |
+
+## Main Problems to Fix
+- Still repeats the title phrase heavily.
+- Prechorus could be sharper/more specific.
+- Outro could end on one single final line.
+
+## Improvement Directions
+- Add one more specific grievance line in a prechorus.
+- Try one chorus variation at the end.
+- Finish with one memorable final line.

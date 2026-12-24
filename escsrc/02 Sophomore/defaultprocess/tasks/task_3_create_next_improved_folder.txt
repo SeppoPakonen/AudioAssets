@@ -1,0 +1,178 @@
+# Task 3: Create the Next Improved Folder from Recommended Rewrite Candidates
+
+## Goal
+
+You are in a project directory containing numbered folders.
+
+Find the highest numeric folder. This is **Folder A**.
+
+Create the next numeric folder. This is **Folder B**.
+
+Example:
+
+- Folder A = `7/`
+- Folder B = `8/`
+
+This task creates the final improved version of each song in Folder B.
+
+It should use the deep reviews and rewrite candidates from Folder A.
+
+---
+
+## Inputs
+
+Read:
+
+- all root `.md` files
+- Folder A `<number>-title.txt`
+- Folder A `<number>-style.txt`
+- Folder A `<number>-text.txt`
+- Folder A `<number>-review.txt`
+- Folder A `<number>-rewrite-options.md`
+- Folder A `review.json`, if present
+
+The preferred source is the recommendation inside `<number>-rewrite-options.md`.
+
+If no rewrite-options file exists for a song, use the deep review to create the best possible improved version directly.
+
+---
+
+## Output in Folder B
+
+For each song number, create:
+
+- `<number>-title.txt`
+- `<number>-style.txt`
+- `<number>-text.txt`
+- `<number>-notes.txt`
+
+Do not create reviews in Folder B. Do not create `review.json` in Folder B.
+
+---
+
+## Final Improvement Behavior
+
+The final version may use:
+
+- the recommended rewrite option exactly
+- a lightly improved version of the recommended option
+- a hybrid of Option 1 and Option 2, if that is clearly stronger
+
+Do not make arbitrary changes.
+
+Every change should be traceable to the deep review, the rewrite option reasoning, and the reference `.md` profile guidance.
+
+---
+
+## Radio Optimization Pass
+
+Before writing final files, apply one final radio-accessibility pass.
+
+Check:
+
+- Is the title short and hookable?
+- Does the chorus repeat enough?
+- Does the chorus rhyme or sonically cohere?
+- Is the hook understandable in one listen?
+- Does the English sound natural?
+- Is the lyric low-friction without becoming stupid?
+- Is there enough internal rhyme or sonic pleasure?
+- Is the song less cringe than the source?
+- Does the style prompt actually describe a producible track?
+- Does the result target a higher score than Folder A?
+
+---
+
+## Important: Do Not Over-Sanitize
+
+Do not remove all personality.
+
+If the review liked flirtation, darkness, comedy, double meaning, city atmosphere, duet tension, genre weirdness, or cultural edge, preserve and sharpen it.
+
+A better song is not automatically cleaner. It is clearer, stronger, and more intentional.
+
+---
+
+## `<number>-notes.txt` Structure
+
+Create detailed notes for each song.
+
+```markdown
+# Notes: Song <number>
+
+## Source Folder
+
+Improved from Folder A: `<A>`.
+
+## Review Problems Addressed
+
+List the major problems identified in `<number>-review.txt`.
+
+## Rewrite Source
+
+State whether this final version uses:
+- Option 1
+- Option 2
+- a hybrid
+- a direct rewrite because no options existed
+
+## What Changed
+
+Explain changes to:
+- title
+- style prompt
+- lyric concept
+- chorus
+- verses
+- bridge
+- repetition
+- rhyme/internal rhyme
+- language naturalness
+- low-friction accessibility
+- genre credibility
+
+## Structure Preservation
+
+Explain whether the original structure was preserved.
+
+Mention:
+- section order
+- line count
+- singer assignments
+- approximate syllable count
+
+If changed, explain the critical reason.
+
+## Why This Should Score Better
+
+Name expected score improvements:
+- Title Strength
+- Style Specificity
+- Genre Credibility
+- Radio Accessibility
+- Hook / Repetition Potential
+- Lyric Clarity
+- Lyric Originality
+- Emotional Impact
+- Anti-Cringe Safety
+- Multilingual Accessibility
+- Native English Naturalness
+- Rhyme / Sonic Wordplay
+- Structure / Singability
+- Overall Song Potential
+
+## Remaining Risks
+
+Mention honest remaining weaknesses.
+```
+
+---
+
+## Constraints
+
+- Do not edit Folder A.
+- Do not overwrite Folder B if it already exists.
+- Preserve song numbering.
+- Use English.
+- Do not create review files in Folder B.
+- Do not create `review.json` in Folder B.

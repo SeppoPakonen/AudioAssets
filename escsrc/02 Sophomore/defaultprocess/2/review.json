@@ -1,0 +1,469 @@
+{
+  "folder": "2",
+  "reviewed_song_count": 15,
+  "songs": {
+    "01": {
+      "title": "Just Me And You",
+      "overall_score": 7.9,
+      "verdict": "nearly usable",
+      "scores": {
+        "title_strength": 7.8,
+        "style_specificity": 7.4,
+        "genre_credibility": 7.3,
+        "radio_accessibility": 8.0,
+        "hook_repetition_potential": 8.4,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 6.4,
+        "emotional_impact": 7.1,
+        "anti_cringe_safety": 7.6,
+        "multilingual_accessibility": 7.7,
+        "native_english_naturalness": 7.4,
+        "rhyme_sonic_wordplay": 6.2,
+        "structure_singability": 7.8,
+        "overall_song_potential": 7.9
+      },
+      "core_assets_to_preserve": [
+        "Triple-repeat hook line",
+        "Mutual duet perspective",
+        "Clean intro + bridge reset"
+      ],
+      "main_failures_to_fix": [
+        "A few generic phrases (needs one unique image)"
+      ],
+      "recommended_rewrite_strategy": "Optional micro-pass: replace 1–2 generic lines with a distinctive scene detail; consider a final-chorus tag line."
+    },
+    "02": {
+      "title": "Old Tune, New Day",
+      "overall_score": 7.7,
+      "verdict": "nearly usable",
+      "scores": {
+        "title_strength": 6.8,
+        "style_specificity": 7.6,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.8,
+        "hook_repetition_potential": 7.9,
+        "lyric_clarity": 7.2,
+        "lyric_originality": 6.5,
+        "emotional_impact": 7.3,
+        "anti_cringe_safety": 7.5,
+        "multilingual_accessibility": 7.3,
+        "native_english_naturalness": 7.0,
+        "rhyme_sonic_wordplay": 6.0,
+        "structure_singability": 7.4,
+        "overall_song_potential": 7.7
+      },
+      "core_assets_to_preserve": [
+        "Chorus opening hook line",
+        "Dawn/festival sensory mood"
+      ],
+      "main_failures_to_fix": [
+        "A bit generic in verse phrasing"
+      ],
+      "recommended_rewrite_strategy": "Optional: add one signature festival-detail line; keep chorus as-is."
+    },
+    "03": {
+      "title": "Mornings",
+      "overall_score": 7.6,
+      "verdict": "nearly usable",
+      "scores": {
+        "title_strength": 8.2,
+        "style_specificity": 7.8,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.6,
+        "hook_repetition_potential": 7.4,
+        "lyric_clarity": 7.5,
+        "lyric_originality": 6.2,
+        "emotional_impact": 7.1,
+        "anti_cringe_safety": 8.1,
+        "multilingual_accessibility": 7.2,
+        "native_english_naturalness": 7.8,
+        "rhyme_sonic_wordplay": 5.8,
+        "structure_singability": 7.4,
+        "overall_song_potential": 7.6
+      },
+      "core_assets_to_preserve": [
+        "Morning-light hook",
+        "Warm blanket imagery",
+        "Completed bridge ask"
+      ],
+      "main_failures_to_fix": [
+        "Needs one more unique image to stand out"
+      ],
+      "recommended_rewrite_strategy": "Optional uniqueness pass: add a distinctive morning-scene detail and a short final-chorus tag."
+    },
+    "04": {
+      "title": "Cougar",
+      "overall_score": 7.3,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 7.8,
+        "style_specificity": 7.2,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 6.6,
+        "hook_repetition_potential": 7.2,
+        "lyric_clarity": 7.1,
+        "lyric_originality": 6.9,
+        "emotional_impact": 6.6,
+        "anti_cringe_safety": 7.1,
+        "multilingual_accessibility": 7.0,
+        "native_english_naturalness": 7.2,
+        "rhyme_sonic_wordplay": 6.0,
+        "structure_singability": 7.2,
+        "overall_song_potential": 7.3
+      },
+      "core_assets_to_preserve": [
+        "‘ends up as prey’ chant hook",
+        "Cinematic menace tone"
+      ],
+      "main_failures_to_fix": [
+        "Potential sensitivity/programming risk in one chorus line",
+        "Verse could use one signature detail"
+      ],
+      "recommended_rewrite_strategy": "If targeting safer radio, soften the most intense physical line while keeping menace; add a unique detail line."
+    },
+    "05": {
+      "title": "I Want You Here Tonight",
+      "overall_score": 8.0,
+      "verdict": "nearly usable",
+      "scores": {
+        "title_strength": 7.2,
+        "style_specificity": 7.4,
+        "genre_credibility": 7.5,
+        "radio_accessibility": 8.2,
+        "hook_repetition_potential": 8.3,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 6.3,
+        "emotional_impact": 7.0,
+        "anti_cringe_safety": 7.8,
+        "multilingual_accessibility": 7.6,
+        "native_english_naturalness": 7.7,
+        "rhyme_sonic_wordplay": 6.8,
+        "structure_singability": 7.9,
+        "overall_song_potential": 8.0
+      },
+      "core_assets_to_preserve": [
+        "‘tonight’ repetition engine",
+        "Theme payoff line about dropping planned lines"
+      ],
+      "main_failures_to_fix": [
+        "Slight genericness; add one signature scene image"
+      ],
+      "recommended_rewrite_strategy": "Add 1–2 specific city/scene images; otherwise keep structure and hook intact."
+    },
+    "06": {
+      "title": "Thief of the Heart",
+      "overall_score": 7.4,
+      "verdict": "nearly usable",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 6.6,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.0,
+        "hook_repetition_potential": 6.9,
+        "lyric_clarity": 7.0,
+        "lyric_originality": 7.1,
+        "emotional_impact": 7.0,
+        "anti_cringe_safety": 7.4,
+        "multilingual_accessibility": 6.7,
+        "native_english_naturalness": 6.8,
+        "rhyme_sonic_wordplay": 7.3,
+        "structure_singability": 7.0,
+        "overall_song_potential": 7.4
+      },
+      "core_assets_to_preserve": [
+        "Heist metaphor + internal rhymes"
+      ],
+      "main_failures_to_fix": [
+        "Minor dated tag word (optional to remove)"
+      ],
+      "recommended_rewrite_strategy": "Optional micro-pass: remove the remaining slang tag and slightly simplify densest phrase."
+    },
+    "07": {
+      "title": "My Jitters",
+      "overall_score": 7.6,
+      "verdict": "nearly usable",
+      "scores": {
+        "title_strength": 6.8,
+        "style_specificity": 7.0,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.5,
+        "hook_repetition_potential": 7.6,
+        "lyric_clarity": 7.3,
+        "lyric_originality": 6.3,
+        "emotional_impact": 7.6,
+        "anti_cringe_safety": 7.2,
+        "multilingual_accessibility": 7.0,
+        "native_english_naturalness": 7.2,
+        "rhyme_sonic_wordplay": 5.9,
+        "structure_singability": 7.2,
+        "overall_song_potential": 7.6
+      },
+      "core_assets_to_preserve": [
+        "Confessional chorus hook"
+      ],
+      "main_failures_to_fix": [
+        "Add one micro-hook for variety"
+      ],
+      "recommended_rewrite_strategy": "Add a secondary repeated 2–4 word tag line (bridge or post-chorus) to increase replay memory."
+    },
+    "08": {
+      "title": "Peepin' People",
+      "overall_score": 7.5,
+      "verdict": "nearly usable",
+      "scores": {
+        "title_strength": 6.8,
+        "style_specificity": 7.2,
+        "genre_credibility": 6.7,
+        "radio_accessibility": 7.2,
+        "hook_repetition_potential": 7.8,
+        "lyric_clarity": 7.2,
+        "lyric_originality": 7.4,
+        "emotional_impact": 6.1,
+        "anti_cringe_safety": 7.0,
+        "multilingual_accessibility": 6.8,
+        "native_english_naturalness": 7.0,
+        "rhyme_sonic_wordplay": 6.0,
+        "structure_singability": 7.3,
+        "overall_song_potential": 7.5
+      },
+      "core_assets_to_preserve": [
+        "Embarrassment hook premise",
+        "Store-lights verse detail"
+      ],
+      "main_failures_to_fix": [
+        "Premise remains suggestive; soften if needed"
+      ],
+      "recommended_rewrite_strategy": "If targeting stricter radio, soften the final ‘back in bed’ phrase; otherwise keep."
+    },
+    "09": {
+      "title": "Winter Night",
+      "overall_score": 7.2,
+      "verdict": "rewrite moderately",
+      "scores": {
+        "title_strength": 6.8,
+        "style_specificity": 7.0,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.0,
+        "hook_repetition_potential": 7.0,
+        "lyric_clarity": 7.4,
+        "lyric_originality": 6.2,
+        "emotional_impact": 7.0,
+        "anti_cringe_safety": 7.4,
+        "multilingual_accessibility": 7.0,
+        "native_english_naturalness": 7.3,
+        "rhyme_sonic_wordplay": 5.6,
+        "structure_singability": 6.8,
+        "overall_song_potential": 7.2
+      },
+      "core_assets_to_preserve": [
+        "Call-and-response prechorus",
+        "Escape chorus"
+      ],
+      "main_failures_to_fix": [
+        "Needs bridge/final variation for full-song feeling"
+      ],
+      "recommended_rewrite_strategy": "Add a bridge and a final-chorus variation to increase escalation and memorability."
+    },
+    "10": {
+      "title": "Nothing Lights Up",
+      "overall_score": 7.6,
+      "verdict": "nearly usable",
+      "scores": {
+        "title_strength": 7.4,
+        "style_specificity": 7.0,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.0,
+        "hook_repetition_potential": 7.2,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 6.2,
+        "emotional_impact": 7.6,
+        "anti_cringe_safety": 7.4,
+        "multilingual_accessibility": 7.0,
+        "native_english_naturalness": 7.3,
+        "rhyme_sonic_wordplay": 5.7,
+        "structure_singability": 7.2,
+        "overall_song_potential": 7.6
+      },
+      "core_assets_to_preserve": [
+        "Phone/app modern loneliness framing",
+        "Chorus hook phrase"
+      ],
+      "main_failures_to_fix": [
+        "Optional turning point for replay optimism"
+      ],
+      "recommended_rewrite_strategy": "Add a small hopeful turn or final line hinting at trying again, if desired."
+    },
+    "11": {
+      "title": "Great Escape",
+      "overall_score": 7.8,
+      "verdict": "nearly usable",
+      "scores": {
+        "title_strength": 7.2,
+        "style_specificity": 7.6,
+        "genre_credibility": 7.4,
+        "radio_accessibility": 7.8,
+        "hook_repetition_potential": 7.9,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 6.4,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 7.2,
+        "multilingual_accessibility": 7.0,
+        "native_english_naturalness": 7.2,
+        "rhyme_sonic_wordplay": 5.6,
+        "structure_singability": 7.2,
+        "overall_song_potential": 7.8
+      },
+      "core_assets_to_preserve": [
+        "Chorus hook and repetition"
+      ],
+      "main_failures_to_fix": [
+        "Add bridge/outro signature moment"
+      ],
+      "recommended_rewrite_strategy": "Add an instrumental break / bridge lyric and final hook variation for single-ready shape."
+    },
+    "12": {
+      "title": "Tentacles",
+      "overall_score": 7.0,
+      "verdict": "nearly usable (niche)",
+      "scores": {
+        "title_strength": 7.1,
+        "style_specificity": 8.2,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 2.8,
+        "hook_repetition_potential": 7.0,
+        "lyric_clarity": 6.8,
+        "lyric_originality": 6.8,
+        "emotional_impact": 6.0,
+        "anti_cringe_safety": 7.0,
+        "multilingual_accessibility": 5.4,
+        "native_english_naturalness": 7.0,
+        "rhyme_sonic_wordplay": 6.6,
+        "structure_singability": 6.8,
+        "overall_song_potential": 7.0
+      },
+      "core_assets_to_preserve": [
+        "Camp-horror hook chorus"
+      ],
+      "main_failures_to_fix": [
+        "Add variation/outro twist for memorability"
+      ],
+      "recommended_rewrite_strategy": "Optional: add a third verse or twist outro; keep meme-free tone."
+    },
+    "13": {
+      "title": "One True Band",
+      "overall_score": 7.3,
+      "verdict": "nearly usable (niche)",
+      "scores": {
+        "title_strength": 7.2,
+        "style_specificity": 7.0,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 6.2,
+        "hook_repetition_potential": 7.5,
+        "lyric_clarity": 7.4,
+        "lyric_originality": 6.8,
+        "emotional_impact": 6.0,
+        "anti_cringe_safety": 6.8,
+        "multilingual_accessibility": 6.6,
+        "native_english_naturalness": 7.2,
+        "rhyme_sonic_wordplay": 5.6,
+        "structure_singability": 7.4,
+        "overall_song_potential": 7.3
+      },
+      "core_assets_to_preserve": [
+        "Chant hook and clearer jokes"
+      ],
+      "main_failures_to_fix": [
+        "Optional: rotate punchline for more variety"
+      ],
+      "recommended_rewrite_strategy": "Optional: add a final chorus punchline variation; keep clarity-first."
+    },
+    "14": {
+      "title": "Late",
+      "overall_score": 7.4,
+      "verdict": "nearly usable (adult-alt)",
+      "scores": {
+        "title_strength": 8.0,
+        "style_specificity": 7.0,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 7.2,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 7.0,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 7.2,
+        "multilingual_accessibility": 6.2,
+        "native_english_naturalness": 7.2,
+        "rhyme_sonic_wordplay": 5.8,
+        "structure_singability": 7.0,
+        "overall_song_potential": 7.4
+      },
+      "core_assets_to_preserve": [
+        "Concrete scene grounding + rhetorical chorus"
+      ],
+      "main_failures_to_fix": [
+        "Still heavy for youth radio"
+      ],
+      "recommended_rewrite_strategy": "Keep as adult-alt / album track; optional melodic/chorus repetition tweaks for accessibility."
+    },
+    "15": {
+      "title": "Truth or Dare",
+      "overall_score": 7.8,
+      "verdict": "nearly usable",
+      "scores": {
+        "title_strength": 8.2,
+        "style_specificity": 7.2,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.2,
+        "hook_repetition_potential": 8.0,
+        "lyric_clarity": 7.0,
+        "lyric_originality": 6.5,
+        "emotional_impact": 6.6,
+        "anti_cringe_safety": 7.0,
+        "multilingual_accessibility": 7.2,
+        "native_english_naturalness": 7.3,
+        "rhyme_sonic_wordplay": 6.2,
+        "structure_singability": 7.4,
+        "overall_song_potential": 7.8
+      },
+      "core_assets_to_preserve": [
+        "Post-chorus chant engine",
+        "Time-pressure bridge"
+      ],
+      "main_failures_to_fix": [
+        "Bold hook word may be too explicit for some stations"
+      ],
+      "recommended_rewrite_strategy": "Optional: soften the opening hook word if needed; otherwise keep repetition engine."
+    }
+  },
+  "category_averages": {
+    "title_strength": 7.40,
+    "style_specificity": 7.31,
+    "genre_credibility": 7.11,
+    "radio_accessibility": 6.57,
+    "hook_repetition_potential": 7.56,
+    "lyric_clarity": 7.39,
+    "lyric_originality": 6.60,
+    "emotional_impact": 6.97,
+    "anti_cringe_safety": 7.29,
+    "multilingual_accessibility": 6.97,
+    "native_english_naturalness": 7.28,
+    "rhyme_sonic_wordplay": 5.93,
+    "structure_singability": 7.21,
+    "overall_song_potential": 7.51
+  },
+  "folder_overall_score": 7.51,
+  "folder_summary": "Folder 2 is a clear improvement over Folder 1: non-idiomatic English and cringe spikes were largely removed, hooks were simplified and made more repeatable, and styles were aligned with lyric intent. The remaining work is mostly micro-iteration for uniqueness (signature images) and structure development (bridges/variations) rather than basic language repair.",
+  "folder_level_rewrite_priorities": [
+    "Add 1–2 signature images per song to reduce genericness",
+    "Add bridge/outro variations where songs feel too short or looped",
+    "Calibrate a few ‘bold’ lines for station sensitivity as needed"
+  ],
+  "comparison_to_previous_folder": {
+    "previous_folder": "1",
+    "previous_overall_score": 6.89,
+    "current_overall_score": 7.51,
+    "change": 0.62,
+    "summary": "Folder 2 earned a meaningful improvement by fixing the biggest blockers: non-idiomatic/translated English, meme-slang tone breaks, explicit mechanics, and style mismatches. Most songs moved from ‘promising but blocked’ to ‘nearly usable’ with only minor distinctiveness/structure work remaining."
+  }
+}
+

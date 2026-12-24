@@ -1,0 +1,50 @@
+# Review: Song 7
+## Files Reviewed
+
+- Title: `7-title.txt`
+- Style: `7-style.txt`
+- Text: `7-text.txt`
+
+## Short Summary
+Chant hook stays; verse now has one more specific detail and the bridge is less knee-bending/try-hard.
+
+## Title Review
+
+Title: **Saints Don’t Dance**
+
+## Style Review
+
+Style is usable and constraint-based; it reads like an actionable brief rather than a generic prompt.
+
+## Lyrics Review
+
+Lyrics generally preserve a radio-friendly structure with clear chorus repetition; iteration improvements mainly target specificity and anti-cringe safety.
+
+## Critical Listener Risks
+- Still a chant track: production identity is decisive
+- Keep 'saints' concept as contrast, not cosplay
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.4 |  |
+| Style Specificity | 7.8 |  |
+| Genre Credibility | 7.1 |  |
+| Radio Accessibility | 7.6 |  |
+| Hook Repetition Potential | 8.2 |  |
+| Lyric Clarity | 7.7 |  |
+| Lyric Originality | 6.2 |  |
+| Emotional Impact | 6.7 |  |
+| Anti Cringe Safety | 6.8 |  |
+| Multilingual Accessibility | 7.9 |  |
+| Native English Naturalness | 7.2 |  |
+| Overall Song Potential | 7.3 |  |
+
+## Main Problems to Fix
+
+- Most remaining risk is 'replaceability': needs a signature melodic/production moment to feel unique.
+
+## Improvement Directions
+
+- If iterating again, add 1 more unique object/place image and consider trimming any weakest bridge/verse line.

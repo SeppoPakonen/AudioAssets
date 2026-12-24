@@ -1,0 +1,49 @@
+# Review: Song 6
+
+## Files Reviewed
+
+- Title: `6-title.txt`
+- Style: `6-style.txt`
+- Text: `6-text.txt`
+
+## Short Summary
+Big improvement over the generic anthem: now has a concrete pressure context and a repeated title hook that feels more credible for 15-25 listeners.
+
+## Title Review
+
+Title: **Glow Under Pressure**
+
+`Glow Under Pressure` is memorable and communicates the emotional thesis immediately.
+
+## Style Review
+Good guardrails (ban generic anthem words, define 'joy under pressure'). Actionable and aligned.
+
+## Lyrics Review
+Verses now have scene and tension (phones, bills, rain, tramlines). Chorus repeats the title cleanly. Bridge is short and supportive without preaching.
+
+## Critical Listener Risks
+- Could drift into 'serious motivational' if production is too clean
+- Needs a strong melodic lift to feel like a club anthem, not just a statement
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.9 |  |
+| Style Specificity | 8.3 |  |
+| Genre Credibility | 7.2 |  |
+| Radio Accessibility | 7.4 |  |
+| Hook / Repetition Potential | 7.7 |  |
+| Lyric Clarity | 7.7 |  |
+| Lyric Originality | 6.8 |  |
+| Emotional Impact | 7.2 |  |
+| Anti-Cringe Safety | 7.1 |  |
+| Multilingual Accessibility | 7.8 |  |
+| Native English Naturalness | 7.4 |  |
+| Overall Song Potential | 7.4 |  |
+
+## Main Problems to Fix
+- Bridge is a bit 'poster line' (answer/test); keep it subtle
+
+## Improvement Directions
+- Replace one bridge line with a more concrete image if iterating further

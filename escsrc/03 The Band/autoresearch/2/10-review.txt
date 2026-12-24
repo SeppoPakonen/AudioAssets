@@ -1,0 +1,52 @@
+# Review: Song 10
+
+## Files Reviewed
+
+- Title: `10-title.txt`
+- Style: `10-style.txt`
+- Text: `10-text.txt`
+
+## Short Summary
+Small tightening improves flow; still a strong concept track, but chorus could be even more chantable and less explanatory.
+
+## Title Review
+Title: **Is This Any Real Help?**
+
+Works well.
+
+## Style Review
+Now clearer about genre, tempo, and chorus lift.
+
+## Lyrics Review
+Imagery is strong. A couple lines still feel like reporting; compress more for punch.
+
+## Critical Listener Risks
+- Bleak topic can weigh the set without a cathartic musical lift.
+- Wordy verses may lose casual listeners.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.8 |  |
+| Style Specificity | 7.0 |  |
+| Genre Credibility | 6.8 |  |
+| Radio Accessibility | 6.1 |  |
+| Hook / Repetition Potential | 6.5 |  |
+| Lyric Clarity | 7.1 |  |
+| Lyric Originality | 6.1 |  |
+| Emotional Impact | 7.2 |  |
+| Anti-Cringe Safety | 7.5 |  |
+| Multilingual Accessibility | 7.1 |  |
+| Native English Naturalness | 6.7 |  |
+| Overall Song Potential | 6.8 |  |
+
+## Main Problems to Fix
+- Verses still a bit report-like.
+- Chorus could be shorter.
+- Needs a stronger final chorus lift.
+
+## Improvement Directions
+- Compress chorus to one repeated hook question.
+- Replace one explanatory line with a sharper image.
+- Add gang-vocal last chorus for catharsis.

@@ -1,0 +1,125 @@
+# Deep Review: Song 03 — Mornings
+
+## Files Reviewed
+
+- Title: `03-title.txt`
+- Style: `03-style.txt`
+- Text: `03-text.txt`
+
+## Executive Critical Summary
+
+This song aims for wistful morning-after longing, with a male/female duet perspective. The title “Mornings” is strong: short, evocative, and thematically clear. The instrumental style (minor-key melancholic pop with acoustic arpeggios) supports the idea of intimacy and reflection.
+
+The primary problem is explicitness expressed in clumsy, high-friction English (“From my wood I knew”, repeated “Wet dreams / wet ones”), which pushes the lyric into accidental comedy. For a youth radio audience, sexual tension can work, but it must be coded, elegant, or at least natural. Here it sounds like a direct translation + slang collage, which raises cringe and “non-native demo lyric” alarms.
+
+Rewrite goal: keep the morning-thought loop and the shy approach, but replace the explicit phrasing with suggestive, radio-safe sensuality; tighten the duet call-and-response; and remove lines that read like memes.
+
+## Concept and Dramaturgy
+
+Concept: two people circle each other; the female voice wants recognition, the male voice admits obsessive morning thoughts; later the female voice mirrors the obsession; a bridge shows a shy real-world attempt to speak.
+
+This is a good duet structure because it shows the same tension from two angles. The dramaturgy could be stronger if:
+
+- The female verse sets a concrete moment (“when I walk past you / when I sit next to you”).
+- The male chorus becomes a cleaner, repeatable hook (“Mornings, I’m thinking of you” is already there).
+- The second chorus shifts meaning (from fantasy → decision to act).
+
+Right now, the choruses are dominated by explicit words that crowd out the emotional arc.
+
+## Title Review
+
+“Mornings” is excellent. It is universal, searchable, and it implies the exact mood. Keep it.
+
+## Style Prompt Review
+
+The style prompt is coherent: melancholic pop duet, minor key, moderate tempo, acoustic arpeggios, natural vocals. This is one of the stronger style prompts in the folder because it matches the lyric’s intended mood and doesn’t over-list gear.
+
+However, the lyric content is not “natural and intimate” right now because the wording is awkward and explicit. The style’s “natural” vocal delivery will expose awkward lines even more. If the rewrite stays explicit, the style would need to lean camp/humor; but if the rewrite becomes tasteful, the style can stay as is.
+
+## Lyrics Review: Line-Level Critique
+
+Verse 1 (female) has a strong emotional setup but some awkward phrasing:
+
+- “If you don’t do nothin’ when I come near” uses double negatives and “nothin’” slang; it can work, but it slightly reduces elegance in a melancholic acoustic setting.
+- “when I’m crushin’, real” reads unnatural. “Crushing” as a verb is okay, but “real” at end feels like filler.
+- The final line “to be yours awhile” is actually good—simple and singable.
+
+Chorus 1 (male) is the core problem:
+
+- “Mornin’ time, I’m thinkin’ of you” is a good hook starter.
+- “From my wood I knew, when I woke up then.” This is not radio-usable. It is explicit, but more importantly it is linguistically weird. “Wood” as slang for erection is not the “clean pop” choice, and the line is structured oddly (“from my wood I knew”).
+- “Wet dreams I’m dreamin’, on me I’m drawin’ / your pic in mind” again repeats “wet dreams” in a way that feels juvenile and comedic. “On me I’m drawin’” is also unclear.
+
+Verse 2 (female) is better:
+
+- “Under the blanket, just spoonin’” is a warm, radio-safe intimacy image.
+- “in my daydreams now” fits the theme.
+
+Chorus 2 (female) introduces more slang:
+
+- “You on my mind, yo.” In a melancholic acoustic pop, “yo” clashes.
+- “Wet ones I’m thinkin’” is vague and again sexually explicit; it also reads like forced “edgy.”
+- “stuck in my head is just all your love, now.” The use of “love” is okay in general pop, but note that the root framework documents elsewhere explicitly avoid the word “love.” If this folder is following that constraint, this line violates it.
+
+Bridge (male) is a good idea but needs polishing:
+
+- It captures a shy approach in a public space (“Wanna dance? May I, please?”). That is believable and relatable.
+- “Can I get your number, call you when then—” ends awkwardly, like a cut-off draft.
+
+Overall: the song has a solid mood idea and a strong title, but the chorus lyric choices sabotage it.
+
+## Best Lines and Assets to Preserve
+
+- Title + core hook idea: “Mornin’ time, I’m thinkin’ of you” (keep the morning hook, rewrite the rest).
+- “Under the blanket, just spoonin’” (good intimacy without explicitness).
+- The shy-approach bridge concept (keep; refine).
+
+## Most Damaging Lines and Why They Fail
+
+- “From my wood I knew” (explicit + unnatural; high cringe).
+- Repeated “Wet dreams / Wet ones” phrases (juvenile; feels like a translation/meme).
+- “yo” in a wistful acoustic context (tone mismatch).
+- “call you when then—” (unfinished demo line).
+
+## Listener Profile Stress Test
+
+- Low-Friction Mainstream Radio Listener: will be distracted by odd explicit lines; may skip.
+- Anti-Cringe Youth Listener: “wood” is a cringe spike; feels like trying to be edgy.
+- Multilingual European Listener: explicit slang is harder to parse and less acceptable on mainstream radio.
+- Native English Listener: will hear the chorus as non-native / awkward.
+- Lyric-Focused Listener: sees good mood idea but poor execution.
+
+## Radio Potential
+
+If rewritten into tasteful longing (more “morning light / your name on my tongue” style) the radio potential is decent in a softer pop lane. As-is, it’s “rewrite heavily” because the core hook is buried under awkward explicitness.
+
+## Rewrite Strategy
+
+- Keep “Mornings” title and the “thinking of you” hook.
+- Remove explicit body slang; replace with suggestive but clean imagery.
+- Make the choruses repeatable and simpler; avoid “yo/real” fillers.
+- Finish the bridge with a clean, memorable ask line.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 8.1 | Strong, short, evocative. |
+| Style Specificity | 7.5 | Clear and coherent for the intended mood. |
+| Genre Credibility | 6.6 | Lyric currently fights the “intimate” genre lane. |
+| Radio Accessibility | 4.8 | Explicit awkward lines kill accessibility. |
+| Hook / Repetition Potential | 6.6 | “Mornings… thinking of you” is good; rest weak. |
+| Lyric Clarity | 5.4 | Intent clear; wording often unclear. |
+| Lyric Originality | 6.0 | Morning-thought trope, but duet framing helps. |
+| Emotional Impact | 6.2 | Could be tender; currently undercut by phrasing. |
+| Anti-Cringe Safety | 3.9 | “wood/wet dreams” is high-risk. |
+| Multilingual Accessibility | 4.9 | Sexual slang + awkward syntax reduce it. |
+| Native English Naturalness | 4.1 | Several lines feel non-native. |
+| Rhyme / Sonic Wordplay | 5.3 | Not a rhyming-forward lyric; acceptable. |
+| Structure / Singability | 6.3 | Structure is fine; some lines clunk. |
+| Overall Song Potential | 6.7 | Good title/mood, but needs a major lyric rewrite. |
+
+## Final Verdict
+
+Rewrite heavily. Keep the title and the morning-hook, but completely rebuild the chorus language to be natural, suggestive, and radio-safe.
+

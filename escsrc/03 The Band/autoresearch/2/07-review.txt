@@ -1,0 +1,52 @@
+# Review: Song 7
+
+## Files Reviewed
+
+- Title: `07-title.txt`
+- Style: `07-style.txt`
+- Text: `07-text.txt`
+
+## Short Summary
+Baby-talk reduced; lines read more believable while keeping the sweetness. Bridge still unfinished.
+
+## Title Review
+Title: **She**
+
+Still generic.
+
+## Style Review
+Now more useful; tempo/approach is clearer.
+
+## Lyrics Review
+Improvement: pet names are less cringe. Still needs a completed bridge or a cut for tightness.
+
+## Critical Listener Risks
+- Anti-cringe risk reduced but still present in a couple phrases.
+- Structure: bridge fragment may feel accidental.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 5.2 |  |
+| Style Specificity | 7.0 |  |
+| Genre Credibility | 6.2 |  |
+| Radio Accessibility | 6.3 |  |
+| Hook / Repetition Potential | 6.8 |  |
+| Lyric Clarity | 6.9 |  |
+| Lyric Originality | 5.4 |  |
+| Emotional Impact | 6.5 |  |
+| Anti-Cringe Safety | 5.8 |  |
+| Multilingual Accessibility | 7.0 |  |
+| Native English Naturalness | 6.5 |  |
+| Overall Song Potential | 6.3 |  |
+
+## Main Problems to Fix
+- Title doesn't help discoverability.
+- Bridge is incomplete.
+- A couple redundant phrases remain.
+
+## Improvement Directions
+- Either finish the bridge or remove it.
+- Consider a more distinctive title from the chorus imagery.
+- Do one more pass to remove repeated words.

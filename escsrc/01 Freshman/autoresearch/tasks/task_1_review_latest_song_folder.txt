@@ -1,0 +1,279 @@
+# Task 1: Review the Latest Numbered Song Folder
+
+## Goal
+
+You are working in a project directory that contains numbered folders, for example:
+
+- `1/`
+- `2/`
+- `3/`
+
+Select the folder with the highest numeric name. This is **Folder A**.
+
+Your job is to evaluate every song in Folder A using the reference `.md` files in the project root, then write per-song review files and a folder-level `review.json`.
+
+Do not rewrite any songs in this task. Only review and score.
+
+---
+
+## Inputs
+
+### Project root
+
+The project root may contain multiple `.md` files. Read **all `.md` files in the project root** as evaluation guidance.
+
+These Markdown files may describe:
+
+- radio concept
+- listener criticality profiles
+- scoring categories
+- lyric quality expectations
+- genre/style expectations
+- audience risks
+- language issues
+- repetition and radio-accessibility rules
+
+Treat these `.md` files as the evaluation framework.
+
+### Folder A
+
+Folder A is the highest-numbered folder in the current directory.
+
+Inside Folder A, songs are stored as numbered text files.
+
+Each song may have:
+
+- `<number>-title.txt`
+- `<number>-style.txt`
+- `<number>-text.txt`
+
+Examples:
+
+- `1-title.txt`
+- `1-style.txt`
+- `1-text.txt`
+- `2-title.txt`
+- `2-style.txt`
+- `2-text.txt`
+
+The song number is the prefix before the first hyphen.
+
+---
+
+## Required Output Files in Folder A
+
+For every song number found in Folder A, create:
+
+- `<number>-review.txt`
+
+Also create one folder-level JSON file:
+
+- `review.json`
+
+---
+
+## Song Review Requirements
+
+For each song, read:
+
+- title file, if present
+- style file, if present
+- text/lyrics file, if present
+
+Then write `<number>-review.txt` in Markdown format.
+
+The review must evaluate both:
+
+1. the style prompt / style description
+2. the lyrics text
+
+The review should be critical but useful. The purpose is to help a later task improve the song.
+
+---
+
+## Suggested Per-Song Review Structure
+
+Use this structure for each `<number>-review.txt`:
+
+```markdown
+# Review: Song <number>
+
+## Files Reviewed
+
+- Title: `<number>-title.txt`
+- Style: `<number>-style.txt`
+- Text: `<number>-text.txt`
+
+## Short Summary
+
+Briefly describe the song's current strengths and weaknesses.
+
+## Title Review
+
+Evaluate whether the title is:
+- memorable
+- singable
+- radio-friendly
+- emotionally clear
+- suitable for the stated style and audience
+
+## Style Review
+
+Evaluate whether the style prompt is:
+- specific enough
+- genre-credible
+- radio-usable
+- youth-appropriate
+- not too generic
+- aligned with the reference Markdown files
+
+## Lyrics Review
+
+Evaluate whether the lyrics are:
+- clear
+- repeatable
+- emotionally direct
+- singable
+- structurally effective
+- suitable for radio
+- not too cringe
+- not too complex for the intended audience
+- not too generic or empty
+
+## Critical Listener Risks
+
+Mention relevant risks from the reference profiles, such as:
+- anti-cringe risk
+- multilingual European clarity
+- native English naturalness
+- genre purist issues
+- club/DJ function
+- lyric-focused listener criticism
+- low-friction mainstream accessibility
+- social media first-impression weakness
+- safety/consent/gender-dynamics issues
+
+## Scores
+
+Use 0.0–10.0 decimal scores.
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength |  |  |
+| Style Specificity |  |  |
+| Genre Credibility |  |  |
+| Radio Accessibility |  |  |
+| Hook / Repetition Potential |  |  |
+| Lyric Clarity |  |  |
+| Lyric Originality |  |  |
+| Emotional Impact |  |  |
+| Anti-Cringe Safety |  |  |
+| Multilingual Accessibility |  |  |
+| Native English Naturalness |  |  |
+| Overall Song Potential |  |  |
+
+## Main Problems to Fix
+
+List the most important problems that should be addressed in the next iteration.
+
+## Improvement Directions
+
+Give concrete advice for the next task, but do not rewrite the song here.
+```
+
+---
+
+## Folder-Level `review.json`
+
+After all song reviews are complete, create `review.json` in Folder A.
+
+This JSON must summarize all song scores and averages.
+
+Use this schema:
+
+```json
+{
+  "folder": "A_FOLDER_NAME",
+  "reviewed_song_count": 0,
+  "songs": {
+    "1": {
+      "title": "Song title if available",
+      "scores": {
+        "title_strength": 0.0,
+        "style_specificity": 0.0,
+        "genre_credibility": 0.0,
+        "radio_accessibility": 0.0,
+        "hook_repetition_potential": 0.0,
+        "lyric_clarity": 0.0,
+        "lyric_originality": 0.0,
+        "emotional_impact": 0.0,
+        "anti_cringe_safety": 0.0,
+        "multilingual_accessibility": 0.0,
+        "native_english_naturalness": 0.0,
+        "overall_song_potential": 0.0
+      },
+      "overall_score": 0.0,
+      "main_risks": [
+        "short risk description"
+      ]
+    }
+  },
+  "category_averages": {
+    "title_strength": 0.0,
+    "style_specificity": 0.0,
+    "genre_credibility": 0.0,
+    "radio_accessibility": 0.0,
+    "hook_repetition_potential": 0.0,
+    "lyric_clarity": 0.0,
+    "lyric_originality": 0.0,
+    "emotional_impact": 0.0,
+    "anti_cringe_safety": 0.0,
+    "multilingual_accessibility": 0.0,
+    "native_english_naturalness": 0.0,
+    "overall_song_potential": 0.0
+  },
+  "folder_overall_score": 0.0,
+  "folder_summary": "Brief summary of the folder's quality and main improvement needs."
+}
+```
+
+---
+
+## Scoring Rules
+
+Use decimal scores from `0.0` to `10.0`.
+
+Be strict but constructive.
+
+Suggested interpretation:
+
+- `0.0–3.0`: major failure
+- `3.1–5.0`: weak but usable
+- `5.1–7.0`: decent but needs improvement
+- `7.1–8.5`: strong
+- `8.6–10.0`: excellent
+
+For each song:
+
+- `overall_score` should be a weighted judgment, not just a blind average.
+- Lyrics and radio usability should matter strongly.
+- If a song has excellent style but weak lyrics, do not give it a high overall score.
+- If a song is highly original but confusing, penalize radio accessibility.
+
+For the folder:
+
+- `folder_overall_score` should be a decimal number.
+- It may be the average of song `overall_score` values, adjusted slightly if the folder has consistent strengths or weaknesses.
+- Be transparent in `folder_summary`.
+
+---
+
+## Constraints
+
+- Do not create Folder B.
+- Do not rewrite title, style, or lyrics.
+- Do not modify original song files.
+- Only write review files and `review.json`.
+- Preserve all existing files.
+- If a song is missing one of the expected files, review what exists and mention the missing file.
+- Use English in all written output.

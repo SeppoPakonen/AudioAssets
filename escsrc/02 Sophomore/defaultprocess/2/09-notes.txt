@@ -1,0 +1,32 @@
+# Notes: Song 09
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Removed archaic “thou/thee” register that created high-friction gimmick risk.
+- Kept the winter-escape imagery and call-and-response duet structure.
+- Simplified chorus into modern, singable lines.
+
+## Rewrite Source
+
+Option 1 from `1/09-rewrite-options.md`.
+
+## What Changed
+
+- Modernized diction; reduced melodramatic harshness; improved sing-along clarity.
+
+## Structure Preservation
+
+Kept verse → call-and-response pre → female chorus, repeated.
+
+## Why This Should Score Better
+
+Major gains in Radio Accessibility and Multilingual Accessibility with clearer Native English Naturalness.
+
+## Remaining Risks
+
+Could use a stronger final-chorus variation or a bridge to add escalation.
+

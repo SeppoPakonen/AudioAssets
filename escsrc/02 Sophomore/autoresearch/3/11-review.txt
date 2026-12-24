@@ -1,0 +1,46 @@
+# Review: Song 11
+
+## Files Reviewed
+
+- Title: `11-title.txt`
+- Style: `11-style.txt`
+- Text: `11-text.txt`
+
+## Short Summary
+Clean, decisive breakup-escape song; one added “verdict” line gives verse 1 a sharper emotional edge.
+
+## Title Review
+
+Title: **Great Escape**
+
+Strong, instantly legible title.
+
+## Style Review
+Good hybrid lane; guitar solo has a clear purpose and can be a highlight.
+
+## Lyrics Review
+Story is coherent; added image line improves quotability.
+
+## Critical Listener Risks
+- Breakup escape is a common concept; production and topline must be exceptional.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.6 | Strong title. |
+| Style Specificity | 7.8 | Clear arrangement cues. |
+| Genre Credibility | 7.3 | Works if modern. |
+| Radio Accessibility | 7.2 | Direct narrative. |
+| Hook / Repetition Potential | 7.3 | Chorus repeats well. |
+| Lyric Clarity | 7.5 | Easy to follow. |
+| Lyric Originality | 6.6 | Added image helps. |
+| Emotional Impact | 7.2 | Decisive and relatable. |
+| Anti-Cringe Safety | 7.6 | Clean language. |
+| Multilingual Accessibility | 7.4 | Simple phrasing. |
+| Native English Naturalness | 7.5 | Natural. |
+| Overall Song Potential | 7.2 | Solid single candidate. |
+
+## Main Problems to Fix
+- Make the chorus topline bold; avoid a “flat” melodic loop.
+

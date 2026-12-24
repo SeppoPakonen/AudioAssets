@@ -1,0 +1,88 @@
+# Deep Review: Song 04 — Cougar
+
+## Files Reviewed
+
+- Title: `04-title.txt`
+- Style: `04-style.txt`
+- Text: `04-text.txt`
+- Notes: `04-notes.txt`
+
+## Relationship to Previous Version
+
+Folder `2` fixes the biggest blocker: the chorus is now idiomatic and chantable, and the tone is more consistent. It also removes the awkward “female’s might / cat-logic” phrasing and reduces translation-like lines.
+
+## Executive Critical Summary
+
+This version has a clear club-pop identity with a memorable concept hook (“ends up as prey”). It’s darker and more physical than many tracks here, which can be a strength if intended. The chorus imagery (“hands on my throat”) is intense; it will split audiences depending on sensitivity. If the project wants “danger flirt,” it’s effective. If it wants safer radio, that line should be softened.
+
+## Title Review
+
+“Cougar” remains strong and provocative.
+
+## Style Prompt Review
+
+Good: it now explains the intended cinematic tension and hook behavior.
+
+## Lyrics Review: Line-Level Critique
+
+Intro line is great. Verse 1 is now idiomatic and visual. Chorus is much clearer than Folder 1 and is singable.
+
+The main risk line is “Hands on my throat” because it invokes choking imagery; some listeners will interpret it as violent rather than flirt-danger. The rest of the chorus supports “predator” framing, so the line isn’t random—but it is a programming risk.
+
+Verse 2 is straightforward; it could use one more unique image to avoid becoming generic “power dynamic” pop writing.
+
+## What Improved
+
+- Chorus clarity and idiomatic English.
+- Tone consistency.
+- Better production brief alignment.
+
+## What Got Worse or Stayed Weak
+
+- Increased sensitivity risk due to explicit choking imagery.
+- Verse uniqueness still moderate.
+
+## Best Lines and Assets to Preserve
+
+- “ends up as prey” hook.
+- “Sharp smile—sweet but cruel.”
+
+## Most Damaging Lines and Why They Fail
+
+- “Hands on my throat” (possible discomfort/programming issue).
+
+## Listener Profile Stress Test
+
+Anti-cringe listeners will accept the new English; some mainstream listeners may reject the physical threat imagery. Multilingual comprehension is good.
+
+## Radio Potential
+
+Medium-to-good if targeting a darker club lane; lower for conservative mainstream playlists.
+
+## Next Rewrite Strategy
+
+If needed, soften the chorus physical line while keeping menace (“hands on my waist / breath in my face” type). Add one signature detail line in verse 2.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 7.8 | Still strong. |
+| Style Specificity | 7.2 | Clear and actionable. |
+| Genre Credibility | 7.0 | Fits dark club-pop. |
+| Radio Accessibility | 6.6 | Better English; imagery may limit some stations. |
+| Hook / Repetition Potential | 7.2 | Clear chant hook. |
+| Lyric Clarity | 7.1 | Much clearer than Folder 1. |
+| Lyric Originality | 6.9 | Concept remains distinctive. |
+| Emotional Impact | 6.6 | More concept than emotion; works for lane. |
+| Anti-Cringe Safety | 7.1 | Big improvement. |
+| Multilingual Accessibility | 7.0 | Simple hook language. |
+| Native English Naturalness | 7.2 | Now idiomatic. |
+| Rhyme / Sonic Wordplay | 6.0 | Functional. |
+| Structure / Singability | 7.2 | Chorus sings. |
+| Overall Song Potential | 7.3 | Strong after small sensitivity/uniqueness pass. |
+
+## Final Verdict
+
+Rewrite succeeded; usable in the intended dark lane.
+

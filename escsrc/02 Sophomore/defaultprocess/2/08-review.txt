@@ -1,0 +1,59 @@
+# Deep Review: Song 08 — Peepin' People
+
+## Files Reviewed
+
+- Title: `08-title.txt`
+- Style: `08-style.txt`
+- Text: `08-text.txt`
+- Notes: `08-notes.txt`
+
+## Relationship to Previous Version
+
+Folder `1` was non-radio due to explicit mechanics. Folder `2` keeps the strong embarrassment premise but converts the bedroom content into playful, non-graphic innuendo. This is a large usability improvement.
+
+## Executive Critical Summary
+
+The chorus hook remains memorable and now sits in a radio-usable lane for “cheeky but clean” country-pop. The concept is specific and funny. The lyric is still suggestive; that’s unavoidable with the premise, but it’s no longer graphic. Overall, this is now viable as a fun novelty-ish track.
+
+## Title Review
+
+Title is fine; chorus supports it.
+
+## Style Prompt Review
+
+Aligned and clear about “radio-safe” constraints. Good.
+
+## Lyrics Review: Line-Level Critique
+
+Chorus is strong and repeatable. Verse 2 (store lights, voice goes small) is an excellent comedic image and keeps things grounded.
+
+The only mild risk is “back in bed” repetition; it’s fine, but a more imaginative euphemism could widen acceptability if needed.
+
+## What Improved
+
+- Radio eligibility improved dramatically.
+- Humor now comes from embarrassment, not explicit description.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 6.8 | Hook-supported. |
+| Style Specificity | 7.2 | Clear target. |
+| Genre Credibility | 6.7 | Plausible country-pop novelty lane. |
+| Radio Accessibility | 7.2 | Now usable in cheeky lane. |
+| Hook / Repetition Potential | 7.8 | Strong premise hook. |
+| Lyric Clarity | 7.2 | Clear scenes. |
+| Lyric Originality | 7.4 | Distinct concept. |
+| Emotional Impact | 6.1 | Mostly comedy; fine. |
+| Anti-Cringe Safety | 7.0 | Much safer. |
+| Multilingual Accessibility | 6.8 | Simple chorus. |
+| Native English Naturalness | 7.0 | Natural enough. |
+| Rhyme / Sonic Wordplay | 6.0 | Functional. |
+| Structure / Singability | 7.3 | Sings well. |
+| Overall Song Potential | 7.5 | Strong after rewrite. |
+
+## Final Verdict
+
+Rewrite succeeded; usable in a cheeky-but-clean lane.
+

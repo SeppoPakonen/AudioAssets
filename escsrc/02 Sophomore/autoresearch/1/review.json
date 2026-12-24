@@ -1,0 +1,366 @@
+{
+  "folder": "1",
+  "reviewed_song_count": 15,
+  "songs": {
+    "1": {
+      "title": "Let’s Go Somewhere Just Me And You",
+      "scores": {
+        "title_strength": 5.0,
+        "style_specificity": 4.0,
+        "genre_credibility": 5.5,
+        "radio_accessibility": 6.2,
+        "hook_repetition_potential": 7.2,
+        "lyric_clarity": 6.5,
+        "lyric_originality": 5.0,
+        "emotional_impact": 6.0,
+        "anti_cringe_safety": 4.2,
+        "multilingual_accessibility": 6.7,
+        "native_english_naturalness": 4.8,
+        "overall_song_potential": 6.0
+      },
+      "overall_score": 5.6,
+      "main_risks": [
+        "Anti-cringe youth listener: bruh/yo/nah adlibs and awkward questions can feel like 'adults writing teen slang'.",
+        "Native English: several lines are unidiomatic and may not scan naturally sung.",
+        "EuroPulse: needs more specific imagery than generic 'summer/beach/crush'."
+      ]
+    },
+    "2": {
+      "title": "Old tune",
+      "scores": {
+        "title_strength": 4.8,
+        "style_specificity": 6.5,
+        "genre_credibility": 6.5,
+        "radio_accessibility": 6.8,
+        "hook_repetition_potential": 6.8,
+        "lyric_clarity": 6.8,
+        "lyric_originality": 6.2,
+        "emotional_impact": 6.4,
+        "anti_cringe_safety": 5.8,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 6.2,
+        "overall_song_potential": 6.6
+      },
+      "overall_score": 6.3,
+      "main_risks": [
+        "Native English: a few unnatural coinages ('radio ratio') and typos.",
+        "Anti-cringe: online discourse words ('triggered') can feel try-hard or dated.",
+        "Low-friction listener: verse density may be a bit talky; keep chorus payoff big."
+      ]
+    },
+    "3": {
+      "title": "Mornings",
+      "scores": {
+        "title_strength": 6.8,
+        "style_specificity": 6.2,
+        "genre_credibility": 6.2,
+        "radio_accessibility": 4.8,
+        "hook_repetition_potential": 5.8,
+        "lyric_clarity": 5.0,
+        "lyric_originality": 5.5,
+        "emotional_impact": 5.8,
+        "anti_cringe_safety": 2.8,
+        "multilingual_accessibility": 5.5,
+        "native_english_naturalness": 4.2,
+        "overall_song_potential": 5.2
+      },
+      "overall_score": 5.3,
+      "main_risks": [
+        "Anti-cringe youth listener: explicit morning-sex wording will cause instant skip.",
+        "Consent/safety optics: keep it suggestive and mutual; avoid objectifying terms.",
+        "Multilingual clarity: awkward grammar makes meaning harder to parse."
+      ]
+    },
+    "4": {
+      "title": "Cougar",
+      "scores": {
+        "title_strength": 7.4,
+        "style_specificity": 3.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.8,
+        "lyric_clarity": 6.2,
+        "lyric_originality": 6.8,
+        "emotional_impact": 6.2,
+        "anti_cringe_safety": 6.3,
+        "multilingual_accessibility": 6.6,
+        "native_english_naturalness": 5.8,
+        "overall_song_potential": 6.6
+      },
+      "overall_score": 6.1,
+      "main_risks": [
+        "EuroPulse: concept can drift into caricature; needs tasteful, non-comedic delivery.",
+        "Multilingual: some metaphor lines are abstract; keep the chorus simple.",
+        "Native English: minor awkward phrasing in verses."
+      ]
+    },
+    "5": {
+      "title": "I want you",
+      "scores": {
+        "title_strength": 4.5,
+        "style_specificity": 4.2,
+        "genre_credibility": 5.8,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.3,
+        "lyric_clarity": 6.5,
+        "lyric_originality": 5.0,
+        "emotional_impact": 6.0,
+        "anti_cringe_safety": 4.2,
+        "multilingual_accessibility": 6.4,
+        "native_english_naturalness": 4.8,
+        "overall_song_potential": 5.8
+      },
+      "overall_score": 5.5,
+      "main_risks": [
+        "Anti-cringe: a few lines are meme-y/juvenile.",
+        "Native English: too many filler words; needs natural conversational phrasing.",
+        "Consent optics: generally mutual; keep it explicit but respectful."
+      ]
+    },
+    "6": {
+      "title": "Thief of the Heart",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 4.5,
+        "genre_credibility": 6.8,
+        "radio_accessibility": 7.2,
+        "hook_repetition_potential": 7.0,
+        "lyric_clarity": 7.4,
+        "lyric_originality": 6.5,
+        "emotional_impact": 7.0,
+        "anti_cringe_safety": 6.8,
+        "multilingual_accessibility": 7.3,
+        "native_english_naturalness": 6.5,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 6.8,
+      "main_risks": [
+        "EuroPulse: could feel a bit 'cute' unless production gives it edge.",
+        "Native English: minor phrasing polish needed.",
+        "Hook: chorus is good but could be even more quotable."
+      ]
+    },
+    "7": {
+      "title": "My jittering",
+      "scores": {
+        "title_strength": 5.6,
+        "style_specificity": 0.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.6,
+        "lyric_clarity": 6.2,
+        "lyric_originality": 6.3,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 6.0,
+        "multilingual_accessibility": 6.3,
+        "native_english_naturalness": 5.2,
+        "overall_song_potential": 6.4
+      },
+      "overall_score": 5.6,
+      "main_risks": [
+        "Low-friction: heavy drinking theme needs a clean hook to stay listenable.",
+        "Native English: some invented phrases and over-dense bars.",
+        "EuroPulse: could work as dark-pop if production supports it."
+      ]
+    },
+    "8": {
+      "title": "Peepin' people",
+      "scores": {
+        "title_strength": 5.8,
+        "style_specificity": 0.0,
+        "genre_credibility": 5.5,
+        "radio_accessibility": 3.8,
+        "hook_repetition_potential": 5.0,
+        "lyric_clarity": 6.0,
+        "lyric_originality": 6.0,
+        "emotional_impact": 4.8,
+        "anti_cringe_safety": 2.5,
+        "multilingual_accessibility": 5.8,
+        "native_english_naturalness": 5.8,
+        "overall_song_potential": 4.5
+      },
+      "overall_score": 4.6,
+      "main_risks": [
+        "Anti-cringe: very high; chorus can become a meme/skip.",
+        "Consent/safety: ensure mutuality; avoid graphic verbs.",
+        "Radio: explicit content limits usability."
+      ]
+    },
+    "9": {
+      "title": "Winter night",
+      "scores": {
+        "title_strength": 6.0,
+        "style_specificity": 0.0,
+        "genre_credibility": 5.8,
+        "radio_accessibility": 5.0,
+        "hook_repetition_potential": 6.6,
+        "lyric_clarity": 5.2,
+        "lyric_originality": 7.4,
+        "emotional_impact": 6.3,
+        "anti_cringe_safety": 5.5,
+        "multilingual_accessibility": 4.0,
+        "native_english_naturalness": 5.0,
+        "overall_song_potential": 6.0
+      },
+      "overall_score": 5.2,
+      "main_risks": [
+        "Multilingual accessibility: archaic grammar reduces comprehension.",
+        "Radio: may read as novelty.",
+        "Anti-cringe: could flip into parody if sung too theatrically."
+      ]
+    },
+    "10": {
+      "title": "I no longer",
+      "scores": {
+        "title_strength": 3.8,
+        "style_specificity": 0.0,
+        "genre_credibility": 5.8,
+        "radio_accessibility": 5.2,
+        "hook_repetition_potential": 6.0,
+        "lyric_clarity": 6.8,
+        "lyric_originality": 6.2,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 4.8,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 6.2,
+        "overall_song_potential": 5.8
+      },
+      "overall_score": 5.4,
+      "main_risks": [
+        "Low-friction: heavy negativity may repel without a hopeful turn.",
+        "Anti-cringe: 'too ugly' lists can feel self-pitying.",
+        "Timelessness: app-name reference dates the lyric."
+      ]
+    },
+    "11": {
+      "title": "Great Escape (Teen dialect remix)",
+      "scores": {
+        "title_strength": 7.2,
+        "style_specificity": 0.0,
+        "genre_credibility": 6.2,
+        "radio_accessibility": 6.8,
+        "hook_repetition_potential": 7.0,
+        "lyric_clarity": 6.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 6.5,
+        "anti_cringe_safety": 5.0,
+        "multilingual_accessibility": 6.6,
+        "native_english_naturalness": 5.5,
+        "overall_song_potential": 6.4
+      },
+      "overall_score": 5.8,
+      "main_risks": [
+        "Anti-cringe: slang authenticity risk.",
+        "Native English: a few phrases are off.",
+        "EuroPulse: needs more sonic identity in style brief."
+      ]
+    },
+    "12": {
+      "title": "Tentacles",
+      "scores": {
+        "title_strength": 5.5,
+        "style_specificity": 0.0,
+        "genre_credibility": 4.8,
+        "radio_accessibility": 2.0,
+        "hook_repetition_potential": 4.8,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 7.0,
+        "emotional_impact": 5.5,
+        "anti_cringe_safety": 1.0,
+        "multilingual_accessibility": 5.5,
+        "native_english_naturalness": 6.0,
+        "overall_song_potential": 3.8
+      },
+      "overall_score": 4.3,
+      "main_risks": [
+        "Safety/consent: implied coercion/blackout is high-risk and may be unacceptable for the concept.",
+        "Anti-cringe: porn-meme reference is instant skip.",
+        "Radio: content is not radio-friendly."
+      ]
+    },
+    "13": {
+      "title": "We’re the One True Band",
+      "scores": {
+        "title_strength": 7.8,
+        "style_specificity": 0.0,
+        "genre_credibility": 6.8,
+        "radio_accessibility": 7.2,
+        "hook_repetition_potential": 7.2,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 7.0,
+        "emotional_impact": 6.2,
+        "anti_cringe_safety": 7.2,
+        "multilingual_accessibility": 7.3,
+        "native_english_naturalness": 6.8,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 6.5,
+      "main_risks": [
+        "EuroPulse: depends on arrangement; could go pop-punk/indie-dance.",
+        "Radio: humor is fine, but keep it not too inside-baseball.",
+        "Native English: mostly good."
+      ]
+    },
+    "14": {
+      "title": "Late",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 0.0,
+        "genre_credibility": 6.5,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 7.2,
+        "lyric_clarity": 6.2,
+        "lyric_originality": 6.8,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 7.0,
+        "multilingual_accessibility": 5.6,
+        "native_english_naturalness": 6.5,
+        "overall_song_potential": 6.6
+      },
+      "overall_score": 6.0,
+      "main_risks": [
+        "Low-friction listener: heavy topic may feel preachy.",
+        "Multilingual: abstract words ('pretexts') reduce accessibility.",
+        "EuroPulse: needs modern production to avoid 'spoken poem'."
+      ]
+    },
+    "15": {
+      "title": "Truth or Dare",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 0.0,
+        "genre_credibility": 6.2,
+        "radio_accessibility": 5.8,
+        "hook_repetition_potential": 6.8,
+        "lyric_clarity": 6.4,
+        "lyric_originality": 5.8,
+        "emotional_impact": 6.0,
+        "anti_cringe_safety": 4.2,
+        "multilingual_accessibility": 6.2,
+        "native_english_naturalness": 4.8,
+        "overall_song_potential": 6.0
+      },
+      "overall_score": 5.5,
+      "main_risks": [
+        "Anti-cringe: 'fr', 'no cap', 'sir' can read like parody.",
+        "Native English: slang stacking makes it feel non-native.",
+        "Radio: explicitness needs tasteful framing."
+      ]
+    }
+  },
+  "category_averages": {
+    "title_strength": 6.12,
+    "style_specificity": 1.893,
+    "genre_credibility": 6.027,
+    "radio_accessibility": 5.653,
+    "hook_repetition_potential": 6.473,
+    "lyric_clarity": 6.36,
+    "lyric_originality": 6.22,
+    "emotional_impact": 6.233,
+    "anti_cringe_safety": 4.887,
+    "multilingual_accessibility": 6.187,
+    "native_english_naturalness": 5.607,
+    "overall_song_potential": 6.007
+  },
+  "folder_overall_score": 5.633
+}

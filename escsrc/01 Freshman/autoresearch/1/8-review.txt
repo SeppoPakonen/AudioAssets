@@ -1,0 +1,54 @@
+# Review: Song 8
+
+## Files Reviewed
+
+- Title: `8-title.txt`
+- Style: `8-style.txt`
+- Text: `8-text.txt`
+
+## Short Summary
+Clear call-and-response structure and repetition. But the core hook words (permission/admission/position/ignition) feel like forced rhyme rather than natural club talk.
+
+## Title Review
+
+Title: **Club Permission**
+
+`Club Permission` is okay and points at the theme, but not as sticky as some other titles here.
+
+## Style Review
+Strongly specified with good EuroPulse alignment. The brief promises catchy crowd-repeat hooks, which fits.
+
+## Lyrics Review
+Prechorus works better than chorus. Chorus is repetitive but semantically awkward; 'show me admission' is not idiomatic. Consent framing is directionally good, but the language still reads like a prompt list rather than something a person would say.
+
+## Critical Listener Risks
+- Native English: idiom issues ('show me admission', 'start the ignition')
+- Anti-cringe: hook can feel cheesy/forced
+- Authenticity: risks sounding 'written for a brief'
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.0 |  |
+| Style Specificity | 8.2 |  |
+| Genre Credibility | 6.8 |  |
+| Radio Accessibility | 6.7 |  |
+| Hook / Repetition Potential | 7.0 |  |
+| Lyric Clarity | 6.9 |  |
+| Lyric Originality | 5.0 |  |
+| Emotional Impact | 5.8 |  |
+| Anti-Cringe Safety | 5.3 |  |
+| Multilingual Accessibility | 7.3 |  |
+| Native English Naturalness | 5.6 |  |
+| Overall Song Potential | 6.2 |  |
+
+## Main Problems to Fix
+- Main hook uses unnatural word choices for rhyme
+- Doesn't introduce a memorable image beyond generic club framing
+- Needs a clearer emotional objective (flirt, chase, danger, humor)
+
+## Improvement Directions
+- Keep 'permission' idea but rewrite hook in more idiomatic English
+- Add one vivid place/object to anchor the scene
+- Let the chorus mean something specific, not just command verbs

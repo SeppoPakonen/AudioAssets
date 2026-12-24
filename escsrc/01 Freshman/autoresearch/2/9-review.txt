@@ -1,0 +1,49 @@
+# Review: Song 9
+
+## Files Reviewed
+
+- Title: `9-title.txt`
+- Style: `9-style.txt`
+- Text: `9-text.txt`
+
+## Short Summary
+Still hook-first and very accessible, but now cleaner and less trope-heavy. Chorus is shorter and more quotable.
+
+## Title Review
+
+Title: **Sugar Under Streetlights**
+
+Strong, vivid title that appears as a natural hook phrase.
+
+## Style Review
+Good explicit constraint to reduce dated 'good/bad girl' framing.
+
+## Lyrics Review
+Repetition is more purposeful now and less filler-heavy. Bridge is short and functional. Overall much safer for anti-cringe critics.
+
+## Critical Listener Risks
+- Still repetition-heavy; needs melodic variation
+- Could use one more striking lyric image
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 8.1 |  |
+| Style Specificity | 7.7 |  |
+| Genre Credibility | 7.1 |  |
+| Radio Accessibility | 8.0 |  |
+| Hook / Repetition Potential | 7.9 |  |
+| Lyric Clarity | 8.2 |  |
+| Lyric Originality | 6.2 |  |
+| Emotional Impact | 6.7 |  |
+| Anti-Cringe Safety | 7.1 |  |
+| Multilingual Accessibility | 8.6 |  |
+| Native English Naturalness | 7.6 |  |
+| Overall Song Potential | 7.7 |  |
+
+## Main Problems to Fix
+- Could add one 'hero line' for memorability
+
+## Improvement Directions
+- Insert one unexpected image in verse 2 (something you can only say here)

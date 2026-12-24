@@ -1,0 +1,33 @@
+description "\377B170,85,0";
+
+file
+	2008 readonly separator,
+	"01 bad date.tg",
+	"02 pulse.tg",
+	"03 haiku.tg",
+	"04 edge - a.tg",
+	"05 yellow.tg",
+	"06 jungle soul.tg",
+	"07 public square.tg",
+	2025 readonly separator,
+	bad-date.md,
+	galactic.md,
+	MurderSpice.md,
+	NotA.md	"Suno - First bite _Remix_.md",
+	"Suno - First bite.md",
+	"Suno - Heaven in a Blink.md",
+	"Suno - Jungle soul.md",
+	"Suno - One More Squeeze _Remix_.md",
+	"Suno - One More Squeeze.md",
+	"Suno - Pulse Please _Remix_.md",
+	"Suno - Pulse Please.md",
+	"Suno - Red Umbrella _Remix_.md",
+	"Suno - Red Umbrella.md",
+	"Suno - Two Taps_ We Play _Remix_.md",
+	"Suno - Two Taps_ We Play.md",
+	"Suno - Two-Step Toll _Remix_.md",
+	"Suno - Two-Step Toll.md",
+	"playlist_Steve_Chill_-_9_by_oulupoko__Suno_10558427376840098562.json",
+	"playlist_Steve_Chill_-_9_v2_by_oulupoko__Suno_12898462394302395286.json",
+;
+

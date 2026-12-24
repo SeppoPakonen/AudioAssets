@@ -1,0 +1,54 @@
+# Review: Song 1
+
+## Files Reviewed
+
+- Title: `1-title.txt`
+- Style: `1-style.txt`
+- Text: `1-text.txt`
+
+## Short Summary
+Strong, memorable hook and title; verses are serviceable but lean on familiar club-romance phrases. Sacred/choir imagery can work with the style, but risks feeling like a calculated aesthetic rather than lived tension.
+
+## Title Review
+
+Title: **Bass Line Calls**
+
+`Bass Line Calls` is short, singable, and repeats cleanly in the chorus. It reads like a hook-first radio title, which is good for this format.
+
+## Style Review
+Very specific and actionable (BPM range, instrumentation, mood, contrast dark verse/bright chorus). The 'neon chapel' idea is coherent across the palette.
+
+## Lyrics Review
+Chorus hook is clear and repeatable. Verses are understandable but not very distinctive ("everybody turns", "skin burns"). The bridge has strong imagery (choir/club light), but can tip into theatrical if delivery is too earnest.
+
+## Critical Listener Risks
+- Native English: a few stock phrases; needs one fresher line to avoid 'template club song' feel
+- Anti-cringe: 'beg for more' can read thirsty if vocal sells it too literally
+- Authenticity: sacred imagery must feel intentional, not cosplay
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.6 |  |
+| Style Specificity | 8.3 |  |
+| Genre Credibility | 7.3 |  |
+| Radio Accessibility | 7.5 |  |
+| Hook / Repetition Potential | 8.4 |  |
+| Lyric Clarity | 7.4 |  |
+| Lyric Originality | 6.0 |  |
+| Emotional Impact | 7.0 |  |
+| Anti-Cringe Safety | 6.5 |  |
+| Multilingual Accessibility | 7.6 |  |
+| Native English Naturalness | 7.0 |  |
+| Overall Song Potential | 7.4 |  |
+
+## Main Problems to Fix
+- Verse language is a bit stock; needs 1-2 sharper images
+- Sacred imagery risks feeling 'designed' if not grounded
+- Bridge is good but could overheat if mixed too big
+
+## Improvement Directions
+- Keep the chorus as-is; strengthen verse specificity with concrete club/city details
+- Replace one or two stock lines with something visually specific
+- Keep sacred imagery subtle; let sound design carry the 'chapel' more than lyrics

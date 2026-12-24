@@ -1,0 +1,52 @@
+# Review: Song 4
+
+## Files Reviewed
+
+- Title: `04-title.txt`
+- Style: `04-style.txt`
+- Text: `04-text.txt`
+
+## Short Summary
+Bold archaic register and strong chant hook; intentionally niche but hard for mainstream comprehension and non-natives.
+
+## Title Review
+Title: **I Bear Thee a Message**
+
+Distinctive; fits the 'message' concept.
+
+## Style Review
+Should explicitly frame the archaic voice as intentional (bardcore/folk-punk chant over modern drums).
+
+## Lyrics Review
+Great internal rhyme and bite. Main weakness is clarity: archaic diction blocks immediate meaning.
+
+## Critical Listener Risks
+- Multilingual accessibility: archaic English is high-friction.
+- Radio: high barrier to entry; hook needs a simpler supporting line.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.6 |  |
+| Style Specificity | 5.3 |  |
+| Genre Credibility | 6.2 |  |
+| Radio Accessibility | 4.8 |  |
+| Hook / Repetition Potential | 6.0 |  |
+| Lyric Clarity | 4.9 |  |
+| Lyric Originality | 8.1 |  |
+| Emotional Impact | 5.5 |  |
+| Anti-Cringe Safety | 6.8 |  |
+| Multilingual Accessibility | 4.6 |  |
+| Native English Naturalness | 6.8 |  |
+| Overall Song Potential | 5.9 |  |
+
+## Main Problems to Fix
+- Archaic vocabulary reduces clarity.
+- Chorus meaning is strong but dense.
+- Needs an easy entry-point line.
+
+## Improvement Directions
+- Keep verses, but add one plain-English hook line layered under the chant.
+- Make the style prompt clearly intentional and referential.
+- Specify chant cadence and crowd-response sections.

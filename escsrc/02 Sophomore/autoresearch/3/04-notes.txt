@@ -1,0 +1,23 @@
+# Notes: Song 4
+
+## Source
+Improved from Folder A song `04`.
+
+## Main Review Problems Addressed
+- Style file too minimal
+- A few awkward phrases/images
+
+## What Changed
+- Added a full EuroPulse style brief (tempo, palette, vocal approach).
+- Tightened verse phrasing into more natural English while keeping concept and structure.
+- Kept chorus minimal and chantable.
+- Added one signature visual line to increase memorability without changing the concept.
+
+## Why This Should Score Better
+Improves `style_specificity`, `native_english_naturalness`, `radio_accessibility`, and `genre_credibility`.
+
+## Structure Preservation
+Preserved intro/verse/chorus/verse/chorus/bridge/chorus/outro.
+
+## Remaining Risks
+Concept can become cartoonish if over-acted; needs sleek delivery and sound design restraint.

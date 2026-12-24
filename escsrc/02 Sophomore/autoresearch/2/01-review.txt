@@ -1,0 +1,49 @@
+# Review: Song 1
+
+## Files Reviewed
+
+- Title: `01-title.txt`
+- Style: `01-style.txt`
+- Text: `01-text.txt`
+
+## Short Summary
+Much cleaner and more believable. Title is now hookable, chorus reads naturally, and slang/cringe risk is largely removed. Still needs one signature image to be less generic.
+
+## Title Review
+
+Title: **Just Me and You**
+
+Reads cleanly as a hook phrase and is easy to remember.
+
+## Style Review
+Specific, actionable, and aligned with the EuroPulse listener profiles.
+
+## Lyrics Review
+Clearer, more singable phrasing with reduced cringe risk; structure remains radio-usable.
+
+## Critical Listener Risks
+- Could still feel like 'standard summer crush' unless production adds a signature texture.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.2 |  |
+| Style Specificity | 8.2 |  |
+| Genre Credibility | 7.0 |  |
+| Radio Accessibility | 7.6 |  |
+| Hook / Repetition Potential | 7.8 |  |
+| Lyric Clarity | 7.6 |  |
+| Lyric Originality | 5.8 |  |
+| Emotional Impact | 7.0 |  |
+| Anti-Cringe Safety | 7.4 |  |
+| Multilingual Accessibility | 7.6 |  |
+| Native English Naturalness | 7.4 |  |
+| Overall Song Potential | 7.2 |  |
+
+## Main Problems to Fix
+- Mostly incremental now: add 1 signature image and tighten any remaining generic lines.
+
+## Improvement Directions
+- Keep the chorus hook; focus on a single quotable line in verse 1.
+- Let production carry genre credibility; keep lyrics simple and confident.

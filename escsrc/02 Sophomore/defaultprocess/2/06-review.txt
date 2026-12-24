@@ -1,0 +1,74 @@
+# Deep Review: Song 06 — Thief of the Heart
+
+## Files Reviewed
+
+- Title: `06-title.txt`
+- Style: `06-style.txt`
+- Text: `06-text.txt`
+- Notes: `06-notes.txt`
+
+## Relationship to Previous Version
+
+Folder `2` clarifies the chorus and reduces slang tags. The metaphor remains intact, and the writing keeps its internal rhyme density.
+
+## Executive Critical Summary
+
+This remains one of the more “written” lyrics in the set: it has a consistent metaphor and pleasing sound. The chorus is now clearer and more emotional. The one small issue is that “for real” still appears, which slightly dates tone; it can be removed easily if desired.
+
+## Title Review
+
+Strong and thematic.
+
+## Style Prompt Review
+
+Better aligned than before; still could specify tempo feel more explicitly, but adequate.
+
+## Lyrics Review: Line-Level Critique
+
+Verse 1 remains strong. Chorus now reads clearly. Repetition of “just to heal” is effective and singable. Verse 2 is rhythm-dense but still understandable.
+
+## What Improved
+
+- Chorus clarity and emotional focus.
+- Tone is less meme-ish.
+
+## What Got Worse or Stayed Weak
+
+- Minor: “for real” tag is still present.
+
+## Best Lines and Assets to Preserve
+
+- “Soft swipe your heart like candy off the shelf.”
+- The “hush-rush” night imagery.
+
+## Radio Potential
+
+Good for a softer pop lane; not a main youth-EDM anthem, but a strong album track.
+
+## Next Rewrite Strategy
+
+Optional micro-pass: remove “for real,” tighten one or two dense phrases for maximum low-friction.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 7.6 | Strong. |
+| Style Specificity | 6.6 | Improved, still moderate detail. |
+| Genre Credibility | 7.0 | Fits folk-pop metaphor lane. |
+| Radio Accessibility | 7.0 | Clearer chorus. |
+| Hook / Repetition Potential | 6.9 | Good chorus, not anthem-level. |
+| Lyric Clarity | 7.0 | Clearer than before. |
+| Lyric Originality | 7.1 | Strong metaphor. |
+| Emotional Impact | 7.0 | Tender and consistent. |
+| Anti-Cringe Safety | 7.4 | Very safe now. |
+| Multilingual Accessibility | 6.7 | Metaphor is easy. |
+| Native English Naturalness | 6.8 | Mostly natural. |
+| Rhyme / Sonic Wordplay | 7.3 | Still strong. |
+| Structure / Singability | 7.0 | Sings well. |
+| Overall Song Potential | 7.4 | Strong after tiny micro-pass. |
+
+## Final Verdict
+
+Rewrite succeeded; nearly usable.
+

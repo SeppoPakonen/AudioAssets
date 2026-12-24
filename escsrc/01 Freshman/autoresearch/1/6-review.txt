@@ -1,0 +1,54 @@
+# Review: Song 6
+
+## Files Reviewed
+
+- Title: `6-title.txt`
+- Style: `6-style.txt`
+- Text: `6-text.txt`
+
+## Short Summary
+Most generic 'festival unity' lyric set: clear and chantable, but heavily cliché and likely to trigger the fake-authenticity / generic-party critiques.
+
+## Title Review
+
+Title: **Tonight We Run Free**
+
+`Tonight We Run Free` is a standard EDM title; easy but not distinctive.
+
+## Style Review
+Very detailed and strong as a production brief. However, the lyric content does not match the promised dark-verses/bright-chorus sophistication.
+
+## Lyrics Review
+Chorus message is clear but empty ('we live forever in this party'). Verses repeat 'higher' and broad crowd imagery. No unique image or tension; feels like stock anthem copy.
+
+## Critical Listener Risks
+- Fake authenticity / generic party energy
+- Native English: technically fine but reads like marketing copy
+- Youth anti-cringe: 'unity' phrasing can feel corny without a twist
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 4.8 |  |
+| Style Specificity | 8.6 |  |
+| Genre Credibility | 6.2 |  |
+| Radio Accessibility | 6.5 |  |
+| Hook / Repetition Potential | 6.6 |  |
+| Lyric Clarity | 7.5 |  |
+| Lyric Originality | 2.8 |  |
+| Emotional Impact | 4.0 |  |
+| Anti-Cringe Safety | 3.7 |  |
+| Multilingual Accessibility | 8.0 |  |
+| Native English Naturalness | 6.6 |  |
+| Overall Song Potential | 4.9 |  |
+
+## Main Problems to Fix
+- Severe cliché density; nothing feels specific or personal
+- No tension/pressure around the joy
+- Chorus lacks a distinctive title-hook phrase
+
+## Improvement Directions
+- Add a concrete setting detail that differentiates the anthem
+- Replace 'forever/unity/party people' language with fresher phrasing
+- Introduce contrast: joy under pressure (risk, consequence, humor)

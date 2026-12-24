@@ -1,0 +1,52 @@
+# Review: Song 8
+
+## Files Reviewed
+
+- Title: `08-title.txt`
+- Style: `08-style.txt`
+- Text: `08-text.txt`
+
+## Short Summary
+Moody minimal verses with a strong 'pulled into space' image; chorus is too short and the song reads like a fragment/interlude.
+
+## Title Review
+Title: **Into Space**
+
+Strong and evocative.
+
+## Style Review
+Should specify if this is an indie-rock interlude vs. full song; needs tempo and build notes.
+
+## Lyrics Review
+Central metaphor is good. Needs a fuller chorus and one more concrete scene detail to feel complete.
+
+## Critical Listener Risks
+- Radio: feels like a sketch/interlude, not a full single.
+- Clarity: several lines are abstract without context.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.1 |  |
+| Style Specificity | 4.9 |  |
+| Genre Credibility | 6.6 |  |
+| Radio Accessibility | 5.3 |  |
+| Hook / Repetition Potential | 5.8 |  |
+| Lyric Clarity | 5.6 |  |
+| Lyric Originality | 6.8 |  |
+| Emotional Impact | 6.0 |  |
+| Anti-Cringe Safety | 7.2 |  |
+| Multilingual Accessibility | 6.6 |  |
+| Native English Naturalness | 6.4 |  |
+| Overall Song Potential | 5.9 |  |
+
+## Main Problems to Fix
+- Chorus is too short to satisfy.
+- Too much instrumental vs. lyric development.
+- Some lines read like placeholders.
+
+## Improvement Directions
+- Write a fuller chorus (2–4 lines) around the 'into space/frequency' hook.
+- Add one verse detail to ground the night scene.
+- Style prompt: define arrangement arc and intensity.

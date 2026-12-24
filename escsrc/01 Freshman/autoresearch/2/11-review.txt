@@ -1,0 +1,48 @@
+# Review: Song 11
+
+## Files Reviewed
+
+- Title: `11-title.txt`
+- Style: `11-style.txt`
+- Text: `11-text.txt`
+
+## Short Summary
+Minimalist track now feels complete with a short bridge and a concrete image. Low-cringe and believable.
+
+## Title Review
+
+Title: **Café After Curfew**
+
+Evocative and fits the song world; still slightly niche but good.
+
+## Style Review
+Brief is concise and now explicitly asks for a finishing lift.
+
+## Lyrics Review
+Bridge adds a memorable image without changing the low-friction hook. Chorus remains very radio-safe and repeatable.
+
+## Critical Listener Risks
+- Still depends on production intimacy; could feel small on big radio if not arranged well
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.9 |  |
+| Style Specificity | 7.7 |  |
+| Genre Credibility | 7.2 |  |
+| Radio Accessibility | 7.4 |  |
+| Hook / Repetition Potential | 7.2 |  |
+| Lyric Clarity | 8.3 |  |
+| Lyric Originality | 6.6 |  |
+| Emotional Impact | 7.2 |  |
+| Anti-Cringe Safety | 8.3 |  |
+| Multilingual Accessibility | 8.1 |  |
+| Native English Naturalness | 7.9 |  |
+| Overall Song Potential | 7.7 |  |
+
+## Main Problems to Fix
+- Consider a final chorus variation for a stronger finish
+
+## Improvement Directions
+- Add one final chorus ad-lib line that repeats the title phrase

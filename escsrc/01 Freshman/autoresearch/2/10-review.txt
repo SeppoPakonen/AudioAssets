@@ -1,0 +1,49 @@
+# Review: Song 10
+
+## Files Reviewed
+
+- Title: `10-title.txt`
+- Style: `10-style.txt`
+- Text: `10-text.txt`
+
+## Short Summary
+The missing chorus problem is fixed: it now has a vocal title-hook chorus and the theme/title/lyrics align.
+
+## Title Review
+
+Title: **Saints Don’t Stay Here**
+
+Memorable and now meaningfully present in the lyric as a repeated hook.
+
+## Style Review
+Now explicitly enforces a vocal chorus and aligns the saints framing with the after-hours honesty theme.
+
+## Lyrics Review
+Verses keep the push-pull device, and chorus delivers repeatable lines. Prechorus is simple and functional. Overall far more radio-usable.
+
+## Critical Listener Risks
+- Chorus is chanty; needs melodic identity
+- Avoid overusing saints imagery beyond the hook line
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 8.1 |  |
+| Style Specificity | 8.2 |  |
+| Genre Credibility | 7.0 |  |
+| Radio Accessibility | 7.2 |  |
+| Hook / Repetition Potential | 7.5 |  |
+| Lyric Clarity | 7.7 |  |
+| Lyric Originality | 6.7 |  |
+| Emotional Impact | 6.8 |  |
+| Anti-Cringe Safety | 6.9 |  |
+| Multilingual Accessibility | 7.6 |  |
+| Native English Naturalness | 7.4 |  |
+| Overall Song Potential | 7.4 |  |
+
+## Main Problems to Fix
+- Could use one more unique verse image to separate it from other 'after-hours' songs
+
+## Improvement Directions
+- Add a specific object/place detail in verse 2 (stamp, stairwell, tram)

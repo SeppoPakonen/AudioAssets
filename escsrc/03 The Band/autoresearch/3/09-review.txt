@@ -1,0 +1,51 @@
+# Review: Song 9
+
+## Files Reviewed
+
+- Title: `09-title.txt`
+- Style: `09-style.txt`
+- Text: `09-text.txt`
+
+## Short Summary
+Added a concrete grievance detail and a stronger final line; prechorus remains singable.
+
+## Title Review
+Title: **Eat Shit**
+
+Explicit and punchy.
+
+## Style Review
+Strong.
+
+## Lyrics Review
+More focused anger now. Still limited by explicitness, but it hits harder.
+
+## Critical Listener Risks
+- Platform/radio limits due to explicit hook.
+- Aggression can read cartoonish if over-acted.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.0 |  |
+| Style Specificity | 7.1 |  |
+| Genre Credibility | 7.7 |  |
+| Radio Accessibility | 4.7 |  |
+| Hook / Repetition Potential | 7.3 |  |
+| Lyric Clarity | 6.6 |  |
+| Lyric Originality | 6.7 |  |
+| Emotional Impact | 7.6 |  |
+| Anti-Cringe Safety | 6.7 |  |
+| Multilingual Accessibility | 6.3 |  |
+| Native English Naturalness | 6.8 |  |
+| Overall Song Potential | 6.8 |  |
+
+## Main Problems to Fix
+- Still vague target overall.
+- Could add one more unique image.
+
+## Improvement Directions
+- Add one more specific grievance line.
+- Keep prechorus minimal and punchy.
+

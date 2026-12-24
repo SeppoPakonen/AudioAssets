@@ -1,0 +1,258 @@
+# Task 2: Create the Next Improved Song Folder
+
+## Goal
+
+You are working in a project directory that contains numbered folders.
+
+Select the folder with the highest numeric name. This is **Folder A**.
+
+Create a new folder with the next numeric name. This is **Folder B**.
+
+Example:
+
+- highest folder is `7/`
+- Folder A = `7/`
+- create Folder B = `8/`
+
+Your job is to create improved versions of every song from Folder A inside Folder B.
+
+Use the reviews in Folder A and the reference `.md` files in the project root.
+
+Do not review or score in this task. Only rewrite/improve and write notes.
+
+---
+
+## Inputs
+
+### Project root
+
+Read all `.md` files in the project root.
+
+These files define the radio concept, listener criticality profiles, scoring categories, lyric expectations, style expectations, language risks, and audience requirements.
+
+### Folder A
+
+Folder A is the highest-numbered folder.
+
+Read all song files:
+
+- `<number>-title.txt`
+- `<number>-style.txt`
+- `<number>-text.txt`
+
+Also read review files if they exist:
+
+- `<number>-review.txt`
+
+Also read folder-level review data if it exists:
+
+- `review.json`
+
+---
+
+## Required Output in Folder B
+
+For every song number from Folder A, create improved files in Folder B:
+
+- `<number>-title.txt`
+- `<number>-style.txt`
+- `<number>-text.txt`
+- `<number>-notes.txt`
+
+Examples:
+
+- `1-title.txt`
+- `1-style.txt`
+- `1-text.txt`
+- `1-notes.txt`
+
+The song numbers should remain the same.
+
+---
+
+## Improvement Goal
+
+For each song, improve the expected score in the next review round.
+
+The improved version should aim to score better in:
+
+- Title Strength
+- Style Specificity
+- Genre Credibility
+- Radio Accessibility
+- Hook / Repetition Potential
+- Lyric Clarity
+- Lyric Originality
+- Emotional Impact
+- Anti-Cringe Safety
+- Multilingual Accessibility
+- Native English Naturalness
+- Overall Song Potential
+
+Do not optimize only one category. The best result should improve the song as a whole.
+
+---
+
+## Important Structural Rule
+
+Preserve the original song's structure unless the review strongly criticizes that structure.
+
+That means:
+
+- keep a similar section order
+- keep similar verse/chorus/pre-chorus/bridge structure
+- keep similar line count
+- keep similar syllable density
+- keep similar phrase length
+- keep similar chorus repetition pattern
+
+However, you may change the structure if the review says the structure is a serious weakness, for example:
+
+- too long
+- too dense
+- too few repeated hooks
+- chorus arrives too late
+- no clear hook
+- too many sections
+- not enough radio repetition
+- hard to sing
+- poor pacing
+
+If changing the structure, explain why in `<number>-notes.txt`.
+
+---
+
+## Title Rewrite Rules
+
+The improved title should be:
+
+- short
+- memorable
+- singable
+- emotionally clear
+- easy for non-native English listeners
+- suitable as a repeated hook if possible
+- not cringe
+- not overly clever
+- not too abstract
+
+Do not use a title that sounds like translated English.
+
+---
+
+## Style Rewrite Rules
+
+The improved style file should:
+
+- keep the original genre intention if it is useful
+- become more specific and actionable
+- avoid generic music-prompt wording
+- include useful production, mood, vocal, tempo, structure, and audience notes
+- respect Radio EuroPulse's musical direction
+- address review criticisms
+- avoid cultural caricature
+- describe the intended emotional function of the track
+
+A good style file should help a music-generation or songwriting agent create the right result without becoming overcomplicated.
+
+---
+
+## Lyrics Rewrite Rules
+
+The improved lyrics should:
+
+- be clearer
+- be more repeatable
+- be more radio-friendly
+- be more emotionally immediate
+- be easier for multilingual European listeners
+- sound more natural to native English listeners
+- reduce cringe risk
+- preserve useful hooks from the original if they work
+- improve weak hooks if they do not work
+- use repetition structurally
+- avoid unnecessary complexity
+- avoid empty clichés unless transformed by rhythm, context, or a fresh image
+
+The lyrics may be simple, but not lazy.
+
+The lyrics may be repetitive, but not dead.
+
+The lyrics may be emotional, but not embarrassing.
+
+---
+
+## Recommended Lyric Priorities
+
+Prioritize:
+
+1. clear emotional idea
+2. strong repeated title/hook
+3. singable chorus
+4. natural English
+5. easy pronunciation
+6. strong rhythm
+7. one or two memorable images
+8. anti-cringe safety
+9. international clarity
+10. radio usability
+
+---
+
+## Notes File
+
+For each song, create `<number>-notes.txt`.
+
+This file should explain why the new version is expected to score better.
+
+Use this structure:
+
+```markdown
+# Notes: Song <number>
+
+## Source
+
+Improved from Folder A song `<number>`.
+
+## Main Review Problems Addressed
+
+List the key problems from the previous review.
+
+## What Changed
+
+Explain changes to:
+- title
+- style prompt
+- lyrics
+- structure
+- hook/repetition
+- language
+- emotional focus
+
+## Why This Should Score Better
+
+Mention the scoring categories expected to improve.
+
+## Structure Preservation
+
+Explain whether the original structure was preserved or changed.
+
+If changed, explain why.
+
+## Remaining Risks
+
+Briefly mention any risks that may still remain.
+```
+
+---
+
+## Constraints
+
+- Do not edit Folder A.
+- Do not overwrite existing files unless Folder B is newly created by this task.
+- Do not write reviews in this task.
+- Do not create `review.json` in Folder B.
+- Do not add unrelated files.
+- Use English in all generated files.
+- Preserve song numbering from Folder A.
+- If a source song is missing a title/style/text file, create a reasonable improved version from available context and mention the missing source in notes.

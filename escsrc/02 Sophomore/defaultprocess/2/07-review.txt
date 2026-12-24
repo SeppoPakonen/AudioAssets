@@ -1,0 +1,67 @@
+# Deep Review: Song 07 — My Jitters
+
+## Files Reviewed
+
+- Title: `07-title.txt`
+- Style: `07-style.txt`
+- Text: `07-text.txt`
+- Notes: `07-notes.txt`
+
+## Relationship to Previous Version
+
+Folder `2` removes invented phrases and “thesaurus rap” artifacts, making the verses sound like natural confessional speech. The chorus hook remains intact and repeatable.
+
+## Executive Critical Summary
+
+This is now a credible pop-rap confession track. The chorus is strong and likely to be the listener’s takeaway. The verses are simple and emotionally honest, which fits the concept. The only remaining risk is monotony: because the chorus repeats heavily, the track benefits from one additional micro-hook phrase or a stronger bridge payoff.
+
+## Title Review
+
+“My Jitters” is more idiomatic than “My jittering.” Good improvement.
+
+## Style Prompt Review
+
+Aligned; clearly states vulnerable tone and chorus behavior.
+
+## Lyrics Review: Line-Level Critique
+
+Verse lines now land cleanly (“I hate how fast my pride can break”). Chorus repetition works. Verse 2 contains a strong line (“Like I was never in your plans”), which is low-friction and painful.
+
+Bridge is short and functional; could be expanded or given a more signature phrase.
+
+## What Improved
+
+- Naturalness and authenticity.
+- Emotional clarity.
+
+## What Stayed Weak
+
+- Needs one extra signature phrase to avoid feeling like a loop.
+
+## Radio Potential
+
+Good for a pop-rap lane; chorus is strong.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 6.8 | More idiomatic. |
+| Style Specificity | 7.0 | Clear lane. |
+| Genre Credibility | 7.0 | Fits pop-rap confession. |
+| Radio Accessibility | 7.5 | Chorus is easy. |
+| Hook / Repetition Potential | 7.6 | Strong chorus; could add micro-hook. |
+| Lyric Clarity | 7.3 | Clear and simple. |
+| Lyric Originality | 6.3 | Familiar theme, honest execution. |
+| Emotional Impact | 7.6 | Vulnerable and believable. |
+| Anti-Cringe Safety | 7.2 | Much safer than before. |
+| Multilingual Accessibility | 7.0 | Simple phrases. |
+| Native English Naturalness | 7.2 | Now natural. |
+| Rhyme / Sonic Wordplay | 5.9 | Not a major feature. |
+| Structure / Singability | 7.2 | Sings well. |
+| Overall Song Potential | 7.6 | Strong after micro-hook addition. |
+
+## Final Verdict
+
+Rewrite succeeded; strong candidate with minor enhancement.
+

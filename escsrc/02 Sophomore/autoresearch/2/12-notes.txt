@@ -1,0 +1,24 @@
+# Notes: Song 12
+
+## Source
+Improved from Folder A song `12`.
+
+## Main Review Problems Addressed
+- Porn-meme line and implied non-consensual/blackout framing (high safety risk)
+- Not radio-usable as written
+- Missing style brief
+
+## What Changed
+- Retitled to `Ghost Train` to lock the concept.
+- Style brief set as campy supernatural horror-pop (explicitly non-sexual).
+- Lyrics rewritten to keep the horror ride imagery, but remove meme/assault implications.
+- Chorus rebuilt into a clean chantable hook.
+
+## Why This Should Score Better
+Improves `anti_cringe_safety`, `radio_accessibility`, `multilingual_accessibility`, and `overall_song_potential`.
+
+## Structure Preservation
+Kept verse/chorus/verse/chorus/bridge/chorus/outro structure.
+
+## Remaining Risks
+Horror theme is niche; production must sell it as fun/cinematic rather than cringe.

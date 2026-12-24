@@ -1,0 +1,25 @@
+# Notes: Song 10
+
+## Source
+Improved from Folder A song `10`.
+
+## Main Review Problems Addressed
+- Title incomplete
+- Tinder name-drop dates the lyric
+- Too much self-insult list writing; needed a small hopeful turn
+
+## What Changed
+- Retitled to the chorus thesis.
+- Style brief added (sad → resilient rise).
+- Removed app name; used generic 'swipe'.
+- Added a bridge and a slightly more resilient final chorus.
+- Added one modern city-image line to make the emotion less abstract and more cinematic.
+
+## Why This Should Score Better
+Improves `title_strength`, `radio_accessibility`, `low-friction` friendliness via higher `anti_cringe_safety`, and `emotional_impact`.
+
+## Structure Preservation
+Kept verse/chorus/verse/chorus, added bridge + final chorus lift.
+
+## Remaining Risks
+Theme is heavy; needs tasteful production to avoid feeling preachy or hopeless.

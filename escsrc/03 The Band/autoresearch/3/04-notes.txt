@@ -1,0 +1,1 @@
+Promoted the plain-English line into a repeated sub-hook so listeners can latch onto meaning quickly.

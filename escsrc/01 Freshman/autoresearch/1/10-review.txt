@@ -1,0 +1,54 @@
+# Review: Song 10
+
+## Files Reviewed
+
+- Title: `10-title.txt`
+- Style: `10-style.txt`
+- Text: `10-text.txt`
+
+## Short Summary
+Title is strong, lyric concept is interesting (push-pull, late-night texting), but having an instrumental-only chorus removes the main radio requirement: a repeatable vocal hook.
+
+## Title Review
+
+Title: **Saints Don’t Stay Here**
+
+`Saints Don’t Stay Here` is memorable and could be a great hook line.
+
+## Style Review
+Style is very specific and coherent. However, it doesn't match the actual lyric file, which reads more like R&B/hiphop cadence and lacks the promised chorus lift.
+
+## Lyrics Review
+Verses have a consistent 'knock-knock / tick-tock' device and clear theme (toxic loop). Bridge is the best part. Biggest issue is no sung chorus lyric: nothing to latch onto or quote.
+
+## Critical Listener Risks
+- Radio: instrumental chorus = low memorability
+- Style/lyric mismatch: title suggests saints framing, lyric doesn't deliver it
+- Needs a vocal chorus hook to be review-competitive
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 8.1 |  |
+| Style Specificity | 8.2 |  |
+| Genre Credibility | 6.0 |  |
+| Radio Accessibility | 4.8 |  |
+| Hook / Repetition Potential | 4.5 |  |
+| Lyric Clarity | 7.3 |  |
+| Lyric Originality | 6.6 |  |
+| Emotional Impact | 6.3 |  |
+| Anti-Cringe Safety | 6.7 |  |
+| Multilingual Accessibility | 7.2 |  |
+| Native English Naturalness | 7.2 |  |
+| Overall Song Potential | 6.0 |  |
+
+## Main Problems to Fix
+- No vocal chorus hook
+- Title/theme ('saints') not present in lyric content
+- Genre mismatch vs brief
+
+## Improvement Directions
+- Write a short vocal chorus that repeats the title line
+- Decide: saints concept or toxic-loop concept, then align all files
+- Use verses to set up a punchy chorus payoff

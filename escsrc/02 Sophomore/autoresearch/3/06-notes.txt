@@ -1,0 +1,23 @@
+# Notes: Song 6
+
+## Source
+Improved from Folder A song `06`.
+
+## Main Review Problems Addressed
+- Style brief too short
+- Minor slangy phrasing
+
+## What Changed
+- Expanded style brief into an actionable folk-pop/pop-rock lane.
+- Lyrics lightly polished for naturalness ('so chill' → cleaner closing image).
+- Kept structure and hook idea intact.
+- Added one “evidence” image and removed remaining slang to boost memorability and naturalness.
+
+## Why This Should Score Better
+Improves `style_specificity`, `native_english_naturalness`, `lyric_clarity`, and `overall_song_potential`.
+
+## Structure Preservation
+Preserved verse/chorus/verse/chorus.
+
+## Remaining Risks
+Heist metaphor is classic; needs a signature melody line in chorus to be unforgettable.

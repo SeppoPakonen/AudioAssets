@@ -1,0 +1,49 @@
+# Review: Song 12
+
+## Files Reviewed
+
+- Title: `12-title.txt`
+- Style: `12-style.txt`
+- Text: `12-text.txt`
+
+## Short Summary
+Chorus is tighter and less trope-heavy, with better idiomatic phrasing. Still highly repeatable and radio-oriented.
+
+## Title Review
+
+Title: **Say It Tonight**
+
+Very hook-friendly and clearly matches the chorus.
+
+## Style Review
+Good constraints against placeholder pairings; encourages grounded detail.
+
+## Lyrics Review
+Chorus is now fewer, stronger lines and avoids the dated 'good/bad girl' framing. Verse 2 adds a concrete setting detail (taxi line) which improves credibility.
+
+## Critical Listener Risks
+- Could still feel generic if production doesn't add identity
+- Keep chorus from sounding like a command list via melody/vocal attitude
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.6 |  |
+| Style Specificity | 8.4 |  |
+| Genre Credibility | 7.1 |  |
+| Radio Accessibility | 8.2 |  |
+| Hook / Repetition Potential | 8.4 |  |
+| Lyric Clarity | 8.0 |  |
+| Lyric Originality | 5.8 |  |
+| Emotional Impact | 6.6 |  |
+| Anti-Cringe Safety | 6.8 |  |
+| Multilingual Accessibility | 8.4 |  |
+| Native English Naturalness | 7.6 |  |
+| Overall Song Potential | 7.5 |  |
+
+## Main Problems to Fix
+- Needs one sharper signature line to boost originality
+
+## Improvement Directions
+- Add one unique phrase/image to verse 1 that can be quoted

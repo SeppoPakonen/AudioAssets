@@ -1,0 +1,236 @@
+# Task 2: Generate Two High-Scoring Rewrite Candidates Per Song
+
+## Goal
+
+You are in a project directory containing numbered folders.
+
+Find the highest numeric folder. This is **Folder A**.
+
+This task creates **rewrite candidates** for each song in Folder A, but does not yet create the next numbered folder.
+
+For every song, write:
+
+- `<number>-rewrite-options.md`
+
+inside Folder A.
+
+Do not overwrite original title/style/text files. Do not create Folder B in this task.
+
+---
+
+## Why This Task Exists
+
+The previous review task should have produced deep criticism.
+
+This task must answer that criticism creatively.
+
+The output should resemble a serious songwriter response:
+
+1. understand the review
+2. preserve useful assets
+3. create two strong alternatives
+4. explain which alternative is better
+5. estimate likely scoring improvement
+
+Do not make tiny edits unless the review says the song is already excellent.
+
+---
+
+## Inputs
+
+Read:
+
+- all root `.md` files
+- Folder A `<number>-title.txt`
+- Folder A `<number>-style.txt`
+- Folder A `<number>-text.txt`
+- Folder A `<number>-review.txt`
+- Folder A `review.json`, if present
+
+If there are gold-standard example `.md` files in the root, follow their depth, tone, and structure.
+
+---
+
+## Output Per Song
+
+Create:
+
+- `<number>-rewrite-options.md`
+
+Use this structure:
+
+```markdown
+# Rewrite Options: Song <number>
+
+## Source Diagnosis
+
+Briefly summarize the deep review's most important points.
+
+Mention:
+- what must be preserved
+- what must be fixed
+- whether structure should remain the same
+- whether syllable density should remain close
+- what kind of listener score should improve
+
+## Structural Target
+
+State whether the rewrite keeps the original:
+- section order
+- line count
+- approximate syllable count
+- singer roles
+- chorus shape
+- instrumental/post-chorus elements
+
+If changing any of these, explain the critical reason.
+
+## Option 1: <new title>
+
+### Style
+
+Write a new style prompt in English.
+
+Maximum 1000 characters unless the source needs more.
+
+The style prompt must be specific and actionable:
+- genre lane
+- tempo/energy
+- vocal roles
+- production identity
+- mood
+- radio function
+- youth audience function
+- any needed rhyme/repetition/chorus instructions
+
+### Lyrics
+
+Write the full rewritten lyrics.
+
+Preserve the original structure and approximate syllable count unless the review criticized them strongly.
+
+Use the same section labeling format, for example:
+
+[Verse 1, male singing]
+...
+
+[Chorus, male & female alternating singing]
+...
+
+### Why Option 1 Should Score Better
+
+Explain category improvements.
+
+### Estimated Scores
+
+Give estimated scores for the major categories.
+
+## Option 2: <new title>
+
+Same structure as Option 1.
+
+## Recommendation
+
+Choose Option 1 or Option 2.
+
+Explain clearly why.
+
+Mention:
+- radio potential
+- anti-cringe safety
+- native English naturalness
+- multilingual accessibility
+- hook strength
+- rhyme/internal rhyme quality
+- expected overall score
+```
+
+---
+
+## Rewrite Quality Requirements
+
+The candidates must be genuinely better than the source.
+
+They should improve:
+
+- title
+- style prompt specificity
+- chorus strength
+- repetition
+- line rhythm
+- English naturalness
+- low-friction accessibility
+- emotional clarity
+- youth plausibility
+- anti-cringe safety
+- sonic wordplay
+- internal rhymes and end rhymes where appropriate
+- genre credibility
+
+---
+
+## Structure Preservation Rule
+
+Default: preserve structure.
+
+Keep:
+
+- same section order
+- similar number of lines
+- similar singer assignments
+- similar chorus placement
+- similar instrumental markers
+- similar syllable count and phrase density
+
+Only change structure if the deep review explicitly criticizes structure, for example:
+
+- chorus comes too late
+- too many weak pre-choruses
+- bridge is too long
+- verse density is too high
+- no post-chorus hook
+- line count is damaging singability
+
+When structure changes, explain why.
+
+---
+
+## Rhyme and Wordplay Rule
+
+If the review asks for stronger rhymes, do not merely clean grammar.
+
+Improve the lyric as a song.
+
+Use:
+
+- end rhymes
+- internal rhymes
+- alliteration
+- repeated vowel sounds
+- chant phrases
+- call-and-response
+- hooks that survive noise
+
+Do not make the lyric too literary.
+
+The strongest result is simple enough for radio but crafted enough to avoid sounding lazy.
+
+---
+
+## Low-Friction Rule
+
+Even if the lyric becomes cleverer, it must remain easy to understand.
+
+Avoid dense metaphors, academic phrasing, obscure references, native-only idioms, too much slang, and too many new ideas.
+
+Prefer short lines, direct emotional stakes, repeatable phrases, clean vowels, memorable chorus title, and immediate mood.
+
+---
+
+## Constraints
+
+- Do not create Folder B.
+- Do not modify original source files.
+- Do not write `review.json`.
+- Do not write final files yet.
+- Use English.

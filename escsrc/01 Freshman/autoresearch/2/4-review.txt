@@ -1,0 +1,49 @@
+# Review: Song 4
+
+## Files Reviewed
+
+- Title: `4-title.txt`
+- Style: `4-style.txt`
+- Text: `4-text.txt`
+
+## Short Summary
+Major upgrade: title now matches the hook, prechorus placeholders removed, and chorus has full repeatable lines.
+
+## Title Review
+
+Title: **Neon Fever**
+
+`Neon Fever` is concise, catchy, and aligns with the chorus hook for discovery.
+
+## Style Review
+Clear BPM/palette with an explicit chorus-delivery rule. Good for avoiding the previous 'thin chorus' failure.
+
+## Lyrics Review
+Chorus now pays off with shoutable lines and a clean internal narrative (last train / disappear). Verse keeps city-object texture. Bridge is short and functional.
+
+## Critical Listener Risks
+- Anti-cringe: keep phrasing cool; avoid sounding like a tagline
+- Multilingual: still fine; mostly short lines
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.9 |  |
+| Style Specificity | 8.4 |  |
+| Genre Credibility | 7.3 |  |
+| Radio Accessibility | 7.5 |  |
+| Hook / Repetition Potential | 7.6 |  |
+| Lyric Clarity | 7.3 |  |
+| Lyric Originality | 6.8 |  |
+| Emotional Impact | 6.8 |  |
+| Anti-Cringe Safety | 6.7 |  |
+| Multilingual Accessibility | 7.4 |  |
+| Native English Naturalness | 7.0 |  |
+| Overall Song Potential | 7.5 |  |
+
+## Main Problems to Fix
+- Could use one more standout line to avoid 'nice but replaceable'
+
+## Improvement Directions
+- Add one unusual specific detail (object/place) that belongs only to this track

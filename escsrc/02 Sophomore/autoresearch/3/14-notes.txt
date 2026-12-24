@@ -1,0 +1,21 @@
+# Notes: Song 14
+
+## Source
+Improved from Folder A song `14`.
+
+## Main Review Problems Addressed
+- Abstract wording reduced multilingual accessibility
+- Chorus language was concept-dense
+
+## What Changed
+- Simplified the chorus into more common English while keeping the anaphora.
+- Added one concrete “file number” image line to ground the theme.
+
+## Why This Should Score Better
+Improves `lyric_clarity`, `multilingual_accessibility`, `native_english_naturalness`, and `radio_accessibility`.
+
+## Structure Preservation
+Preserved verse/pre/chorus/verse/pre/chorus/bridge/chorus shape (final chorus reduced repetition).
+
+## Remaining Risks
+Still concept-heavy; needs melodic lift and modern production to feel like a song, not a manifesto.

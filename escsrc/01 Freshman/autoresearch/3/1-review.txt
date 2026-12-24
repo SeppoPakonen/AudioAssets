@@ -1,0 +1,50 @@
+# Review: Song 1
+## Files Reviewed
+
+- Title: `1-title.txt`
+- Style: `1-style.txt`
+- Text: `1-text.txt`
+
+## Short Summary
+Hook still lands fast; chorus ending is less cringe-risk and bridge is less sacred-heavy while keeping the choir-texture idea.
+
+## Title Review
+
+Title: **Bass Line Calls**
+
+## Style Review
+
+Style is usable and constraint-based; it reads like an actionable brief rather than a generic prompt.
+
+## Lyrics Review
+
+Lyrics generally preserve a radio-friendly structure with clear chorus repetition; iteration improvements mainly target specificity and anti-cringe safety.
+
+## Critical Listener Risks
+- Still needs tasteful vocal attitude so chapel texture doesn't become cosplay
+- Production identity (grit) matters for credibility
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.8 |  |
+| Style Specificity | 8.6 |  |
+| Genre Credibility | 7.5 |  |
+| Radio Accessibility | 7.8 |  |
+| Hook Repetition Potential | 8.5 |  |
+| Lyric Clarity | 7.7 |  |
+| Lyric Originality | 7.0 |  |
+| Emotional Impact | 7.2 |  |
+| Anti Cringe Safety | 7.0 |  |
+| Multilingual Accessibility | 7.8 |  |
+| Native English Naturalness | 7.6 |  |
+| Overall Song Potential | 7.8 |  |
+
+## Main Problems to Fix
+
+- Most remaining risk is 'replaceability': needs a signature melodic/production moment to feel unique.
+
+## Improvement Directions
+
+- If iterating again, add 1 more unique object/place image and consider trimming any weakest bridge/verse line.

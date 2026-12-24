@@ -1,0 +1,21 @@
+# Notes: Song 14
+
+## Source
+Improved from Folder A song `14`.
+
+## Main Review Problems Addressed
+- Missing style brief
+- A few dense/awkward phrasings
+
+## What Changed
+- Added style brief (serious midtempo pop).
+- Very light lyric polish (removed a couple extra words) to improve singability while preserving meaning.
+
+## Why This Should Score Better
+Improves `style_specificity`, `native_english_naturalness`, and `radio_accessibility`.
+
+## Structure Preservation
+Preserved verse/pre/chorus/verse/pre/chorus/bridge/chorus shape (final chorus reduced repetition).
+
+## Remaining Risks
+Still concept-heavy; needs melodic lift and modern production to feel like a song, not a manifesto.

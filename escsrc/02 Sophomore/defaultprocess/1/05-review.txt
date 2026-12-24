@@ -1,0 +1,125 @@
+# Deep Review: Song 05 — I want you
+
+## Files Reviewed
+
+- Title: `05-title.txt`
+- Style: `05-style.txt`
+- Text: `05-text.txt`
+
+## Executive Critical Summary
+
+This is a classic EDM-pop duet “will they / won’t they” with a desire-forward chorus. The duet structure is a major commercial asset: alternating voices naturally create motion, and the hook line “I want you here tonight” is immediately singable.
+
+The problem is that the lyric reads like a draft built from intentionally awkward youth-slang and translation artifacts. Phrases such as “my everything stuff,” “stall for no real how,” and “kissy feel / French-for-real” create accidental comedy and high cringe risk. The song also swings between innocence and explicitness (“Want you in bed for huggin’ tight”) in a way that feels unintentional rather than cheeky.
+
+Rewrite goal: keep the duet push-pull and the “tonight” chorus gravity, but rewrite almost every awkward phrase into natural English. Decide whether the song is (a) innocent first-kiss tension with sly double meaning, or (b) openly sexual club-pop. Right now it’s stuck between them.
+
+## Concept and Dramaturgy
+
+Concept: two shy people are circling, stalling, and finally daring to kiss and escalate. Duet call-and-response is structurally correct for this.
+
+The lyric’s strongest dramaturgic idea is the repeated “Let’s kiss / At last / Who starts?” moment. It’s short, performs well rhythmically, and gives a clip-worthy “switch” moment.
+
+What’s missing is a clean reason for the stalling that feels human (fear, timing, public space, exes nearby, etc.). “You stall” is stated but not dramatized. Adding one concrete friction point would make the push-pull believable.
+
+## Title Review
+
+“I want you” is extremely direct and commercially readable. It is also generic. Generic can work in dance-pop if the chorus delivers a distinctive hook phrase around it. As a title alone, it competes with thousands of songs.
+
+If the rewrite finds a more unique hook phrase (e.g., “Stay That Way”, “Wrong Floor Tonight”-type specificity), it may be worth retitling. But if the chorus stays “I want you here tonight,” “I Want You” can remain serviceable.
+
+## Style Prompt Review
+
+The style prompt is brief and workable: Finnish EDM-pop duet, major key, moderate tempo, some spoken word. It should be more specific about the “after-hours city flirt” vibe implied by the best possible lyric direction (as seen in the root framework examples).
+
+It also doesn’t specify how cheeky vs romantic the vocal delivery should be. This matters because the lyric will either land as charming or cringe depending on vocal attitude.
+
+## Lyrics Review: Line-Level Critique
+
+Verse 1 establishes the shy-failure premise:
+
+- “My date went, like, nowhere” is understandable but slightly unnatural; “like” could be removed.
+- “Hope you like me, like, enough / I’d do my all—my everything stuff” contains the worst offender: “my everything stuff” is placeholder language. It reads like a draft note, not a lyric.
+
+Female prechorus:
+
+- “Waitin’ while you stall for no real how” is not idiomatic. Listeners will not forgive this in a chorus-adjacent position.
+
+Duet prechorus:
+
+- “We meeting? (ah-ah-ah) / Again today / Make the first play” is good; simple and rhythmic.
+
+Chorus contains both strengths and risks:
+
+- “I want you here tonight” is strong.
+- “Kiss me, finally, first-first time” is catchy but a little clunky; “first-first” can work as a stutter, but it must feel intentional.
+- “Want you in bed for huggin’ tight” is a tone risk: it tries to soften (“huggin’”), but “want you in bed” reads sexual. If the song wants “apparently sweet but secretly dirty,” this can be tuned into a cleaner double meaning rather than a blunt line.
+- “Lip-dance, slow trance” is a good sonic phrase; it feels like a branded hook fragment.
+- “Till we forget the lines we say” is good: it connects to the shy-talk theme.
+
+Verse 3/4 and the “French-for-real / kissy feel” lines:
+
+- “kissy feel” is childish and will read cringe.
+- “French-for-real” reads like a novelty line; if the whole track is comedic-camp, it can be kept, but the chorus as written is earnest. That mismatch is the problem.
+
+Bridge has some fun idiom play (“socks would fly off”), but it’s framed awkwardly. “Knock my socks off” exists as a fixed phrase; bending it can work, but here it doesn’t land cleanly.
+
+Overall: the macro-structure is good, but the micro-language quality is not release-ready.
+
+## Best Lines and Assets to Preserve
+
+- “I want you here tonight” (core hook).
+- “Till we forget the lines we say” (good thematic payoff).
+- “Let’s kiss / At last / Who starts?” (strong clip moment).
+- “Lip-dance, slow trance” (sonic branding potential).
+
+## Most Damaging Lines and Why They Fail
+
+- “my everything stuff” (placeholder, immediate credibility loss).
+- “stall for no real how” (non-idiomatic, confusion).
+- “kissy feel / French-for-real” (accidental comedy/cringe).
+- Any line that relies on repetitive “like” filler (weakens rhythm and maturity).
+
+## Listener Profile Stress Test
+
+- Low-Friction Mainstream Radio Listener: likes the chorus but gets pulled out by awkward phrases.
+- Anti-Cringe Youth Listener: will flag “kissy feel” instantly.
+- Multilingual European Listener: can sing “I want you here tonight”; rest needs simplification.
+- Native English Listener: will hear the lyric as “simulated English” in multiple places.
+- Genre Purist / Club-DJ Listener: concept works, but hook needs cleaner word economy to feel like a real anthem.
+
+## Radio Potential
+
+High after rewrite. The duet structure + chorus gravity is correct for youth radio. As-is, it’s not ready, but it’s a strong candidate to invest rewrite time into.
+
+## Rewrite Strategy
+
+- Keep the chorus opening line and the duet “Let’s kiss…” moment.
+- Rewrite all awkward/placeholder phrases into natural, modern English.
+- Decide the “sweet vs sly” balance and make it consistent.
+- Increase repetition and reduce line complexity (per framework).
+- Make the style prompt shorter but more identity-specific (late-night city, bright but sly).
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 5.6 | Clear but generic. |
+| Style Specificity | 6.4 | Usable, but could be more identity-driven. |
+| Genre Credibility | 6.9 | Duet EDM-pop is credible; lyric polish needed. |
+| Radio Accessibility | 5.8 | Hook is strong; awkward lines block replay. |
+| Hook / Repetition Potential | 7.9 | Strong chorus core; needs cleaner execution. |
+| Lyric Clarity | 5.6 | Many lines confuse or distract. |
+| Lyric Originality | 6.2 | Duet push-pull is classic; “lip-dance/slow trance” adds flavor. |
+| Emotional Impact | 6.4 | Desire is present; undermined by wording. |
+| Anti-Cringe Safety | 4.3 | Several high-cringe phrases. |
+| Multilingual Accessibility | 6.0 | Main hook travels; details don’t. |
+| Native English Naturalness | 4.5 | Multiple non-idiomatic phrases. |
+| Rhyme / Sonic Wordplay | 6.6 | Some good sonic phrases, uneven elsewhere. |
+| Structure / Singability | 7.0 | Structure works; line phrasing needs tightening. |
+| Overall Song Potential | 7.6 | Worth a serious rewrite; could become a standout. |
+
+## Final Verdict
+
+Rewrite heavily. The chorus and duet mechanics are worth saving, but the English needs a full quality pass to become radio-credible.
+

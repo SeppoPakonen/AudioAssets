@@ -1,0 +1,52 @@
+# Review: Song 4
+
+## Files Reviewed
+
+- Title: `04-title.txt`
+- Style: `04-style.txt`
+- Text: `04-text.txt`
+
+## Short Summary
+Added a plain-English support line and clarified intent via the style prompt; still niche but more accessible.
+
+## Title Review
+Title: **I Bear Thee a Message**
+
+Works; distinctive.
+
+## Style Review
+Now clearly intentional; good genre framing and arrangement suggestions.
+
+## Lyrics Review
+Plain line helps comprehension. Archaic density remains the main barrier.
+
+## Critical Listener Risks
+- Multilingual: still tough for non-native listeners.
+- Radio: will remain niche by design.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.6 |  |
+| Style Specificity | 7.2 |  |
+| Genre Credibility | 6.5 |  |
+| Radio Accessibility | 5.1 |  |
+| Hook / Repetition Potential | 6.2 |  |
+| Lyric Clarity | 5.4 |  |
+| Lyric Originality | 8.1 |  |
+| Emotional Impact | 5.7 |  |
+| Anti-Cringe Safety | 7.0 |  |
+| Multilingual Accessibility | 5.0 |  |
+| Native English Naturalness | 6.9 |  |
+| Overall Song Potential | 6.2 |  |
+
+## Main Problems to Fix
+- Still dense for quick listening.
+- Support line could be integrated more musically.
+- Needs one more repeatable modern phrase.
+
+## Improvement Directions
+- Consider repeating the plain line as a sub-hook.
+- Reduce one archaic clause per verse if clarity is priority.
+- Keep chant cadence very clear in performance.

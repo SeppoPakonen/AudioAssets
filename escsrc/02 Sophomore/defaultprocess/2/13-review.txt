@@ -1,0 +1,40 @@
+# Deep Review: Song 13 — One True Band
+
+## Files Reviewed
+
+- Title: `13-title.txt`
+- Style: `13-style.txt`
+- Text: `13-text.txt`
+- Notes: `13-notes.txt`
+
+## Relationship to Previous Version
+
+Folder `2` removes unclear idioms, improves punchline clarity, and slightly reframes the risky “rehearse drunk” line into “half-buzzed,” keeping humor while reducing PR risk.
+
+## Executive Critical Summary
+
+This is now funnier and more idiomatic. The chorus chant remains strong. It’s still niche (ska/punk comedy), but it’s a cleaner execution. The last line is still alcohol-related; if that’s a concern, it can be replaced with a different “we even…” punchline.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 7.2 | Clear and hookable. |
+| Style Specificity | 7.0 | Good. |
+| Genre Credibility | 7.1 | Fits lane. |
+| Radio Accessibility | 6.2 | Niche genre, but clear hook. |
+| Hook / Repetition Potential | 7.5 | Strong chant. |
+| Lyric Clarity | 7.4 | Much clearer. |
+| Lyric Originality | 6.8 | Familiar satire but effective. |
+| Emotional Impact | 6.0 | Comedy-first. |
+| Anti-Cringe Safety | 6.8 | Improved. |
+| Multilingual Accessibility | 6.6 | Chorus travels. |
+| Native English Naturalness | 7.2 | Natural now. |
+| Rhyme / Sonic Wordplay | 5.6 | Not central. |
+| Structure / Singability | 7.4 | Great chant. |
+| Overall Song Potential | 7.3 | Strong after polish. |
+
+## Final Verdict
+
+Rewrite succeeded; usable in its niche.
+

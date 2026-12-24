@@ -1,0 +1,54 @@
+# Review: Song 3
+
+## Files Reviewed
+
+- Title: `03-title.txt`
+- Style: `03-style.txt`
+- Text: `03-text.txt`
+
+## Short Summary
+Duet idea is strong, but explicit phrasing ('wood', 'wet dreams') and awkward syntax create high cringe risk. Needs a more tasteful, suggestive approach.
+
+## Title Review
+
+Title: **Mornings**
+
+'Mornings' is short and good; fits the reflective vibe.
+
+## Style Review
+Style is coherent (melancholic duet), but again reads like a generic prompt. Needs clearer hook intent and vocal roles.
+
+## Lyrics Review
+Main weakness is explicitness and phrasing that sounds unnatural. Repetition is OK, but the chorus lines won't pass the anti-cringe filter for many listeners.
+
+## Critical Listener Risks
+- Anti-cringe youth listener: explicit morning-sex wording will cause instant skip.
+- Consent/safety optics: keep it suggestive and mutual; avoid objectifying terms.
+- Multilingual clarity: awkward grammar makes meaning harder to parse.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.8 |  |
+| Style Specificity | 6.2 |  |
+| Genre Credibility | 6.2 |  |
+| Radio Accessibility | 4.8 |  |
+| Hook / Repetition Potential | 5.8 |  |
+| Lyric Clarity | 5.0 |  |
+| Lyric Originality | 5.5 |  |
+| Emotional Impact | 5.8 |  |
+| Anti-Cringe Safety | 2.8 |  |
+| Multilingual Accessibility | 5.5 |  |
+| Native English Naturalness | 4.2 |  |
+| Overall Song Potential | 5.2 |  |
+
+## Main Problems to Fix
+- Over-explicit chorus phrasing.
+- Unidiomatic grammar.
+- Tone swings between cute and graphic.
+
+## Improvement Directions
+- Keep the duet, but rewrite the chorus to be suggestive rather than explicit.
+- Simplify wording; remove slang tags ('yo').
+- Give each singer a clear emotional angle (shy ask vs. honest confession).

@@ -1,0 +1,337 @@
+{
+  "folder": "3",
+  "reviewed_song_count": 15,
+  "songs": {
+    "1": {
+      "title": "Just Me and You",
+      "scores": {
+        "title_strength": 7.3,
+        "style_specificity": 8.2,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 7.7,
+        "hook_repetition_potential": 7.9,
+        "lyric_clarity": 7.7,
+        "lyric_originality": 6.1,
+        "emotional_impact": 7.1,
+        "anti_cringe_safety": 7.5,
+        "multilingual_accessibility": 7.7,
+        "native_english_naturalness": 7.5,
+        "overall_song_potential": 7.3
+      },
+      "overall_score": 7.4,
+      "main_risks": [
+        "Still a familiar summer-crush setup; needs a signature topline or production texture."
+      ]
+    },
+    "2": {
+      "title": "Spin It One More Time",
+      "scores": {
+        "title_strength": 7.5,
+        "style_specificity": 8.0,
+        "genre_credibility": 7.5,
+        "radio_accessibility": 7.7,
+        "hook_repetition_potential": 7.7,
+        "lyric_clarity": 7.7,
+        "lyric_originality": 6.7,
+        "emotional_impact": 7.1,
+        "anti_cringe_safety": 7.3,
+        "multilingual_accessibility": 7.5,
+        "native_english_naturalness": 7.5,
+        "overall_song_potential": 7.5
+      },
+      "overall_score": 7.5,
+      "main_risks": [
+        "Nostalgia theme is common; needs distinctive synth/bass identity."
+      ]
+    },
+    "3": {
+      "title": "Morning on My Mind",
+      "scores": {
+        "title_strength": 7.1,
+        "style_specificity": 7.8,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 7.2,
+        "hook_repetition_potential": 6.9,
+        "lyric_clarity": 7.7,
+        "lyric_originality": 6.0,
+        "emotional_impact": 6.9,
+        "anti_cringe_safety": 7.9,
+        "multilingual_accessibility": 7.5,
+        "native_english_naturalness": 7.5,
+        "overall_song_potential": 7.1
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Hook is gentle; melody/harmonies must create the stickiness."
+      ]
+    },
+    "4": {
+      "title": "Cougar",
+      "scores": {
+        "title_strength": 7.3,
+        "style_specificity": 7.8,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.0,
+        "hook_repetition_potential": 7.4,
+        "lyric_clarity": 7.3,
+        "lyric_originality": 6.9,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 7.4,
+        "multilingual_accessibility": 7.3,
+        "native_english_naturalness": 7.3,
+        "overall_song_potential": 7.1
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Concept can turn cartoonish if over-acted; keep it sleek and restrained."
+      ]
+    },
+    "5": {
+      "title": "Here Tonight",
+      "scores": {
+        "title_strength": 7.2,
+        "style_specificity": 7.9,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.4,
+        "hook_repetition_potential": 7.4,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 6.3,
+        "emotional_impact": 7.0,
+        "anti_cringe_safety": 7.5,
+        "multilingual_accessibility": 7.5,
+        "native_english_naturalness": 7.5,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Common theme; chorus melody must be distinctive."
+      ]
+    },
+    "6": {
+      "title": "Thief of the Heart",
+      "scores": {
+        "title_strength": 7.3,
+        "style_specificity": 7.6,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 7.3,
+        "hook_repetition_potential": 7.1,
+        "lyric_clarity": 7.5,
+        "lyric_originality": 6.6,
+        "emotional_impact": 7.0,
+        "anti_cringe_safety": 7.6,
+        "multilingual_accessibility": 7.4,
+        "native_english_naturalness": 7.5,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 7.3,
+      "main_risks": [
+        "Heist metaphor is familiar; needs a signature melodic motif."
+      ]
+    },
+    "7": {
+      "title": "Jitters",
+      "scores": {
+        "title_strength": 7.2,
+        "style_specificity": 7.6,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 6.9,
+        "hook_repetition_potential": 7.0,
+        "lyric_clarity": 7.2,
+        "lyric_originality": 6.4,
+        "emotional_impact": 7.1,
+        "anti_cringe_safety": 7.5,
+        "multilingual_accessibility": 7.2,
+        "native_english_naturalness": 7.3,
+        "overall_song_potential": 7.1
+      },
+      "overall_score": 7.1,
+      "main_risks": [
+        "Alcohol framing can polarize; keep delivery empathetic, not glamorized."
+      ]
+    },
+    "8": {
+      "title": "Paper Bag",
+      "scores": {
+        "title_strength": 7.2,
+        "style_specificity": 7.6,
+        "genre_credibility": 7.0,
+        "radio_accessibility": 7.2,
+        "hook_repetition_potential": 7.2,
+        "lyric_clarity": 7.3,
+        "lyric_originality": 6.6,
+        "emotional_impact": 6.4,
+        "anti_cringe_safety": 7.5,
+        "multilingual_accessibility": 7.3,
+        "native_english_naturalness": 7.3,
+        "overall_song_potential": 7.0
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Hook is still light; needs a very catchy chorus topline to stick instantly."
+      ]
+    },
+    "9": {
+      "title": "Bright Cold Winter Night",
+      "scores": {
+        "title_strength": 7.4,
+        "style_specificity": 7.8,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 7.1,
+        "hook_repetition_potential": 7.2,
+        "lyric_clarity": 7.4,
+        "lyric_originality": 6.9,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 7.6,
+        "multilingual_accessibility": 7.3,
+        "native_english_naturalness": 7.4,
+        "overall_song_potential": 7.1
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Can feel theatrical; keep performance intimate and modern."
+      ]
+    },
+    "10": {
+      "title": "I Can't See Beauty",
+      "scores": {
+        "title_strength": 7.3,
+        "style_specificity": 7.6,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 7.0,
+        "hook_repetition_potential": 7.1,
+        "lyric_clarity": 7.4,
+        "lyric_originality": 6.9,
+        "emotional_impact": 7.4,
+        "anti_cringe_safety": 7.6,
+        "multilingual_accessibility": 7.3,
+        "native_english_naturalness": 7.4,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Needs a strong chorus lift so the heavy theme still feels like pop."
+      ]
+    },
+    "11": {
+      "title": "Great Escape",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 7.8,
+        "genre_credibility": 7.3,
+        "radio_accessibility": 7.2,
+        "hook_repetition_potential": 7.3,
+        "lyric_clarity": 7.5,
+        "lyric_originality": 6.6,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 7.6,
+        "multilingual_accessibility": 7.4,
+        "native_english_naturalness": 7.5,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Common concept; needs standout topline and modern mix."
+      ]
+    },
+    "12": {
+      "title": "Ghost Train",
+      "scores": {
+        "title_strength": 7.3,
+        "style_specificity": 7.9,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 7.0,
+        "hook_repetition_potential": 7.3,
+        "lyric_clarity": 7.3,
+        "lyric_originality": 7.2,
+        "emotional_impact": 6.6,
+        "anti_cringe_safety": 7.8,
+        "multilingual_accessibility": 7.2,
+        "native_english_naturalness": 7.4,
+        "overall_song_potential": 7.1
+      },
+      "overall_score": 7.1,
+      "main_risks": [
+        "Theme is niche; must sound cool/clubby, not Halloween parody."
+      ]
+    },
+    "13": {
+      "title": "We’re the One True Band",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 7.8,
+        "genre_credibility": 7.6,
+        "radio_accessibility": 7.5,
+        "hook_repetition_potential": 7.8,
+        "lyric_clarity": 7.6,
+        "lyric_originality": 7.2,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 7.6,
+        "multilingual_accessibility": 7.4,
+        "native_english_naturalness": 7.5,
+        "overall_song_potential": 7.6
+      },
+      "overall_score": 7.5,
+      "main_risks": [
+        "Keep delivery playful and tight so the joke lands as charming, not messy."
+      ]
+    },
+    "14": {
+      "title": "Late",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 7.4,
+        "genre_credibility": 7.1,
+        "radio_accessibility": 6.9,
+        "hook_repetition_potential": 7.4,
+        "lyric_clarity": 7.2,
+        "lyric_originality": 6.8,
+        "emotional_impact": 7.1,
+        "anti_cringe_safety": 7.3,
+        "multilingual_accessibility": 7.1,
+        "native_english_naturalness": 7.2,
+        "overall_song_potential": 7.1
+      },
+      "overall_score": 7.3,
+      "main_risks": [
+        "Still concept-heavy; needs melodic lift and tight phrasing to avoid sounding like a manifesto."
+      ]
+    },
+    "15": {
+      "title": "Truth or Dare",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 7.8,
+        "genre_credibility": 7.3,
+        "radio_accessibility": 7.1,
+        "hook_repetition_potential": 7.6,
+        "lyric_clarity": 7.3,
+        "lyric_originality": 6.9,
+        "emotional_impact": 6.9,
+        "anti_cringe_safety": 7.3,
+        "multilingual_accessibility": 7.2,
+        "native_english_naturalness": 7.4,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Edgy hook word choice depends on taste; keep it glossy and confident."
+      ]
+    }
+  },
+  "category_averages": {
+    "title_strength": 7.34,
+    "style_specificity": 7.79,
+    "genre_credibility": 7.24,
+    "radio_accessibility": 7.15,
+    "hook_repetition_potential": 7.39,
+    "lyric_clarity": 7.43,
+    "lyric_originality": 6.74,
+    "emotional_impact": 7.05,
+    "anti_cringe_safety": 7.55,
+    "multilingual_accessibility": 7.36,
+    "native_english_naturalness": 7.43,
+    "overall_song_potential": 7.23
+  },
+  "folder_overall_score": 7.267
+}
+

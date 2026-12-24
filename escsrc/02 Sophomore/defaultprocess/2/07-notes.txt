@@ -1,0 +1,33 @@
+# Notes: Song 07
+
+## Source Folder
+
+Improved from Folder A: `1`.
+
+## Review Problems Addressed
+
+- Removed invented/non-idiomatic phrasing (“throat-throw”, “better o’clock”).
+- Kept vulnerability but made diction feel effortless and human.
+- Kept chorus repetition while improving verse clarity.
+
+## Rewrite Source
+
+Option 1 from `1/07-rewrite-options.md`.
+
+## What Changed
+
+- Title normalized to idiomatic “My Jitters.”
+- Verses made more concrete and less “wordplay first.”
+
+## Structure Preservation
+
+Kept verse/chorus repetition and a short bridge.
+
+## Why This Should Score Better
+
+Improves Native English Naturalness and Emotional Impact consistency.
+
+## Remaining Risks
+
+Very repetitive by design; may want one additional micro-hook phrase for variety.
+

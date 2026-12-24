@@ -1,0 +1,52 @@
+# Review: Song 6
+
+## Files Reviewed
+
+- Title: `06-title.txt`
+- Style: `06-style.txt`
+- Text: `06-text.txt`
+
+## Short Summary
+Minor lyric polishing and a stronger bridge line; remains one of the most complete, radio-ready songs here.
+
+## Title Review
+Title: **The Treehouse**
+
+Strong.
+
+## Style Review
+Good and more concrete; fits the song.
+
+## Lyrics Review
+Replacing the quirky metaphor helps. Still could trim the prechorus for momentum.
+
+## Critical Listener Risks
+- Prechorus length can slow the song.
+- Sentimentality needs confident delivery to avoid corniness.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.4 |  |
+| Style Specificity | 7.3 |  |
+| Genre Credibility | 7.4 |  |
+| Radio Accessibility | 7.1 |  |
+| Hook / Repetition Potential | 7.4 |  |
+| Lyric Clarity | 7.3 |  |
+| Lyric Originality | 6.2 |  |
+| Emotional Impact | 7.6 |  |
+| Anti-Cringe Safety | 6.9 |  |
+| Multilingual Accessibility | 7.3 |  |
+| Native English Naturalness | 7.0 |  |
+| Overall Song Potential | 7.2 |  |
+
+## Main Problems to Fix
+- Prechorus still long.
+- Could use one more unique image in verse.
+- Bridge could be even more specific.
+
+## Improvement Directions
+- Trim prechorus by 1–2 lines.
+- Add one tiny sensory detail (sound/smell) in verse.
+- Keep bridge personal and concrete.

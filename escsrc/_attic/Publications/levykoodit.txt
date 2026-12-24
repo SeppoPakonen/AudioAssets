@@ -1,0 +1,49 @@
+#### Gramex numerot
+Seppo Pakonen	1096738
+Laura Timonen	05310500
+Kaisu Leinonen	1107239
+Antti Honkasalo	1052230
+
+
+				#### ARTISTI ####
+				
+#LEVYKOODI			#ALBUMI
+						#KAPPALE			#ISRC
+
+
+
+				#### Vaikeat Ajat ####
+				
+VAIKEATAJAT001		-
+						Mun Sivu			QZTAS2356692
+VAIKEATAJAT002		PMS07
+						Sydämen Asialla		QZTAW2361512
+						Rakkauden Aika		QZTAW2361513
+
+
+
+				#### Difficult Times ####
+				
+DIFFTIMES001		-
+						My Page				QZTAW2362363
+
+
+
+				#### Kaisu Maaria ####
+KAISU001
+						Sulle joululaulun teen			QZWFK2320369
+KAISU002
+						Hurmaava joulun rauha			QZWFK2371548
+						Tanssiin tuu joulupukin kanssa	QZWFK2371549
+KAISU003
+						Valot Joulun					QZWFM2307392
+						On jouluyö niin hiljainen		QZWFM2307393
+						Maailman suurin joulupuu		QZWFM2307394
+
+				#### Lara Ciara ####
+LARA001
+						Honeymoon						QZWFM2389567
+LARA002
+						Pyhimys vai paholainen			QZFYY2403801
+						Honeymoon						QZFYY2403802
+						Roadtrip						QZFYY2403803

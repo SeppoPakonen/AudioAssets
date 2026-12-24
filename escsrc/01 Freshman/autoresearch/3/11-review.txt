@@ -1,0 +1,49 @@
+# Review: Song 11
+## Files Reviewed
+
+- Title: `11-title.txt`
+- Style: `11-style.txt`
+- Text: `11-text.txt`
+
+## Short Summary
+Still one of the most naturally “real” tracks; minimal changes needed. Works if production keeps intimacy while still moving.
+
+## Title Review
+
+Title: **Café After Curfew**
+
+## Style Review
+
+Style is usable and constraint-based; it reads like an actionable brief rather than a generic prompt.
+
+## Lyrics Review
+
+Lyrics generally preserve a radio-friendly structure with clear chorus repetition; iteration improvements mainly target specificity and anti-cringe safety.
+
+## Critical Listener Risks
+- Arrangement must scale it so it doesn't feel too small for radio
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.6 |  |
+| Style Specificity | 8.0 |  |
+| Genre Credibility | 7.4 |  |
+| Radio Accessibility | 7.5 |  |
+| Hook Repetition Potential | 7.8 |  |
+| Lyric Clarity | 7.6 |  |
+| Lyric Originality | 6.7 |  |
+| Emotional Impact | 7.2 |  |
+| Anti Cringe Safety | 7.0 |  |
+| Multilingual Accessibility | 7.8 |  |
+| Native English Naturalness | 7.6 |  |
+| Overall Song Potential | 7.6 |  |
+
+## Main Problems to Fix
+
+- Most remaining risk is 'replaceability': needs a signature melodic/production moment to feel unique.
+
+## Improvement Directions
+
+- If iterating again, add 1 more unique object/place image and consider trimming any weakest bridge/verse line.

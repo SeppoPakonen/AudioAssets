@@ -1,0 +1,51 @@
+# Review: Song 5
+
+## Files Reviewed
+
+- Title: `05-title.txt`
+- Style: `05-style.txt`
+- Text: `05-text.txt`
+
+## Short Summary
+Outro is tighter; overall structure is cleaner and the song hits faster.
+
+## Title Review
+Title: **Shitty City**
+
+On-genre but explicit.
+
+## Style Review
+Actionable.
+
+## Lyrics Review
+Still repetitive by design, but now ends cleaner. Could sharpen a prechorus with one specific grievance.
+
+## Critical Listener Risks
+- Explicit language limits platforms.
+- Generic rage can still read shallow if delivery is weak.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.2 |  |
+| Style Specificity | 7.5 |  |
+| Genre Credibility | 7.2 |  |
+| Radio Accessibility | 5.2 |  |
+| Hook / Repetition Potential | 7.2 |  |
+| Lyric Clarity | 6.6 |  |
+| Lyric Originality | 5.6 |  |
+| Emotional Impact | 7.0 |  |
+| Anti-Cringe Safety | 6.0 |  |
+| Multilingual Accessibility | 6.7 |  |
+| Native English Naturalness | 6.7 |  |
+| Overall Song Potential | 6.5 |  |
+
+## Main Problems to Fix
+- Prechorus could be sharper.
+- Still relies heavily on title phrase.
+
+## Improvement Directions
+- Add one specific grievance line.
+- Try a final chorus variation.
+

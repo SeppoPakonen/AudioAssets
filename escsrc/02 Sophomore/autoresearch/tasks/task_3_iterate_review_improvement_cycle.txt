@@ -1,0 +1,159 @@
+# Task 3: Iterate Review and Improvement Cycle
+
+## Goal
+
+This is a control task for repeating the review-and-improve process across numbered folders.
+
+The project directory contains numbered folders.
+
+The workflow alternates between:
+
+1. reviewing the latest folder
+2. creating the next improved folder
+
+Do not combine both steps in one agent task unless explicitly requested.
+
+---
+
+## Cycle Overview
+
+Assume the current highest-numbered folder is `N/`.
+
+### Step A: Review
+
+Run the review task on folder `N/`.
+
+This creates:
+
+- `<number>-review.txt` for each song
+- `review.json` for folder `N/`
+
+### Step B: Improve
+
+Run the improvement task.
+
+This reads folder `N/`, including its reviews, and creates folder `N+1/`.
+
+Folder `N+1/` contains:
+
+- `<number>-title.txt`
+- `<number>-style.txt`
+- `<number>-text.txt`
+- `<number>-notes.txt`
+
+### Step C: Repeat
+
+The next review task should review folder `N+1/`.
+
+The next improvement task should create folder `N+2/`.
+
+---
+
+## Success Criterion
+
+The goal is to increase:
+
+- per-song `overall_score`
+- folder-level category averages
+- `folder_overall_score`
+
+The process should improve songs iteratively without destroying their useful identity.
+
+---
+
+## Important Rule
+
+Do not rewrite everything blindly.
+
+Each iteration should preserve what works and improve what failed.
+
+A better version is not necessarily a longer version, a cleverer version, or a more complex version.
+
+For this project, a better version usually means:
+
+- clearer
+- more singable
+- more repeatable
+- more natural in English
+- less cringe
+- more genre-credible
+- more radio-usable
+- more emotionally immediate
+- better aligned with the listener criticality profiles
+
+---
+
+## Folder Rules
+
+The agent must determine Folder A by selecting the highest numeric folder in the current directory.
+
+Folder names that are not pure numbers should be ignored.
+
+Examples:
+
+- `1/`, `2/`, `10/` are valid numeric folders
+- `drafts/`, `old/`, `backup-3/` are not valid numeric folders
+
+When creating a new folder:
+
+- Folder B = Folder A number + 1
+- If Folder B already exists, stop and report the problem instead of overwriting it.
+
+---
+
+## File Rules
+
+Each song is identified by numeric prefix.
+
+Expected source files:
+
+- `<number>-title.txt`
+- `<number>-style.txt`
+- `<number>-text.txt`
+
+Review output files:
+
+- `<number>-review.txt`
+- `review.json`
+
+Improvement output files:
+
+- `<number>-title.txt`
+- `<number>-style.txt`
+- `<number>-text.txt`
+- `<number>-notes.txt`
+
+---
+
+## Quality Control
+
+At the end of each review task, verify:
+
+- every song has a review file
+- `review.json` exists
+- JSON is valid
+- all expected scoring categories are present
+- all scores are decimal numbers from 0.0 to 10.0
+
+At the end of each improvement task, verify:
+
+- Folder B exists
+- every source song number has title/style/text/notes files in Folder B
+- no source files in Folder A were modified
+- notes explain why the expected score should improve
+
+---
+
+## Recommended Human Usage
+
+Use separate agent runs:
+
+1. Run Task 1: review latest numbered folder.
+2. Inspect the generated reviews if desired.
+3. Run Task 2: create next improved folder.
+4. Run Task 1 again on the new latest folder.
+5. Repeat until the folder-level score no longer improves enough to justify more iterations.
+
+The process should behave like a small creative optimization pipeline.
+
+Not everything should be optimized to death. At some point the corpse becomes very well-formatted.

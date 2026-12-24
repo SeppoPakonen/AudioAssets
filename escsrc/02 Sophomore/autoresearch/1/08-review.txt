@@ -1,0 +1,54 @@
+# Review: Song 8
+
+## Files Reviewed
+
+- Title: `08-title.txt`
+- Style: `08-style.txt`
+- Text: `08-text.txt`
+
+## Short Summary
+Concept is funny/awkward-on-purpose, but the hook lyric is extremely cringe and very explicit. Needs either full comedy commitment or a more tasteful approach.
+
+## Title Review
+
+Title: **Peepin' people**
+
+'Peepin' people' is memorable but slangy; could be simplified.
+
+## Style Review
+No style file present for this song; needs one.
+
+## Lyrics Review
+The chorus premise (buying condoms, being seen) is clear. The verses get graphic fast, and the last line 'We need ’em' is a weak payoff.
+
+## Critical Listener Risks
+- Anti-cringe: very high; chorus can become a meme/skip.
+- Consent/safety: ensure mutuality; avoid graphic verbs.
+- Radio: explicit content limits usability.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 5.8 |  |
+| Style Specificity | 0.0 |  |
+| Genre Credibility | 5.5 |  |
+| Radio Accessibility | 3.8 |  |
+| Hook / Repetition Potential | 5.0 |  |
+| Lyric Clarity | 6.0 |  |
+| Lyric Originality | 6.0 |  |
+| Emotional Impact | 4.8 |  |
+| Anti-Cringe Safety | 2.5 |  |
+| Multilingual Accessibility | 5.8 |  |
+| Native English Naturalness | 5.8 |  |
+| Overall Song Potential | 4.5 |  |
+
+## Main Problems to Fix
+- Too explicit/graphic.
+- Hook is embarrassing rather than playful.
+- Missing style file.
+
+## Improvement Directions
+- Decide lane: playful PG-13 flirt vs full comedy track.
+- Keep the 'shy at the counter' idea, but make lyrics suggestive not graphic.
+- Add a style brief that supports playful bounce.

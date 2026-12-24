@@ -1,0 +1,23 @@
+# Notes: Song 11
+
+## Source
+Improved from Folder A song `11`.
+
+## Main Review Problems Addressed
+- Forced teen-dialect slang
+- Missing style brief
+
+## What Changed
+- Simplified title to `Great Escape`.
+- Added style brief describing section energy and guitar solo intent.
+- Lyrics cleaned into natural, decisive language; preserved story and structure.
+- Added one sharp “verdict” image line to give verse 1 a quotable moment.
+
+## Why This Should Score Better
+Improves `anti_cringe_safety`, `native_english_naturalness`, `style_specificity`, and `radio_accessibility`.
+
+## Structure Preservation
+Preserved verse/chorus/verse/chorus/solo/final chorus layout.
+
+## Remaining Risks
+Concept is common; needs a strong melodic hook and modern production for credibility.

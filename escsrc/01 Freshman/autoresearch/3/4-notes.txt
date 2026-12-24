@@ -1,0 +1,23 @@
+# Notes: Song 4
+
+## Source
+Improved from Folder A song `4`.
+
+## Main Review Problems Addressed
+- Chorus was too thin ('Feels right' fragment) and prechorus had placeholder text ('There where').
+- Title/chorus hook mismatch.
+
+## What Changed
+- Title: changed to `Neon Fever` to match the actual core hook.
+- Style: added a hard rule that chorus needs full shoutable lines.
+- Lyrics: removed placeholder fragments, strengthened chorus into two complete repeatable lines, and kept the city-object palette (wristband, tram, room key).
+
+## Why This Should Score Better
+- Better Radio Accessibility and Hook / Repetition Potential via a clearer chorus payoff.
+- Better Title Strength by aligning title with the hook.
+
+## Structure Preservation
+Same overall structure with a slightly more purposeful bridge.
+
+## Remaining Risks
+- Needs groove/arrangement to keep the chorus from feeling too 'statementy'.

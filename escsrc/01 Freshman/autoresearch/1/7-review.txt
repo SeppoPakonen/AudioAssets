@@ -1,0 +1,54 @@
+# Review: Song 7
+
+## Files Reviewed
+
+- Title: `7-title.txt`
+- Style: `7-style.txt`
+- Text: `7-text.txt`
+
+## Short Summary
+Good chant-chorus skeleton and clear night-out energy. Some phrasing is odd or generic, and the 'saints' angle needs clearer meaning to avoid sounding random.
+
+## Title Review
+
+Title: **We don’t sleep tonight**
+
+`We don’t sleep tonight` is straightforward but generic. The stronger hook line is actually 'Saints don’t dance tonight'.
+
+## Style Review
+Specific, radio-ready, and aligned with EuroPulse direction. Good call for simple hook phrases.
+
+## Lyrics Review
+Chorus is highly repeatable. Verses are serviceable, but lean on common tropes (white shirt, champagne). Bridge has attitude and reduces 'pretty knees' cringe by being direct.
+
+## Critical Listener Risks
+- Title is weaker than chorus hook for discovery
+- Some phrases feel generic; needs one distinctive image
+- 'Saints' line could feel random without context
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 5.6 |  |
+| Style Specificity | 8.1 |  |
+| Genre Credibility | 7.0 |  |
+| Radio Accessibility | 7.4 |  |
+| Hook / Repetition Potential | 8.0 |  |
+| Lyric Clarity | 7.2 |  |
+| Lyric Originality | 5.4 |  |
+| Emotional Impact | 6.2 |  |
+| Anti-Cringe Safety | 6.0 |  |
+| Multilingual Accessibility | 7.7 |  |
+| Native English Naturalness | 6.8 |  |
+| Overall Song Potential | 6.9 |  |
+
+## Main Problems to Fix
+- Title is not the strongest hook phrase
+- Concept needs one clarifying image/line
+- Some verse lines are generic
+
+## Improvement Directions
+- Consider retitling to the strongest chorus phrase
+- Add one line that explains the 'saints' contrast (image, not moralizing)
+- Swap one trope line for a more specific, local-feeling detail

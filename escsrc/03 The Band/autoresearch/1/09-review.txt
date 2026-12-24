@@ -1,0 +1,52 @@
+# Review: Song 9
+
+## Files Reviewed
+
+- Title: `09-title.txt`
+- Style: `09-style.txt`
+- Text: `09-text.txt`
+
+## Short Summary
+Hard-hitting confrontational hook with strong alliteration; could use clearer target and slightly less tongue-twister density.
+
+## Title Review
+Title: **Eat Shit**
+
+Direct and memorable (and explicit).
+
+## Style Review
+Should lock into punk/hardcore tempo and shout cadence; current style could be more specific.
+
+## Lyrics Review
+Great spite energy and punchy lines. Prechorus wordplay is clever but may be hard to sing cleanly at speed.
+
+## Critical Listener Risks
+- Radio/platform: explicit title + hook is limited.
+- Multilingual clarity: dense alliteration may blur meaning.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.0 |  |
+| Style Specificity | 5.2 |  |
+| Genre Credibility | 7.6 |  |
+| Radio Accessibility | 4.6 |  |
+| Hook / Repetition Potential | 7.3 |  |
+| Lyric Clarity | 6.1 |  |
+| Lyric Originality | 6.7 |  |
+| Emotional Impact | 7.4 |  |
+| Anti-Cringe Safety | 6.4 |  |
+| Multilingual Accessibility | 6.0 |  |
+| Native English Naturalness | 6.6 |  |
+| Overall Song Potential | 6.3 |  |
+
+## Main Problems to Fix
+- Prechorus is a mouthful; risks mush in performance.
+- Target is vague (who is 'you'?).
+- Outro could hit harder with one final image.
+
+## Improvement Directions
+- Simplify prechorus to fewer, stronger punches.
+- Add one specific grievance detail to focus the anger.
+- End on one memorable final line instead of a fade.

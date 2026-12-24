@@ -1,0 +1,1 @@
+Kept the archaic verses intact but added a plain-English support line under the chorus for accessibility; style prompt now frames the register as intentional.

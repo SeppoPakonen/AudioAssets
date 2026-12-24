@@ -1,0 +1,126 @@
+# Deep Review: Song 02 — Old tune
+
+## Files Reviewed
+
+- Title: `02-title.txt`
+- Style: `02-style.txt`
+- Text: `02-text.txt`
+
+## Executive Critical Summary
+
+This is a nostalgia-forward festival track about replaying an “old tune” and remembering a past summer. The concept is friendly and accessible, and the chorus idea (“This old tune’s back—okay, one more play”) is instantly understandable. It could work as a mid-tempo EDM-pop cut with a warm, slightly wistful tone.
+
+The main failure mode is identity confusion: the lyric tries to be current (“triggered”, “safe space”, “post online”) while also wanting a timeless nostalgia feel. The result reads like commentary rather than emotion. Radio listeners don’t want to be reminded of discourse; they want a feeling and a scene. The best version of this song is not “social media critique at a festival,” but “a familiar melody unlocking a memory.”
+
+Rewrite goal: turn it into sensory nostalgia (lights, wristband, bass thump, dawn air), and remove the internet-politics vocabulary that ages instantly and introduces unnecessary listener polarization.
+
+## Concept and Dramaturgy
+
+Concept: a recurring song comes on, and it pulls the narrator back into last summer’s festival life. This is strong because it’s universal: everyone has an “old tune” that time-travels them.
+
+Dramaturgically, the lyric currently “tells” too much and “shows” too little. It lists festival facts (wristband, gate, bathroom lines) and injects commentary (people triggered, safe space rules), but it doesn’t build a clean emotional arc: what does the narrator *want* by the end—relive it, recover innocence, reconnect with someone specific?
+
+Pick one:
+
+- Pure nostalgia: “I miss who I was then.”
+- Relationship nostalgia: “I miss who we were together.”
+- Freedom nostalgia: “I miss when the world felt simpler.”
+
+Right now it gestures at all three without committing.
+
+## Title Review
+
+“Old tune” is simple and fits the hook. It’s slightly generic, but that can be an advantage: easy to remember, easy to search, and the chorus reinforces it. Consider capitalizing for consistency (“Old Tune”), but the words themselves are fine.
+
+## Style Prompt Review
+
+The style prompt is very detailed instrumentally (drums/bass/guitar/synth, reverb, arps). That’s good for producibility, but it’s also overlong and a little “gear list.” It would benefit from a clearer identity statement: nostalgic EDM-pop / festival-pop with warm chords and a sing-along chorus, plus how the male rap sections should sound (tight, not parody).
+
+It also says “relatively narrow vocal range” and “catchy and memorable,” which is fine, but it doesn’t specify the *listener function*: is this a dancefloor energy track or a sentimental drive-home track? The lyric reads more like “drive home at dawn,” so the style should match that.
+
+## Lyrics Review: Line-Level Critique
+
+Intro has good flow but some forced slang and clutter:
+
+- “When you cop a fest-pass, cash at the entry” is understandable, but “cop” + “cash at the entry” is wordy and region-specific.
+- “Pricey, pricy, see?” reads like filler to force rhythm.
+- “Just throwback flashbacks, old déjà vu” is redundant (“throwback flashbacks” + “déjà vu”).
+
+Verse 1 is where the “discourse vocabulary” appears:
+
+- “Your fave station? nah, don’t switch that dial” works as casual talk.
+- “Now randos get triggered off nothin’, oh mama” is a problem: “triggered” is loaded, time-stamped language. It will alienate some listeners and date the song instantly.
+
+Pre-chorus: “Yeah, everything’s changed, rearranged” is functional but generic. It needs one concrete detail to make it feel real.
+
+Chorus is the strongest part:
+
+- “This old tune’s back—okay, one more play” is excellent because it’s conversational and hooky.
+- “I clock the past while I dance into day” is poetic and nice.
+- “I’m livin’ today all the old memory toys” is the weak line: “memory toys” is an odd phrase in English. It sounds translated and distracts from the otherwise clean hook. Replace with something like “old memories” or “old movie moments,” but ideally something more sensory.
+
+Verse 2 has fun festival details (bathroom lines, familiar crew), but again slips into commentary:
+
+- “Safe space, good rules, that’s the set we respect / Though back then we laughed when a clown lost check” is confusing: who is “a clown,” what “lost check” means, and why this belongs in a nostalgic hook song.
+
+Bridge has a good seed:
+
+- “I slow down, just listen, just breathe” is strong.
+- But “But I’ll post online when folks cross that line” is again social-media commentary, and it breaks the mood.
+
+The outro repetition is fine (easy chant).
+
+## Best Lines and Assets to Preserve
+
+- “This old tune’s back—okay, one more play” (great hook line).
+- “I clock the past while I dance into day” (a real image; keep).
+- “Wristband on, we’re in through the gate” (good festival scene anchor).
+
+## Most Damaging Lines and Why They Fail
+
+- “triggered” / “safe space” / “post online” (dates the song, adds polarization, kills nostalgia mood).
+- “old memory toys” (unnatural phrase).
+- “Just throwback flashbacks, old déjà vu” (redundant and wordy).
+
+## Listener Profile Stress Test
+
+- Low-Friction Mainstream Radio Listener: chorus passes easily; some verses feel like “talking about stuff” rather than feeling.
+- Anti-Cringe Youth Listener: may cringe at “oh mama” + forced slang; also may reject culture-war framing.
+- Multilingual European Listener: “old tune’s back” is simple; idioms like “cop” and discourse words reduce accessibility.
+- Native English Listener: will flag “memory toys” and redundancy.
+- Genre Purist / Club-DJ Listener: wants a stronger rhythmic/anthemic chant or a clearer “drop moment” in lyric cues.
+
+## Radio Potential
+
+Very plausible as a warm, nostalgic EDM-pop single if the lyric commits to feeling and removes online-commentary lines. The chorus already has a radio-ready entry line. This is a “rewrite moderately” case, not a rebuild.
+
+## Rewrite Strategy
+
+- Keep chorus first two lines; rebuild the last two lines to be idiomatic and emotional.
+- Replace discourse vocabulary with sensory imagery and personal memory.
+- Make the male rap verses tighter and less “list-y.”
+- Add one specific person (“you”) if you want romance, or keep it as a “me and my friends” nostalgia—choose one.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 6.2 | Clear but generic; supported by chorus. |
+| Style Specificity | 7.2 | Detailed and producible, but slightly unfocused. |
+| Genre Credibility | 6.8 | Works as EDM-pop; lyric tone needs alignment. |
+| Radio Accessibility | 6.9 | Chorus is easy; verses add friction. |
+| Hook / Repetition Potential | 7.6 | Strong hook line, good outro repetition. |
+| Lyric Clarity | 6.3 | Scene is clear; commentary lines muddy intent. |
+| Lyric Originality | 6.1 | Nostalgia trope, but “old tune’s back” is solid. |
+| Emotional Impact | 6.6 | Wistful potential; not fully realized. |
+| Anti-Cringe Safety | 6.0 | Some slang/commentary risks, but fixable. |
+| Multilingual Accessibility | 6.7 | Hook travels; idioms reduce it. |
+| Native English Naturalness | 5.9 | A few awkward phrases, but mostly workable. |
+| Rhyme / Sonic Wordplay | 5.8 | Some internal rhyme; not a main strength yet. |
+| Structure / Singability | 7.0 | Chorus sings well; rap verses are dense. |
+| Overall Song Potential | 7.0 | Good candidate after a focused lyric rewrite. |
+
+## Final Verdict
+
+Rewrite moderately. Keep the chorus hook and rebuild the song around sensory nostalgia rather than internet-era commentary.
+

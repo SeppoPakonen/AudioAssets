@@ -1,0 +1,49 @@
+# Review: Song 5
+
+## Files Reviewed
+
+- Title: `05-title.txt`
+- Style: `05-style.txt`
+- Text: `05-text.txt`
+
+## Short Summary
+Cleaner, more confident duet; filler removed and chorus scans better. Title is stronger and less generic.
+
+## Title Review
+
+Title: **Here Tonight**
+
+Reads cleanly as a hook phrase and is easy to remember.
+
+## Style Review
+Specific, actionable, and aligned with the EuroPulse listener profiles.
+
+## Lyrics Review
+Clearer, more singable phrasing with reduced cringe risk; structure remains radio-usable.
+
+## Critical Listener Risks
+- Still a common theme; needs a standout melodic hook or one unique image.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.0 |  |
+| Style Specificity | 7.6 |  |
+| Genre Credibility | 7.0 |  |
+| Radio Accessibility | 7.2 |  |
+| Hook / Repetition Potential | 7.2 |  |
+| Lyric Clarity | 7.6 |  |
+| Lyric Originality | 5.8 |  |
+| Emotional Impact | 6.8 |  |
+| Anti-Cringe Safety | 7.0 |  |
+| Multilingual Accessibility | 7.4 |  |
+| Native English Naturalness | 7.2 |  |
+| Overall Song Potential | 7.0 |  |
+
+## Main Problems to Fix
+- Mostly incremental now: add 1 signature image and tighten any remaining generic lines.
+
+## Improvement Directions
+- Keep the chorus hook; focus on a single quotable line in verse 1.
+- Let production carry genre credibility; keep lyrics simple and confident.

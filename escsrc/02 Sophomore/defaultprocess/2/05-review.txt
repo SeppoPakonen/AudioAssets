@@ -1,0 +1,89 @@
+# Deep Review: Song 05 — I Want You Here Tonight
+
+## Files Reviewed
+
+- Title: `05-title.txt`
+- Style: `05-style.txt`
+- Text: `05-text.txt`
+- Notes: `05-notes.txt`
+
+## Relationship to Previous Version
+
+Folder `2` removes the biggest credibility failures (“my everything stuff”, “stall for no real how”, “kissy feel”), simplifies the chorus into tight repeated “tonight” hooks, and keeps the duet push-pull while making English natural.
+
+## Executive Critical Summary
+
+This is a major improvement. The chorus is now clean, chantable, and radio-shaped. The lyric is “bright-but-sly” rather than accidentally goofy. The track still risks being a bit generic; it needs one or two ownable images to differentiate it from other “tonight” EDM duets.
+
+## Title Review
+
+Title now directly matches the core hook and is less generic than “I want you.” Good improvement.
+
+## Style Prompt Review
+
+Actionable and aligned; clearly states the “sly but not explicit” target.
+
+## Lyrics Review: Line-Level Critique
+
+Verses are clean and believable. Prechorus lines are simple and functional. Chorus repetition is strong:
+
+- The first three lines lock into the “tonight/right/fright” cluster, which is memorable.
+- “We drop the lines we planned to say” is a strong theme payoff.
+- “stay that way” is a useful tag.
+
+Bridge is still somewhat generic (“My heart’s been calling”), but it’s short and does its job.
+
+## What Improved
+
+- Native English naturalness and anti-cringe safety improved dramatically.
+- Hook repetition and low-friction singability improved.
+- Tone consistency improved (sweet-but-sly).
+
+## What Got Worse or Stayed Weak
+
+- Slight loss of quirky uniqueness; now more standard radio pop.
+
+## Best Lines and Assets to Preserve
+
+- “We drop the lines we planned to say.”
+- Chorus “tonight” repetition engine.
+
+## Most Damaging Lines and Why They Fail
+
+- None are hard-fail; only mild genericness remains.
+
+## Listener Profile Stress Test
+
+Should score higher across all groups, especially native English and anti-cringe youth listeners.
+
+## Radio Potential
+
+Strong candidate. With one extra signature image line, it could be “ready.”
+
+## Next Rewrite Strategy
+
+Add one “scene” detail (stairs, last train, coat, hallway, etc.) in verse or bridge to make it unmistakable; otherwise keep as is.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 7.2 | Hook-aligned, less generic. |
+| Style Specificity | 7.4 | Clear production target. |
+| Genre Credibility | 7.5 | Fits EDM-pop duet lane. |
+| Radio Accessibility | 8.2 | Low-friction chorus. |
+| Hook / Repetition Potential | 8.3 | Strong repeat engine. |
+| Lyric Clarity | 7.6 | Clean and understandable. |
+| Lyric Originality | 6.3 | Slightly generic after cleanup. |
+| Emotional Impact | 7.0 | Desire tone is consistent. |
+| Anti-Cringe Safety | 7.8 | Major improvement. |
+| Multilingual Accessibility | 7.6 | Simple repeated phrases. |
+| Native English Naturalness | 7.7 | Now credible. |
+| Rhyme / Sonic Wordplay | 6.8 | Stronger sonic coherence in chorus. |
+| Structure / Singability | 7.9 | Sings cleanly. |
+| Overall Song Potential | 8.0 | Nearly usable; small signature polish recommended. |
+
+## Final Verdict
+
+Nearly usable / strong candidate.
+

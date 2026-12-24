@@ -1,0 +1,100 @@
+# Deep Review: Song 01 — Just Me And You
+
+## Files Reviewed
+
+- Title: `01-title.txt`
+- Style: `01-style.txt`
+- Text: `01-text.txt`
+- Notes: `01-notes.txt`
+
+## Relationship to Previous Version
+
+Compared to Folder `1`, this version removes meme-slang and grammar breaks, tightens the voice into consistent modern pop English, and keeps the core hook (“Let’s go somewhere, just me and you”) as the repetition engine. The verses are cleaner and more cinematic, with fewer random filler images.
+
+## Executive Critical Summary
+
+This is now a credible youth-pop duet with a clear scene and a simple hook. The chorus is low-friction and multilingual-friendly. The new title “Just Me And You” is more playlist-friendly than the sentence-title from Folder 1.
+
+Remaining weakness: some lines are still generic (“stuck in my head like glue”), and the verse imagery could be one notch more distinctive. But it’s no longer blocked by obvious cringe spikes.
+
+## Title Review
+
+“Just Me And You” is short, hook-derived, and singable. Strong improvement for searchability and playlist readability.
+
+## Style Prompt Review
+
+The style prompt is now actionable: it specifies vocal behavior, production balance, and hook focus. It matches the lyric content.
+
+## Lyrics Review: Line-Level Critique
+
+The intro is clean and singable. Verse 1 has believable modern lines (“Tried to play it cool—played it wrong”), and “You step close and the room gets loud” is a good sensory line.
+
+Chorus:
+
+- “We weren’t that close in the school days, true” is slightly talky but acceptable.
+- “stuck in my head like glue” is the only “generic pop” line that stands out; it’s not wrong, just bland.
+- Hook repetition works and lands.
+
+Verse 2 gives the female voice agency and empathy (“I’m not mad, I’m just shy”), which improves the duet dynamic.
+
+Bridge is functional and low-friction. It could be made more “signature,” but it does the job of resetting into the final chorus.
+
+## What Improved
+
+- Native English naturalness and anti-cringe safety improved drastically.
+- The duet feels mutual rather than one-sided longing.
+- Chorus is more chantable without filler slang.
+
+## What Got Worse or Stayed Weak
+
+- Some lines are “correct but generic” (needs one unique image).
+- Bridge is safe; could add a clip-worthy micro-line.
+
+## Best Lines and Assets to Preserve
+
+- “You step close and the room gets loud.”
+- The triple-repeat hook line.
+- The duet bridge “Just one street, just one train.”
+
+## Most Damaging Lines and Why They Fail
+
+- “stuck in my head like glue” (blandness risk; not damaging, but the weakest line).
+
+## Listener Profile Stress Test
+
+- Low-Friction Mainstream Radio Listener: should follow easily.
+- Anti-Cringe Youth Listener: substantially safer than Folder 1.
+- Multilingual European Listener: hook travels well.
+- Native English Listener: reads natural; only a bit generic.
+
+## Radio Potential
+
+Solid candidate after a small “uniqueness” polish pass. The hook and structure are already radio-shaped.
+
+## Next Rewrite Strategy
+
+Optional micro-iteration only: replace 1–2 generic lines with one distinctive scene detail; consider a final-chorus tag line for extra replay memory.
+
+## Scores
+
+| Category | Score | Reason |
+|---|---:|---|
+| Title Strength | 7.8 | Short, hookable, playlist-ready. |
+| Style Specificity | 7.4 | Actionable and aligned. |
+| Genre Credibility | 7.3 | Matches youth-pop/EDM-pop lane cleanly. |
+| Radio Accessibility | 8.0 | Low friction, clear hook. |
+| Hook / Repetition Potential | 8.4 | Strong chant repetition. |
+| Lyric Clarity | 7.6 | Clear scene and intent. |
+| Lyric Originality | 6.4 | A bit generic, but acceptable. |
+| Emotional Impact | 7.1 | Sweet and mutual. |
+| Anti-Cringe Safety | 7.6 | Much safer than Folder 1. |
+| Multilingual Accessibility | 7.7 | Simple hook language. |
+| Native English Naturalness | 7.4 | Mostly effortless. |
+| Rhyme / Sonic Wordplay | 6.2 | Functional, not showy. |
+| Structure / Singability | 7.8 | Sings smoothly. |
+| Overall Song Potential | 7.9 | Nearly usable with tiny polish. |
+
+## Final Verdict
+
+Nearly usable. One more small specificity pass could push it from “solid” to “memorable.”
+

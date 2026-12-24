@@ -1,0 +1,50 @@
+# Review: Song 2
+## Files Reviewed
+
+- Title: `2-title.txt`
+- Style: `2-style.txt`
+- Text: `2-text.txt`
+
+## Short Summary
+Already strong: concept is memorable, chorus is sticky, and delivery risk is mostly about keeping the sacred language controlled and cool.
+
+## Title Review
+
+Title: **Heaven Has a Back Door**
+
+## Style Review
+
+Style is usable and constraint-based; it reads like an actionable brief rather than a generic prompt.
+
+## Lyrics Review
+
+Lyrics generally preserve a radio-friendly structure with clear chorus repetition; iteration improvements mainly target specificity and anti-cringe safety.
+
+## Critical Listener Risks
+- Sacred language can tip into cringe if over-sung
+- A few metaphor lines still need clean diction for multilingual clarity
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 8.7 |  |
+| Style Specificity | 8.4 |  |
+| Genre Credibility | 7.7 |  |
+| Radio Accessibility | 7.7 |  |
+| Hook Repetition Potential | 8.7 |  |
+| Lyric Clarity | 7.4 |  |
+| Lyric Originality | 7.8 |  |
+| Emotional Impact | 7.6 |  |
+| Anti Cringe Safety | 6.6 |  |
+| Multilingual Accessibility | 7.1 |  |
+| Native English Naturalness | 7.6 |  |
+| Overall Song Potential | 8.2 |  |
+
+## Main Problems to Fix
+
+- Most remaining risk is 'replaceability': needs a signature melodic/production moment to feel unique.
+
+## Improvement Directions
+
+- If iterating again, add 1 more unique object/place image and consider trimming any weakest bridge/verse line.

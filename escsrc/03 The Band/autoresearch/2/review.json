@@ -1,0 +1,242 @@
+{
+  "folder": "2",
+  "reviewed_song_count": 10,
+  "songs": {
+    "1": {
+      "title": "I Don't Know",
+      "scores": {
+        "title_strength": 5.8,
+        "style_specificity": 7.4,
+        "genre_credibility": 6.7,
+        "radio_accessibility": 6.5,
+        "hook_repetition_potential": 6.9,
+        "lyric_clarity": 6.9,
+        "lyric_originality": 6.1,
+        "emotional_impact": 6.9,
+        "anti_cringe_safety": 7.2,
+        "multilingual_accessibility": 7.0,
+        "native_english_naturalness": 6.6,
+        "overall_song_potential": 6.8
+      },
+      "overall_score": 6.8,
+      "main_risks": [
+        "Radio: still a fairly long chorus, but now more singable.",
+        "Title: may underperform in a playlist context."
+      ]
+    },
+    "2": {
+      "title": "Come to Bed Now",
+      "scores": {
+        "title_strength": 7.2,
+        "style_specificity": 7.6,
+        "genre_credibility": 6.4,
+        "radio_accessibility": 7.1,
+        "hook_repetition_potential": 7.4,
+        "lyric_clarity": 6.8,
+        "lyric_originality": 5.6,
+        "emotional_impact": 6.8,
+        "anti_cringe_safety": 6.4,
+        "multilingual_accessibility": 7.0,
+        "native_english_naturalness": 6.6,
+        "overall_song_potential": 6.9
+      },
+      "overall_score": 6.9,
+      "main_risks": [
+        "Anti-cringe: intimacy lines need confident performance to avoid sounding blunt.",
+        "Genre purity: mixed pop-rock + rap needs tight cohesion."
+      ]
+    },
+    "3": {
+      "title": "Girlfriend from Canada",
+      "scores": {
+        "title_strength": 7.6,
+        "style_specificity": 7.3,
+        "genre_credibility": 6.8,
+        "radio_accessibility": 5.7,
+        "hook_repetition_potential": 6.6,
+        "lyric_clarity": 7.2,
+        "lyric_originality": 7.0,
+        "emotional_impact": 6.4,
+        "anti_cringe_safety": 6.0,
+        "multilingual_accessibility": 6.6,
+        "native_english_naturalness": 6.5,
+        "overall_song_potential": 6.5
+      },
+      "overall_score": 6.5,
+      "main_risks": [
+        "Safety: self-harm adjacency remains; needs careful context if performed.",
+        "Radio: dark storyline limits mainstream rotation."
+      ]
+    },
+    "4": {
+      "title": "I Bear Thee a Message",
+      "scores": {
+        "title_strength": 6.6,
+        "style_specificity": 7.2,
+        "genre_credibility": 6.5,
+        "radio_accessibility": 5.1,
+        "hook_repetition_potential": 6.2,
+        "lyric_clarity": 5.4,
+        "lyric_originality": 8.1,
+        "emotional_impact": 5.7,
+        "anti_cringe_safety": 7.0,
+        "multilingual_accessibility": 5.0,
+        "native_english_naturalness": 6.9,
+        "overall_song_potential": 6.2
+      },
+      "overall_score": 6.2,
+      "main_risks": [
+        "Multilingual: still tough for non-native listeners.",
+        "Radio: will remain niche by design."
+      ]
+    },
+    "5": {
+      "title": "Shitty City",
+      "scores": {
+        "title_strength": 6.2,
+        "style_specificity": 7.5,
+        "genre_credibility": 7.2,
+        "radio_accessibility": 5.2,
+        "hook_repetition_potential": 7.2,
+        "lyric_clarity": 6.6,
+        "lyric_originality": 5.6,
+        "emotional_impact": 7.0,
+        "anti_cringe_safety": 5.9,
+        "multilingual_accessibility": 6.7,
+        "native_english_naturalness": 6.7,
+        "overall_song_potential": 6.4
+      },
+      "overall_score": 6.4,
+      "main_risks": [
+        "Explicit language still limits radio/platform.",
+        "Anti-cringe: needs specificity to avoid sounding like generic rant."
+      ]
+    },
+    "6": {
+      "title": "The Treehouse",
+      "scores": {
+        "title_strength": 7.4,
+        "style_specificity": 7.3,
+        "genre_credibility": 7.4,
+        "radio_accessibility": 7.1,
+        "hook_repetition_potential": 7.4,
+        "lyric_clarity": 7.3,
+        "lyric_originality": 6.2,
+        "emotional_impact": 7.6,
+        "anti_cringe_safety": 6.9,
+        "multilingual_accessibility": 7.3,
+        "native_english_naturalness": 7.0,
+        "overall_song_potential": 7.2
+      },
+      "overall_score": 7.2,
+      "main_risks": [
+        "Prechorus length can slow the song.",
+        "Sentimentality needs confident delivery to avoid corniness."
+      ]
+    },
+    "7": {
+      "title": "She",
+      "scores": {
+        "title_strength": 5.2,
+        "style_specificity": 7.0,
+        "genre_credibility": 6.2,
+        "radio_accessibility": 6.3,
+        "hook_repetition_potential": 6.8,
+        "lyric_clarity": 6.9,
+        "lyric_originality": 5.4,
+        "emotional_impact": 6.5,
+        "anti_cringe_safety": 5.8,
+        "multilingual_accessibility": 7.0,
+        "native_english_naturalness": 6.5,
+        "overall_song_potential": 6.3
+      },
+      "overall_score": 6.3,
+      "main_risks": [
+        "Anti-cringe risk reduced but still present in a couple phrases.",
+        "Structure: bridge fragment may feel accidental."
+      ]
+    },
+    "8": {
+      "title": "Into Space",
+      "scores": {
+        "title_strength": 7.1,
+        "style_specificity": 7.1,
+        "genre_credibility": 6.8,
+        "radio_accessibility": 5.7,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 6.0,
+        "lyric_originality": 6.8,
+        "emotional_impact": 6.3,
+        "anti_cringe_safety": 7.4,
+        "multilingual_accessibility": 6.8,
+        "native_english_naturalness": 6.7,
+        "overall_song_potential": 6.5
+      },
+      "overall_score": 6.5,
+      "main_risks": [
+        "Radio: still short; might read as filler without a second chorus lift.",
+        "Clarity: abstract lines depend on delivery."
+      ]
+    },
+    "9": {
+      "title": "Eat Shit",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 7.1,
+        "genre_credibility": 7.7,
+        "radio_accessibility": 4.7,
+        "hook_repetition_potential": 7.3,
+        "lyric_clarity": 6.4,
+        "lyric_originality": 6.7,
+        "emotional_impact": 7.5,
+        "anti_cringe_safety": 6.6,
+        "multilingual_accessibility": 6.2,
+        "native_english_naturalness": 6.7,
+        "overall_song_potential": 6.6
+      },
+      "overall_score": 6.6,
+      "main_risks": [
+        "Platform limitations due to explicit hook.",
+        "Aggressive tone can read cartoonish if the writing stays generic."
+      ]
+    },
+    "10": {
+      "title": "Is This Any Real Help?",
+      "scores": {
+        "title_strength": 6.8,
+        "style_specificity": 7.0,
+        "genre_credibility": 6.8,
+        "radio_accessibility": 6.1,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 7.1,
+        "lyric_originality": 6.1,
+        "emotional_impact": 7.2,
+        "anti_cringe_safety": 7.5,
+        "multilingual_accessibility": 7.1,
+        "native_english_naturalness": 6.7,
+        "overall_song_potential": 6.8
+      },
+      "overall_score": 6.8,
+      "main_risks": [
+        "Bleak topic can weigh the set without a cathartic musical lift.",
+        "Wordy verses may lose casual listeners."
+      ]
+    }
+  },
+  "category_averages": {
+    "title_strength": 6.7,
+    "style_specificity": 7.2,
+    "genre_credibility": 6.8,
+    "radio_accessibility": 6.0,
+    "hook_repetition_potential": 6.9,
+    "lyric_clarity": 6.7,
+    "lyric_originality": 6.4,
+    "emotional_impact": 6.8,
+    "anti_cringe_safety": 6.7,
+    "multilingual_accessibility": 6.7,
+    "native_english_naturalness": 6.7,
+    "overall_song_potential": 6.6
+  },
+  "folder_overall_score": 6.6,
+  "folder_summary": "Clear improvement in style specificity and English naturalness across the set. Remaining work is mostly hook/chorus compression and finishing structural fragments (notably Song 7 bridge, Song 8 completeness)."
+}

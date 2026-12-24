@@ -1,0 +1,52 @@
+# Review: Song 2
+
+## Files Reviewed
+
+- Title: `02-title.txt`
+- Style: `02-style.txt`
+- Text: `02-text.txt`
+
+## Short Summary
+Direct sensual chorus and clear structure; English is uneven in spots and the rap verse scans stiffly.
+
+## Title Review
+Title: **Come to Bed Now**
+
+Direct and singable; works as a playlist title.
+
+## Style Review
+Needs stronger genre target (rock/pop with rap bridge?) plus guidance for rap cadence.
+
+## Lyrics Review
+Chorus works, but 'crave of' / some rap phrasing reads like translation. Bridge metaphors jump to 'lands/riches' abruptly.
+
+## Critical Listener Risks
+- Anti-cringe: unidiomatic intimacy lines can feel awkward rather than hot.
+- Native English: several phrases are not natural spoken/sung English.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.2 |  |
+| Style Specificity | 5.1 |  |
+| Genre Credibility | 6.0 |  |
+| Radio Accessibility | 6.8 |  |
+| Hook / Repetition Potential | 7.3 |  |
+| Lyric Clarity | 6.3 |  |
+| Lyric Originality | 5.6 |  |
+| Emotional Impact | 6.7 |  |
+| Anti-Cringe Safety | 5.8 |  |
+| Multilingual Accessibility | 6.9 |  |
+| Native English Naturalness | 5.6 |  |
+| Overall Song Potential | 6.4 |  |
+
+## Main Problems to Fix
+- Unidiomatic chorus line ('crave of').
+- Rap verse uses long sentences; flow is hard.
+- Bridge goes abstract and loses intimacy.
+
+## Improvement Directions
+- Rewrite chorus into plain, singable English while keeping directness.
+- Make rap verse more rhythmic and conversational.
+- Bridge: keep it intimate; cut the 'lands/riches' metaphor.

@@ -1,0 +1,23 @@
+# Notes: Song 12
+
+## Source
+Improved from Folder A song `12`.
+
+## Main Review Problems Addressed
+- Chorus felt like a verb list and used dated trope language.
+- Needed one distinct image/turn.
+
+## What Changed
+- Title: kept.
+- Style: added constraints to avoid placeholder pairings and require grounded setting details.
+- Lyrics: kept the chorus but added one signature image line in verse 1 (jukebox coins) to increase quotability without changing structure.
+
+## Why This Should Score Better
+- Higher Native English Naturalness and Anti-Cringe Safety.
+- Maintains Hook / Repetition Potential.
+
+## Structure Preservation
+Kept verse/pre/chorus flow but tightened chorus length.
+
+## Remaining Risks
+- Chorus is simpler now; needs melody/production lift to stay exciting.

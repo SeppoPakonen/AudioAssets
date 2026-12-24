@@ -1,0 +1,52 @@
+# Review: Song 8
+
+## Files Reviewed
+
+- Title: `08-title.txt`
+- Style: `08-style.txt`
+- Text: `08-text.txt`
+
+## Short Summary
+Chorus is expanded and the song feels more complete; still leans interlude unless another section is added.
+
+## Title Review
+Title: **Into Space**
+
+Strong.
+
+## Style Review
+Now clearly describes arrangement arc and makes the intent executable.
+
+## Lyrics Review
+Hook lands better with the repeated 'into space' line. Could add one more verse image to reduce abstraction.
+
+## Critical Listener Risks
+- Radio: still short; might read as filler without a second chorus lift.
+- Clarity: abstract lines depend on delivery.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.1 |  |
+| Style Specificity | 7.1 |  |
+| Genre Credibility | 6.8 |  |
+| Radio Accessibility | 5.7 |  |
+| Hook / Repetition Potential | 6.5 |  |
+| Lyric Clarity | 6.0 |  |
+| Lyric Originality | 6.8 |  |
+| Emotional Impact | 6.3 |  |
+| Anti-Cringe Safety | 7.4 |  |
+| Multilingual Accessibility | 6.8 |  |
+| Native English Naturalness | 6.7 |  |
+| Overall Song Potential | 6.5 |  |
+
+## Main Problems to Fix
+- Still feels like an interlude.
+- Verses are abstract.
+- Needs one more climactic moment.
+
+## Improvement Directions
+- Add a short bridge or a second chorus variation.
+- Add one concrete night-detail (place/sound) in verse.
+- Make the last chorus the clear peak.

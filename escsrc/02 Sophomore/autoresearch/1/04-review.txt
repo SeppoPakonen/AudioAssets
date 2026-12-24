@@ -1,0 +1,54 @@
+# Review: Song 4
+
+## Files Reviewed
+
+- Title: `04-title.txt`
+- Style: `04-style.txt`
+- Text: `04-text.txt`
+
+## Short Summary
+Strong metaphor (predator/prey) and a memorable refrain. Some lines are stiff/odd, but the concept is coherent and performable.
+
+## Title Review
+
+Title: **Cougar**
+
+'Cougar' is short, vivid, and memorable; good hook word.
+
+## Style Review
+Style is extremely minimal; needs genre reference, tempo, sound palette, and vocal approach.
+
+## Lyrics Review
+Works as a darker, more symbolic track. A few phrases read off ('bears no fruit'), and rhyme can be tightened. Chorus is chantable.
+
+## Critical Listener Risks
+- EuroPulse: concept can drift into caricature; needs tasteful, non-comedic delivery.
+- Multilingual: some metaphor lines are abstract; keep the chorus simple.
+- Native English: minor awkward phrasing in verses.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.4 |  |
+| Style Specificity | 3.0 |  |
+| Genre Credibility | 6.0 |  |
+| Radio Accessibility | 6.0 |  |
+| Hook / Repetition Potential | 6.8 |  |
+| Lyric Clarity | 6.2 |  |
+| Lyric Originality | 6.8 |  |
+| Emotional Impact | 6.2 |  |
+| Anti-Cringe Safety | 6.3 |  |
+| Multilingual Accessibility | 6.6 |  |
+| Native English Naturalness | 5.8 |  |
+| Overall Song Potential | 6.6 |  |
+
+## Main Problems to Fix
+- Style file missing detail.
+- A few unnatural images/phrases.
+- Verse rhythm needs tightening.
+
+## Improvement Directions
+- Write a real style brief (BPM, drums/bass, synth palette, vocal tone).
+- Replace one or two odd metaphors with concrete animal/night imagery.
+- Keep chorus intact; strengthen verse internal rhythm.

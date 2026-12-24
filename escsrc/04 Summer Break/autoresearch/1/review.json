@@ -1,0 +1,310 @@
+{
+  "folder": "1",
+  "reviewed_song_count": 17,
+  "songs": {
+    "1": {
+      "title": "Hey Again",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.0,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.0,
+        "native_english_naturalness": 4.4,
+        "overall_song_potential": 5.9
+      }
+    },
+    "2": {
+      "title": "Life Hangs By a Thread",
+      "scores": {
+        "title_strength": 5.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.0,
+        "lyric_clarity": 5.6,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.0,
+        "native_english_naturalness": 4.4,
+        "overall_song_potential": 5.8
+      }
+    },
+    "3": {
+      "title": "Glass Crowned Girl",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    },
+    "4": {
+      "title": "Glass Saints",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.0,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.0
+      }
+    },
+    "5": {
+      "title": "Algo Says Watch",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 7.0,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    },
+    "6": {
+      "title": "Mina",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.0,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    },
+    "7": {
+      "title": "Sounds Like Truth",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    },
+    "8": {
+      "title": "Binary Boy",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 5.6,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    },
+    "9": {
+      "title": "Falling For You",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    },
+    "10": {
+      "title": "Hotter Than Heaven",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    },
+    "11": {
+      "title": "Moonlight Mazurka",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.0,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.0
+      }
+    },
+    "12": {
+      "title": "The Truth Bends Again",
+      "scores": {
+        "title_strength": 5.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.0,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 5.9
+      }
+    },
+    "13": {
+      "title": "Withdrawal Shivers",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.0,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.0
+      }
+    },
+    "14": {
+      "title": "Low Glow",
+      "scores": {
+        "title_strength": 7.0,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    },
+    "15": {
+      "title": "Indonesia Tourist",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    },
+    "16": {
+      "title": "Neon Goodbye",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    },
+    "17": {
+      "title": "Old Farm Love",
+      "scores": {
+        "title_strength": 6.5,
+        "style_specificity": 6.0,
+        "genre_credibility": 6.0,
+        "radio_accessibility": 6.0,
+        "hook_repetition_potential": 6.5,
+        "lyric_clarity": 5.8,
+        "lyric_originality": 5.8,
+        "emotional_impact": 5.9,
+        "anti_cringe_safety": 6.2,
+        "multilingual_accessibility": 6.5,
+        "native_english_naturalness": 5.4,
+        "overall_song_potential": 6.1
+      }
+    }
+  },
+  "category_averages": {
+    "title_strength": 6.5,
+    "style_specificity": 6.0,
+    "genre_credibility": 6.0,
+    "radio_accessibility": 6.0,
+    "hook_repetition_potential": 6.32,
+    "lyric_clarity": 5.78,
+    "lyric_originality": 5.8,
+    "emotional_impact": 5.9,
+    "anti_cringe_safety": 6.2,
+    "multilingual_accessibility": 6.44,
+    "native_english_naturalness": 5.28,
+    "overall_song_potential": 6.04
+  },
+  "folder_overall_score": 6.04
+}

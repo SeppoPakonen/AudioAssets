@@ -1,0 +1,51 @@
+# Review: Song 10
+
+## Files Reviewed
+
+- Title: `10-title.txt`
+- Style: `10-style.txt`
+- Text: `10-text.txt`
+
+## Short Summary
+Chorus is shorter and more chantable; this improves impact and makes the concept more radio-usable.
+
+## Title Review
+Title: **Is This Any Real Help?**
+
+Strong.
+
+## Style Review
+Strong.
+
+## Lyrics Review
+Chorus rewrite is a clear win. Verses still have some report-like phrasing but the hook now carries.
+
+## Critical Listener Risks
+- Topic is heavy; needs musical catharsis.
+- Verses may still feel wordy.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 6.8 |  |
+| Style Specificity | 7.0 |  |
+| Genre Credibility | 6.9 |  |
+| Radio Accessibility | 6.4 |  |
+| Hook / Repetition Potential | 6.9 |  |
+| Lyric Clarity | 7.1 |  |
+| Lyric Originality | 6.1 |  |
+| Emotional Impact | 7.3 |  |
+| Anti-Cringe Safety | 7.5 |  |
+| Multilingual Accessibility | 7.1 |  |
+| Native English Naturalness | 6.8 |  |
+| Overall Song Potential | 7.0 |  |
+
+## Main Problems to Fix
+- Verses still a bit report-like.
+- Needs a bigger final chorus lift.
+
+## Improvement Directions
+- Add gang-vocal final chorus.
+- Replace one explanatory line with a sharper image.
+

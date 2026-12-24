@@ -1,0 +1,22 @@
+# Notes: Song 5
+
+## Source
+Improved from Folder A song `05`.
+
+## Main Review Problems Addressed
+- Generic title
+- Filler words ('like') and a few cringe/meme phrases
+
+## What Changed
+- Retitled to the chorus thesis.
+- Style brief clarified into a pop-EDM duet lane.
+- Lyrics cleaned: removed filler, removed meme jokes, kept mutual/consent-forward tone.
+
+## Why This Should Score Better
+Improves `title_strength`, `anti_cringe_safety`, `native_english_naturalness`, and `radio_accessibility`.
+
+## Structure Preservation
+Kept overall section order and alternating-voice chorus structure.
+
+## Remaining Risks
+Theme is common; needs production personality and a standout melodic hook.

@@ -1,0 +1,54 @@
+# Review: Song 5
+
+## Files Reviewed
+
+- Title: `05-title.txt`
+- Style: `05-style.txt`
+- Text: `05-text.txt`
+
+## Short Summary
+Clear mutual desire duet, but lots of filler ('like') and some awkward, juvenile phrasing reduce credibility. Chorus is singable but needs cleaner wording.
+
+## Title Review
+
+Title: **I want you**
+
+'I want you' is too generic; it can work if the hook phrase is more specific.
+
+## Style Review
+Style is thin and inconsistent (Finnish vs American). Needs clearer genre lane and vocal dynamic.
+
+## Lyrics Review
+Has a usable structure and call/response. Biggest issues are cringe phrases (French-for-real, socks fly off), and repetitive filler.
+
+## Critical Listener Risks
+- Anti-cringe: a few lines are meme-y/juvenile.
+- Native English: too many filler words; needs natural conversational phrasing.
+- Consent optics: generally mutual; keep it explicit but respectful.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 4.5 |  |
+| Style Specificity | 4.2 |  |
+| Genre Credibility | 5.8 |  |
+| Radio Accessibility | 6.0 |  |
+| Hook / Repetition Potential | 6.3 |  |
+| Lyric Clarity | 6.5 |  |
+| Lyric Originality | 5.0 |  |
+| Emotional Impact | 6.0 |  |
+| Anti-Cringe Safety | 4.2 |  |
+| Multilingual Accessibility | 6.4 |  |
+| Native English Naturalness | 4.8 |  |
+| Overall Song Potential | 5.8 |  |
+
+## Main Problems to Fix
+- Generic title.
+- Filler ('like') bloats lines.
+- A few cringe metaphors/jokes.
+
+## Improvement Directions
+- Retitle to a hookable phrase (e.g., 'Here Tonight').
+- Remove filler words and simplify chorus lines.
+- Keep mutual desire but avoid meme jokes; use one tasteful image.

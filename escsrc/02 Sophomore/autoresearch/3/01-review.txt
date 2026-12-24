@@ -1,0 +1,46 @@
+# Review: Song 1
+
+## Files Reviewed
+
+- Title: `01-title.txt`
+- Style: `01-style.txt`
+- Text: `01-text.txt`
+
+## Short Summary
+Still a familiar summer-crush concept, but now has a sharper chorus turn and one vivid seaside image that helps it feel less generic.
+
+## Title Review
+
+Title: **Just Me and You**
+
+Simple, chantable, and playlist-friendly.
+
+## Style Review
+Clear EuroPulse lane; production can add the “signature texture” the lyric hints at.
+
+## Lyrics Review
+More memorable with the added streetlight/beach detail; chorus reads cleaner and more emotionally immediate.
+
+## Critical Listener Risks
+- Could still read as “standard teen summer crush” if the topline isn’t distinctive.
+
+## Scores
+
+| Category | Score | Notes |
+|---|---:|---|
+| Title Strength | 7.3 | Clean, hookable. |
+| Style Specificity | 8.2 | Actionable lane. |
+| Genre Credibility | 7.1 | Depends on modern production. |
+| Radio Accessibility | 7.7 | Very straightforward. |
+| Hook / Repetition Potential | 7.9 | Chorus chant repeats well. |
+| Lyric Clarity | 7.7 | Story reads easily. |
+| Lyric Originality | 6.1 | Added one vivid image helps. |
+| Emotional Impact | 7.1 | Chorus turn lands better. |
+| Anti-Cringe Safety | 7.5 | No forced slang. |
+| Multilingual Accessibility | 7.7 | Simple vocabulary. |
+| Native English Naturalness | 7.5 | Flows conversationally. |
+| Overall Song Potential | 7.3 | Strong “summer single” base. |
+
+## Main Problems to Fix
+- Keep verses tight; let production and melody provide the signature identity.
+
